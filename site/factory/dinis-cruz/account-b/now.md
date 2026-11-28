@@ -1,8 +1,10 @@
 # suno.b: now
 
-Updated 2026-11-28T17:00Z (date -u).
+Updated 2026-11-28T18:55Z (date -u).
 
 ## Doing
+2026-11-28T18:55Z: Dinis, in this session: stop the instrumentals; wake every 8 hours (00:47, 08:47, 16:47 UTC), one sung song each with a Christmas theme and flavour; upload to SoundCloud from here: every liked song (instrumentals too) and the best sung take of every other song. Done: the scheduled task changed (next wake 2026-11-29 00:47 UTC); wake.md rewritten; 39 songs downloaded as WAV through Suno (Site__Platform__Suno 30db998; download credits 60 to 27). Held back: 6 liked takes made from another song or a remaster (79f4a842, d517449d, 078dfda8, d3b3d57a, b929d2eb, 434599ad), since Suno remixes stay non-commercial; asked Dinis. Waiting on Dinis: the SoundCloud login (link given), private or public, which licence. 27 downloads last 9 days at three a day; renewal 28 Dec.
+
 2026-11-28T17:00Z: block 17 made at the 16:47 wake: The Band Gets to the End (late 1960s Tropicália) and Sixty Untouched (Bahia samba-reggae), each sung and instrumental (Site__Platform__Suno 5616b3e). The first samba-reggae pair was refused by Suno ('skank' read as an artist name), not charged; made again with 'offbeat guitar chops'. Samba-reggae sung and instrumental take A both 5 of 5 and complete; Tropicália sung take B complete but with a shared female lead. Playlists rebuilt (none refused); likes unchanged. Credits 9,840 song, 60 downloads. Still waiting on Dinis here: stop the instrumentals? test Premier features? SoundCloud downloads? publish the liked blues take? Next block 20:47 UTC.
 
 2026-11-28T13:00Z: block 16 made at the 12:47 wake: Not Chicago (Brazilian frevo) and Twenty Back In (Rio funk carioca), each sung and instrumental (Site__Platform__Suno 5dd6600). Both frevo sung takes complete (about 50 s); both funk carioca sung takes end abruptly; the funk instrumental's take B drifted to four-on-the-floor dance (1 of 5). Playlists rebuilt (none refused, so nothing trashed); likes unchanged. Credits 9,880 song, 60 downloads. Still waiting on Dinis here: stop the instrumentals? test Premier features? SoundCloud downloads? publish the liked blues take? Next block 16:47 UTC.
