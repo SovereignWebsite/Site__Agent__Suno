@@ -36,3 +36,5 @@ Dinis, 26 Nov 2026: two styles per block, each with a witty lyric about the last
 | 15 (28 Nov 08:48 UTC) | 1980s Chicago acid house | four-questions-waiting |
 | 16 (28 Nov 12:49 UTC) | Brazilian frevo | not-chicago |
 | 16 (28 Nov 12:49 UTC) | Rio funk carioca | twenty-back-in |
+| 17 (28 Nov 16:48 UTC) | late 1960s Brazilian Tropicália | the-band-gets-to-the-end |
+| 17 (28 Nov 16:49 UTC) | Bahia samba-reggae | sixty-untouched |

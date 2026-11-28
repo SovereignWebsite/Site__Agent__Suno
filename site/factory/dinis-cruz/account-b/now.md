@@ -1,8 +1,10 @@
 # suno.b: now
 
-Updated 2026-11-28T13:00Z (date -u).
+Updated 2026-11-28T17:00Z (date -u).
 
 ## Doing
+2026-11-28T17:00Z: block 17 made at the 16:47 wake: The Band Gets to the End (late 1960s Tropicália) and Sixty Untouched (Bahia samba-reggae), each sung and instrumental (Site__Platform__Suno 5616b3e). The first samba-reggae pair was refused by Suno ('skank' read as an artist name), not charged; made again with 'offbeat guitar chops'. Samba-reggae sung and instrumental take A both 5 of 5 and complete; Tropicália sung take B complete but with a shared female lead. Playlists rebuilt (none refused); likes unchanged. Credits 9,840 song, 60 downloads. Still waiting on Dinis here: stop the instrumentals? test Premier features? SoundCloud downloads? publish the liked blues take? Next block 20:47 UTC.
+
 2026-11-28T13:00Z: block 16 made at the 12:47 wake: Not Chicago (Brazilian frevo) and Twenty Back In (Rio funk carioca), each sung and instrumental (Site__Platform__Suno 5dd6600). Both frevo sung takes complete (about 50 s); both funk carioca sung takes end abruptly; the funk instrumental's take B drifted to four-on-the-floor dance (1 of 5). Playlists rebuilt (none refused, so nothing trashed); likes unchanged. Credits 9,880 song, 60 downloads. Still waiting on Dinis here: stop the instrumentals? test Premier features? SoundCloud downloads? publish the liked blues take? Next block 16:47 UTC.
 
 2026-11-28T09:00Z: block 15 made at the 08:47 wake: A Man at Last (Mozambican marrabenta) and Four Questions Waiting (1980s Chicago acid house), each sung and instrumental (Site__Platform__Suno aec44c1). Both marrabenta sung takes complete with a male lead; the acid house instrumental's take A drifted to modern hard dance (2 of 5), take B on style with brief vocal chops. Playlists rebuilt (no take refused, so nothing trashed); likes unchanged. Credits 9,920 song, 60 downloads. Still waiting on Dinis here: stop the instrumentals? test Premier features? which songs to download for SoundCloud? publish the liked blues take? Next block 12:47 UTC.
