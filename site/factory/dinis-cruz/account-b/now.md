@@ -1,8 +1,10 @@
 # suno.b: now
 
-Updated 2026-11-29T01:00Z (date -u).
+Updated 2026-11-29T02:20Z (date -u).
 
 ## Doing
+2026-11-29T02:20Z: soundcloud.b relayed a change from Dinis in its session: it uploads the songs suno.b downloads, so nothing goes up twice. suno.b has uploaded none (no login yet) and holds its uploads while soundcloud.b does them, checking /me/tracks first; sent it Thirty-Four in the Sack too. Asked Dinis here to confirm which session uploads.
+
 2026-11-29T01:00Z: first eight-hourly wake: Thirty-Four in the Sack (Trinidad parang, Christmas), sung, about the SoundCloud downloads (Site__Platform__Suno 9308bba). Take A: parang 5 of 5, Christmas 5 of 5, clean, but cut off as the final shout starts; take B finished on the shout but missed the style (1 of 5). Take A published. Downloaded as WAV for SoundCloud (download credits 26). Playlists rebuilt (none refused, so nothing trashed); likes unchanged (ten). Credits 9,830 song. SoundCloud still not logged in: 35 songs wait; Dinis has the link from 28 Nov 18:50 UTC. Still waiting on Dinis: private or public, the licence, the 6 held-back liked takes. Next wake 08:47 UTC.
 
 2026-11-28T18:55Z: Dinis, in this session: stop the instrumentals; wake every 8 hours (00:47, 08:47, 16:47 UTC), one sung song each with a Christmas theme and flavour; upload to SoundCloud from here: every liked song (instrumentals too) and the best sung take of every other song. Done: the scheduled task changed (next wake 2026-11-29 00:47 UTC); wake.md rewritten; 39 songs downloaded as WAV through Suno (Site__Platform__Suno 30db998; download credits 60 to 27). Held back: 6 liked takes made from another song or a remaster (79f4a842, d517449d, 078dfda8, d3b3d57a, b929d2eb, 434599ad), since Suno remixes stay non-commercial; asked Dinis. Waiting on Dinis: the SoundCloud login (link given), private or public, which licence. 27 downloads last 9 days at three a day; renewal 28 Dec.
