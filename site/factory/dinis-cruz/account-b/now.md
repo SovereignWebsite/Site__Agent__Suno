@@ -1,8 +1,10 @@
 # suno.b: now
 
-Updated 2026-11-29T02:20Z (date -u).
+Updated 2026-11-29T09:00Z (date -u).
 
 ## Doing
+2026-11-29T09:00Z: second Christmas wake: Keep the Liked Ones (Filipino rondalla), sung (Site__Platform__Suno 89f0865). Take B published: complete to the shout, clear words, Christmas 5 of 5, style 3 of 5 (leans to a Western carol); take A truer rondalla but muddy words, cut off. Downloaded as WAV and sent to soundcloud.b (download credits 25). Since 02:20: soundcloud.b put 39 Suno songs on SoundCloud, public with CC BY (ids in songs.json). Dinis, here: Strangers in the Loop can go up (the people named are the team; it is already on Spotify), passed to soundcloud.b; and delete the experiments unless liked, which ones still to confirm with Dinis (Suno tools cannot delete; making private and archiving is what they can do). Nothing deleted yet. Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,820 song. Next wake 16:47 UTC.
+
 2026-11-29T02:20Z: soundcloud.b relayed a change from Dinis in its session: it uploads the songs suno.b downloads, so nothing goes up twice. suno.b has uploaded none (no login yet) and holds its uploads while soundcloud.b does them, checking /me/tracks first; sent it Thirty-Four in the Sack too. Asked Dinis here to confirm which session uploads.
 
 2026-11-29T01:00Z: first eight-hourly wake: Thirty-Four in the Sack (Trinidad parang, Christmas), sung, about the SoundCloud downloads (Site__Platform__Suno 9308bba). Take A: parang 5 of 5, Christmas 5 of 5, clean, but cut off as the final shout starts; take B finished on the shout but missed the style (1 of 5). Take A published. Downloaded as WAV for SoundCloud (download credits 26). Playlists rebuilt (none refused, so nothing trashed); likes unchanged (ten). Credits 9,830 song. SoundCloud still not logged in: 35 songs wait; Dinis has the link from 28 Nov 18:50 UTC. Still waiting on Dinis: private or public, the licence, the 6 held-back liked takes. Next wake 08:47 UTC.
