@@ -1,8 +1,10 @@
 # suno.b: now
 
-Updated 2026-11-29T09:00Z (date -u).
+Updated 2026-11-29T17:00Z (date -u).
 
 ## Doing
+2026-11-29T17:00Z: third Christmas wake: Tell Us Which Ones (Venezuelan gaita zuliana), sung (Site__Platform__Suno 0ca94fe). Take B published: 5 of 5 on every count, complete to the shout; take A cut off before the last word. Downloaded as WAV and sent to soundcloud.b (download credits 24); the third song towards episode 8. Keep the Liked Ones is on SoundCloud (2446703790). Strangers in the Loop: cleared by Dinis, with soundcloud.b, id not yet back. Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,810 song. Next wake 00:47 UTC.
+
 2026-11-29T09:00Z: second Christmas wake: Keep the Liked Ones (Filipino rondalla), sung (Site__Platform__Suno 89f0865). Take B published: complete to the shout, clear words, Christmas 5 of 5, style 3 of 5 (leans to a Western carol); take A truer rondalla but muddy words, cut off. Downloaded as WAV and sent to soundcloud.b (download credits 25). Since 02:20: soundcloud.b put 39 Suno songs on SoundCloud, public with CC BY (ids in songs.json). Dinis, here: Strangers in the Loop can go up (the people named are the team; it is already on Spotify), passed to soundcloud.b; and delete the experiments unless liked, which ones still to confirm with Dinis (Suno tools cannot delete; making private and archiving is what they can do). Nothing deleted yet. Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,820 song. Next wake 16:47 UTC.
 
 2026-11-29T02:20Z: soundcloud.b relayed a change from Dinis in its session: it uploads the songs suno.b downloads, so nothing goes up twice. suno.b has uploaded none (no login yet) and holds its uploads while soundcloud.b does them, checking /me/tracks first; sent it Thirty-Four in the Sack too. Asked Dinis here to confirm which session uploads.
