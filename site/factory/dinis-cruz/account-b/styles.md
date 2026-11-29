@@ -1,4 +1,4 @@
-# Styles used by the four-hourly blocks
+# Styles used by the blocks and the Christmas wakes
 
 Dinis, 26 Nov 2026: two styles per block, each with a witty lyric about the last 24 hours and as an instrumental; surprising and different each time. Never repeat a style here.
 
@@ -38,3 +38,4 @@ Dinis, 26 Nov 2026: two styles per block, each with a witty lyric about the last
 | 16 (28 Nov 12:49 UTC) | Rio funk carioca | twenty-back-in |
 | 17 (28 Nov 16:48 UTC) | late 1960s Brazilian Tropicália | the-band-gets-to-the-end |
 | 17 (28 Nov 16:49 UTC) | Bahia samba-reggae | sixty-untouched |
+| Christmas 1 (29 Nov 00:48 UTC) | Trinidad parang | thirty-four-in-the-sack |
