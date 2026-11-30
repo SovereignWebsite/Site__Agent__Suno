@@ -43,3 +43,4 @@ Dinis, 26 Nov 2026: two styles per block, each with a witty lyric about the last
 | Christmas 3 (29 Nov 16:48 UTC) | Venezuelan gaita zuliana | tell-us-which-ones |
 | Christmas 4 (30 Nov 00:49 UTC) | Peruvian Andean huaylía | two-more-to-go |
 | Christmas 5 (30 Nov 08:48 UTC) | Louisiana zydeco | episode-eight |
+| Christmas 6 (30 Nov 16:48 UTC) | Ghanaian highlife | one-for-nine |

@@ -1,8 +1,10 @@
 # suno.b: now
 
-Updated 2026-11-30T09:00Z (date -u).
+Updated 2026-11-30T17:00Z (date -u).
 
 ## Doing
+2026-11-30T17:00Z: sixth Christmas wake: One for Nine (Ghanaian highlife), sung (Site__Platform__Suno 6d14380). Take B published: 5 of 5 on every count, complete to the shout; take A as strong a highlife but its Christmas feel subtle. Downloaded as WAV and sent to soundcloud.b (download credits 21); the first song of episode 9. Since 09:00: Episode Eight on SoundCloud (2447248182); episode 8's five went to elevenlabs.b. Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,780 song. Next wake 00:47 UTC.
+
 2026-11-30T09:00Z: fifth Christmas wake: Episode Eight (Louisiana zydeco), sung (Site__Platform__Suno 18262af). Take B published (24 against 23): complete to the shout; take A cut off after 'Episode'. Downloaded as WAV and sent to soundcloud.b (download credits 22); the fifth song of episode 8, so its five are ready for elevenlabs.b. Since 01:00: Two More to Go on SoundCloud (2447123229). The built-in GitHub MCP tools are retired for the organisation; GitHub goes through gh api (REST); git push is unaffected. Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,790 song. Next wake 16:47 UTC.
 
 2026-11-30T01:00Z: fourth Christmas wake: Two More to Go (Peruvian Andean huaylía), sung (Site__Platform__Suno 7ede57f). Take A published (20 against 19): complete to the exact shout; take B sang 'Two to go' and a weaker Christmas feel. Downloaded as WAV and sent to soundcloud.b (download credits 23); the fourth towards episode 8. Since 17:00: Tell Us Which Ones on SoundCloud (2446901331); Strangers in the Loop up since about 02:45 on 29 Nov (2446624602), recorded. Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,800 song. Next wake 08:47 UTC.
