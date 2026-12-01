@@ -46,3 +46,4 @@ Dinis, 26 Nov 2026: two styles per block, each with a witty lyric about the last
 | Christmas 6 (30 Nov 16:48 UTC) | Ghanaian highlife | one-for-nine |
 | Christmas 7 (1 Dec 00:48 UTC) | Mexican mariachi posada | two-for-nine |
 | Christmas 8 (1 Dec 08:48 UTC) | Swedish folk polska | three-for-nine |
+| PrompTugal 1 (1 Dec) | modern Portuguese pop (European Portuguese) | noticias-de-portugal |

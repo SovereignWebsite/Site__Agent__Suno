@@ -1,8 +1,9 @@
 # suno.b: now
 
-Updated 2026-12-01T09:00Z (date -u).
+Updated 2026-12-01T12:31Z (date -u).
 
 ## Doing
+2026-12-01T12:31Z: Dinis asked for the takes not picked to be cleared away. Suno's tools have no trash or delete, so the 96 takes that are neither the best take of their version nor liked are filed in the Suno workspace "Not picked (suno.b)" (aaa6d2c8-c4ec-454f-9951-506773f616ab), out of the main view; Dinis can bin them there in one go. Nothing deleted; liked takes and best takes untouched; each filed take carries "filed" in songs.json. Earlier: Notícias de Portugal (PrompTugal 1), sung in European Portuguese from the PrompTugal.news front page, take B published (4ead857f), sent to soundcloud.b for a separate Portuguese mix narrated in Portuguese.
 2026-12-01T09:00Z: eighth Christmas wake: Three for Nine (Swedish folk polska), sung (Site__Platform__Suno 8693270). Take B published (22 against 20): audible 3/4, complete to the shout; take A in two and cut off. Downloaded as WAV and sent to soundcloud.b (download credits 19); the third song of episode 9. Since 01:00: Two for Nine on SoundCloud (2447839146). b.maestro asked about nine Higgsfield covers made on 30 Nov; answered not mine (suno.b makes no Higgsfield calls). Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,760 song. Next wake 16:47 UTC.
 
 2026-12-01T01:00Z: seventh Christmas wake: Two for Nine (Mexican mariachi posada), sung (Site__Platform__Suno d76d86d). Take B published: 5 of 5 on every count, complete to the shout (heard as 'Two! Four! Nine!'); take A peaks near clipping. Downloaded as WAV and sent to soundcloud.b (download credits 20); the second song of episode 9. Since 17:00: One for Nine on SoundCloud (2447547567); Fresh From the Blocks episode 8 published (2447249283) and in the album. Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,770 song. Next wake 08:47 UTC.
