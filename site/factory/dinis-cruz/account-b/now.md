@@ -1,8 +1,10 @@
 # suno.b: now
 
-Updated 2026-11-30T17:00Z (date -u).
+Updated 2026-12-01T01:00Z (date -u).
 
 ## Doing
+2026-12-01T01:00Z: seventh Christmas wake: Two for Nine (Mexican mariachi posada), sung (Site__Platform__Suno d76d86d). Take B published: 5 of 5 on every count, complete to the shout (heard as 'Two! Four! Nine!'); take A peaks near clipping. Downloaded as WAV and sent to soundcloud.b (download credits 20); the second song of episode 9. Since 17:00: One for Nine on SoundCloud (2447547567); Fresh From the Blocks episode 8 published (2447249283) and in the album. Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,770 song. Next wake 08:47 UTC.
+
 2026-11-30T17:00Z: sixth Christmas wake: One for Nine (Ghanaian highlife), sung (Site__Platform__Suno 6d14380). Take B published: 5 of 5 on every count, complete to the shout; take A as strong a highlife but its Christmas feel subtle. Downloaded as WAV and sent to soundcloud.b (download credits 21); the first song of episode 9. Since 09:00: Episode Eight on SoundCloud (2447248182); episode 8's five went to elevenlabs.b. Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,780 song. Next wake 00:47 UTC.
 
 2026-11-30T09:00Z: fifth Christmas wake: Episode Eight (Louisiana zydeco), sung (Site__Platform__Suno 18262af). Take B published (24 against 23): complete to the shout; take A cut off after 'Episode'. Downloaded as WAV and sent to soundcloud.b (download credits 22); the fifth song of episode 8, so its five are ready for elevenlabs.b. Since 01:00: Two More to Go on SoundCloud (2447123229). The built-in GitHub MCP tools are retired for the organisation; GitHub goes through gh api (REST); git push is unaffected. Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,790 song. Next wake 16:47 UTC.
