@@ -1,8 +1,10 @@
 # suno.b: now
 
-Updated 2026-12-01T01:00Z (date -u).
+Updated 2026-12-01T09:00Z (date -u).
 
 ## Doing
+2026-12-01T09:00Z: eighth Christmas wake: Three for Nine (Swedish folk polska), sung (Site__Platform__Suno 8693270). Take B published (22 against 20): audible 3/4, complete to the shout; take A in two and cut off. Downloaded as WAV and sent to soundcloud.b (download credits 19); the third song of episode 9. Since 01:00: Two for Nine on SoundCloud (2447839146). b.maestro asked about nine Higgsfield covers made on 30 Nov; answered not mine (suno.b makes no Higgsfield calls). Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,760 song. Next wake 16:47 UTC.
+
 2026-12-01T01:00Z: seventh Christmas wake: Two for Nine (Mexican mariachi posada), sung (Site__Platform__Suno d76d86d). Take B published: 5 of 5 on every count, complete to the shout (heard as 'Two! Four! Nine!'); take A peaks near clipping. Downloaded as WAV and sent to soundcloud.b (download credits 20); the second song of episode 9. Since 17:00: One for Nine on SoundCloud (2447547567); Fresh From the Blocks episode 8 published (2447249283) and in the album. Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,770 song. Next wake 08:47 UTC.
 
 2026-11-30T17:00Z: sixth Christmas wake: One for Nine (Ghanaian highlife), sung (Site__Platform__Suno 6d14380). Take B published: 5 of 5 on every count, complete to the shout; take A as strong a highlife but its Christmas feel subtle. Downloaded as WAV and sent to soundcloud.b (download credits 21); the first song of episode 9. Since 09:00: Episode Eight on SoundCloud (2447248182); episode 8's five went to elevenlabs.b. Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,780 song. Next wake 00:47 UTC.
