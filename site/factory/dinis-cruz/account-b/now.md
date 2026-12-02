@@ -1,8 +1,9 @@
 # suno.b: now
 
-Updated 2026-12-01T16:55Z (date -u).
+Updated 2026-12-02T00:20Z (date -u).
 
 ## Doing
+2026-12-02T00:20Z: at Dinis's word ("yes, make the Portuguese set"), made the PrompTugal bulletin set, all instrumental and private on Suno: opening 49fa00bc (7 s), bed 2492e4a7 (90 s, loopable), closing b893b001 (20 s). 25 song credits, 3 downloads; sent to soundcloud.b and elevenlabs.b with sizes and sha256. Other takes filed in Not picked. Credits: 9,715 song, 14 downloads.
 2026-12-01T16:55Z: ninth Christmas wake: Ninety-Six in the Cupboard (Jamaican mento), sung (Site__Platform__Suno). Take A published (22 against 21, the cleaner mix; both complete to the shout); take B filed in Not picked. Downloaded as WAV and sent to soundcloud.b for Fresh From the Blocks (episode 9, fourth of five). Likes unchanged at ten. Credits: 9,740 song, 17 downloads.
 2026-12-01T12:31Z: Dinis asked for the takes not picked to be cleared away. Suno's tools have no trash or delete, so the 96 takes that are neither the best take of their version nor liked are filed in the Suno workspace "Not picked (suno.b)" (aaa6d2c8-c4ec-454f-9951-506773f616ab), out of the main view; Dinis can bin them there in one go. Nothing deleted; liked takes and best takes untouched; each filed take carries "filed" in songs.json. Earlier: Notícias de Portugal (PrompTugal 1), sung in European Portuguese from the PrompTugal.news front page, take B published (4ead857f), sent to soundcloud.b for a separate Portuguese mix narrated in Portuguese.
 2026-12-01T09:00Z: eighth Christmas wake: Three for Nine (Swedish folk polska), sung (Site__Platform__Suno 8693270). Take B published (22 against 20): audible 3/4, complete to the shout; take A in two and cut off. Downloaded as WAV and sent to soundcloud.b (download credits 19); the third song of episode 9. Since 01:00: Two for Nine on SoundCloud (2447839146). b.maestro asked about nine Higgsfield covers made on 30 Nov; answered not mine (suno.b makes no Higgsfield calls). Still waiting on Dinis: which experiments to delete (nothing deleted). Playlists rebuilt (none refused); likes unchanged (ten). Credits 9,760 song. Next wake 16:47 UTC.
