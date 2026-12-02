@@ -1,8 +1,9 @@
 # suno.b: now
 
-Updated 2026-12-02T00:20Z (date -u).
+Updated 2026-12-02T00:55Z (date -u).
 
 ## Doing
+2026-12-02T00:55Z: tenth Christmas wake: Eighteen Under (Polish góral carol), sung. Version 1 missed the style (pop and dance, 1 of 5), so a second version with style influence 0.9 and variety 0; its take A published (21 against 18). Downloaded as WAV and sent to soundcloud.b: the fifth song of episode 9. Others filed in Not picked. Likes unchanged at ten. Credits: 9,695 song, 13 downloads.
 2026-12-02T00:20Z: at Dinis's word ("yes, make the Portuguese set"), made the PrompTugal bulletin set, all instrumental and private on Suno: opening 49fa00bc (7 s), bed 2492e4a7 (90 s, loopable), closing b893b001 (20 s). 25 song credits, 3 downloads; sent to soundcloud.b and elevenlabs.b with sizes and sha256. Other takes filed in Not picked. Credits: 9,715 song, 14 downloads.
 2026-12-01T16:55Z: ninth Christmas wake: Ninety-Six in the Cupboard (Jamaican mento), sung (Site__Platform__Suno). Take A published (22 against 21, the cleaner mix; both complete to the shout); take B filed in Not picked. Downloaded as WAV and sent to soundcloud.b for Fresh From the Blocks (episode 9, fourth of five). Likes unchanged at ten. Credits: 9,740 song, 17 downloads.
 2026-12-01T12:31Z: Dinis asked for the takes not picked to be cleared away. Suno's tools have no trash or delete, so the 96 takes that are neither the best take of their version nor liked are filed in the Suno workspace "Not picked (suno.b)" (aaa6d2c8-c4ec-454f-9951-506773f616ab), out of the main view; Dinis can bin them there in one go. Nothing deleted; liked takes and best takes untouched; each filed take carries "filed" in songs.json. Earlier: Notícias de Portugal (PrompTugal 1), sung in European Portuguese from the PrompTugal.news front page, take B published (4ead857f), sent to soundcloud.b for a separate Portuguese mix narrated in Portuguese.
