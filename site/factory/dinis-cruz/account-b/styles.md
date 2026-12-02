@@ -49,3 +49,4 @@ Dinis, 26 Nov 2026: two styles per block, each with a witty lyric about the last
 | PrompTugal 1 (1 Dec) | modern Portuguese pop (European Portuguese) | noticias-de-portugal |
 | Christmas 9 (1 Dec 16:48 UTC) | Jamaican mento | ninety-six-in-the-cupboard |
 | Christmas 10 (2 Dec 00:48 UTC) | Polish góral highland carol | eighteen-under |
+| Christmas 11 (2 Dec 08:48 UTC) | 1970s Ethiopian ethio-jazz (Genna) | one-for-ten |

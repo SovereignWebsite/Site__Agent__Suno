@@ -1,8 +1,9 @@
 # suno.b: now
 
-Updated 2026-12-02T00:55Z (date -u).
+Updated 2026-12-02T08:55Z (date -u).
 
 ## Doing
+2026-12-02T08:55Z: eleventh Christmas wake: One for Ten (Ethiopian ethio-jazz), sung, first of episode 10. Take A missed the style (2 of 5); take B published (style 4, a stray word and an open ending). Sent to soundcloud.b. Eighteen Under is on SoundCloud (2448474246); episode 9 went to elevenlabs.b. One download credit was spent overnight by another session (13 to 12); asked soundcloud.b. Credits: 9,685 song, 11 downloads.
 2026-12-02T00:55Z: tenth Christmas wake: Eighteen Under (Polish góral carol), sung. Version 1 missed the style (pop and dance, 1 of 5), so a second version with style influence 0.9 and variety 0; its take A published (21 against 18). Downloaded as WAV and sent to soundcloud.b: the fifth song of episode 9. Others filed in Not picked. Likes unchanged at ten. Credits: 9,695 song, 13 downloads.
 2026-12-02T00:20Z: at Dinis's word ("yes, make the Portuguese set"), made the PrompTugal bulletin set, all instrumental and private on Suno: opening 49fa00bc (7 s), bed 2492e4a7 (90 s, loopable), closing b893b001 (20 s). 25 song credits, 3 downloads; sent to soundcloud.b and elevenlabs.b with sizes and sha256. Other takes filed in Not picked. Credits: 9,715 song, 14 downloads.
 2026-12-01T16:55Z: ninth Christmas wake: Ninety-Six in the Cupboard (Jamaican mento), sung (Site__Platform__Suno). Take A published (22 against 21, the cleaner mix; both complete to the shout); take B filed in Not picked. Downloaded as WAV and sent to soundcloud.b for Fresh From the Blocks (episode 9, fourth of five). Likes unchanged at ten. Credits: 9,740 song, 17 downloads.
