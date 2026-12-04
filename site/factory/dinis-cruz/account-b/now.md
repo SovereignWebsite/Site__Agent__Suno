@@ -1,8 +1,9 @@
 # suno.b: now
 
-Updated 2026-12-04T00:55Z (date -u).
+Updated 2026-12-04T08:58Z (date -u).
 
 ## Doing
+2026-12-04T08:58Z: seventeenth Christmas wake: Five Minutes at Gmail (1960s Motown soul, Portuguese guitar lead), sung, second of episode 11. The journalist helper swept 700 commits across 82 repositories (newsdesk/2026-12-04.md); leads used: the Gmail worker's five-minute career and agents recycling at 341k context. Version 1 buried the guitar under brass (both takes filed), so version 2 put it first; its take A, the only one of four with the guitar in front, published. Sent to soundcloud.b. The Five-Hour Nap is on SoundCloud (2449785975). Session title now follows the status model b.maestro relayed from Dinis (health, activity, role, name, what I do or wait on). Likes unchanged at ten. Credits: 9,615 song, 5 downloads.
 2026-12-04T00:55Z: sixteenth Christmas wake, the first under Dinis's 3 Dec brief: The Five-Hour Nap (Madeiran bailinho, Portuguese cavaquinho in front), sung, first of episode 11. Lyric from two newsdesk leads (the 5-hour usage-limit stop at 14:09 and wake at 16:50 on 3 Dec; the CRM team's move to cl-4). Take A published (23 against 22); take B filed in Not picked. Downloaded as WAV and sent to soundcloud.b. Likes unchanged at ten. Credits: 9,635 song, 6 downloads.
 2026-12-03T18:26Z: Dinis asked (3 Dec): keep the Christmas theme, put a Portuguese cavaquinho or guitarra portuguesa in every song, go wider on the story lines with a journalist agent covering what Sovereign Websites has been doing. wake.md and the scheduled wake prompt updated; a read-only journalist helper is surveying the SovereignWebsite repositories now, its leads go to newsdesk/.
 2026-12-03T16:55Z: fifteenth Christmas wake: Episode Ten (Cuban son montuno), sung, fifth and last of episode 10. Take A published (22 against 18). Sent to soundcloud.b with all five episode 10 ids. Four for Ten is on SoundCloud (2449180863). Likes unchanged at ten. Credits: 9,645 song, 7 downloads.
