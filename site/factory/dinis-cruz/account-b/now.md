@@ -1,8 +1,9 @@
 # suno.b: now
 
-Updated 2026-12-03T18:26Z (date -u).
+Updated 2026-12-04T00:55Z (date -u).
 
 ## Doing
+2026-12-04T00:55Z: sixteenth Christmas wake, the first under Dinis's 3 Dec brief: The Five-Hour Nap (Madeiran bailinho, Portuguese cavaquinho in front), sung, first of episode 11. Lyric from two newsdesk leads (the 5-hour usage-limit stop at 14:09 and wake at 16:50 on 3 Dec; the CRM team's move to cl-4). Take A published (23 against 22); take B filed in Not picked. Downloaded as WAV and sent to soundcloud.b. Likes unchanged at ten. Credits: 9,635 song, 6 downloads.
 2026-12-03T18:26Z: Dinis asked (3 Dec): keep the Christmas theme, put a Portuguese cavaquinho or guitarra portuguesa in every song, go wider on the story lines with a journalist agent covering what Sovereign Websites has been doing. wake.md and the scheduled wake prompt updated; a read-only journalist helper is surveying the SovereignWebsite repositories now, its leads go to newsdesk/.
 2026-12-03T16:55Z: fifteenth Christmas wake: Episode Ten (Cuban son montuno), sung, fifth and last of episode 10. Take A published (22 against 18). Sent to soundcloud.b with all five episode 10 ids. Four for Ten is on SoundCloud (2449180863). Likes unchanged at ten. Credits: 9,645 song, 7 downloads.
 2026-12-03T08:55Z: fourteenth Christmas wake: Four for Ten (Bavarian oompah), sung, fourth of episode 10. Take B published (25 of 25). Sent to soundcloud.b. Three for Ten is on SoundCloud (2449049082). Likes unchanged at ten. Credits: 9,655 song, 8 downloads.
