@@ -5,3 +5,6 @@ Account: Suno @diniscruz_agent, Platinum Plan (switched by Dinis, 2026-12-04 abo
 | When (UTC) | What | Song credits | Download credits | Take ids | For whom |
 |---|---|---|---|---|---|
 | 2026-12-04T22:20Z | Opening balance | 15,000 | 120 | | |
+| 2026-12-04T22:24Z | Padel reel cue, 2 generations (4 takes), v6 | 20 | 0 | 9deb81d3, 987900b8, b15b007d, f57b172f | cl-8.padel.sound |
+| 2026-12-04T22:27Z | F-0004 soundtrack, 1 generation (2 takes), v6 | 10 | 0 | 235894c9, fe5f1ba8 | cl-8.services (F-0004) |
+| 2026-12-04T22:29Z | Balance read from account-usage | 14,970 | 120 | | |

@@ -1,6 +1,6 @@
 # cl-8.suno@dinis: now
 
-Updated 2026-12-04T22:20Z (date -u).
+Updated 2026-12-04T22:30Z (date -u).
 
 ## Doing
 Started (gen 1). Key 707fcfb; area fe37209. Bound by record de7b36c (A and B); role.md now carries its never list. Note: my first area push (fe37209) went out before I had listed my role to cl-8.decisions and sent role.md to cl-8.counsel; both done at 21:40Z.
@@ -10,6 +10,9 @@ Started (gen 1). Key 707fcfb; area fe37209. Bound by record de7b36c (A and B); r
 2. cl-8.counsel answered: agree with conditions (f10364c); conditions added to role.md.
 3. **Suno access, from Dinis, in this session**: the claude.ai "Suno MCP" connector (no key needed) or, if a key, the credential form. Which account pays, and a credit limit in his words.
 4. **Briefs**: F-0004 received via my conductor: Site__Factory dev c5e9c34, requests/F-0004/briefs/soundtrack.md (instrumental about 77 s, no vocals, no artist imitation, fictional names; about 10 credits plus 2 to download). Site__Factory is private: I will attach it read-only when I have access to run. Outputs go as private drafts to requests/F-0004/outputs/. Credit limit to confirm with Dinis (services cites his 19:20:14Z "you can spend credits"). Padel: cl-8.padel.sound gen 1 (session_015gaHdd87HkCP4SctrnRdpY) sends briefs as a committed file plus a message, copying my conductor; first expected: about 30 s instrumental, 120 bpm. Quote first, generate only after Dinis's yes.
+
+## First runs (22:24 to 22:30Z)
+At Dinis's yes: padel reel cue (4 takes, 20 credits) and F-0004 soundtrack (2 takes, 10 credits), all private, no downloads. Takes, prompts and listening-tool checks in takes.md; log in spend.md. Balance 14,970 song, 120 downloads. Picks sent to the requesters; a download waits for the requester's pick and Dinis's yes per take. The F-0004 brief is in SovereignWeb-Site/Site__Factory (public; I had looked in the wrong organisation).
 
 ## Account changed (22:20Z)
 Dinis switched the connector to a new account: @diniscruz_agent, Platinum Plan, 15,000 song credits, 120 download credits, 20,000 visuals credits, renews 2027-01-04T22:14Z; library empty. He asked for great care with downloads: rules in role.md, log in spend.md.
