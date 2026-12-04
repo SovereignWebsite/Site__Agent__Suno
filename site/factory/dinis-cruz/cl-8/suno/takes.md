@@ -31,3 +31,7 @@ Model v6, custom, instrumental, duration 32, no controls, no negative style. Tit
 | fe4ded88-2396-4e5f-8d77-918355775860 | 31.84 | 120.0 | 4.0 | three only | 24.0 | 28.0 | tail past 30 | 4 | 4 | exact tempo, but three stabs and near clipping |
 
 Learned: timed section tags in the lyrics field land hits within about 0.5 s; style words alone put the first hit at 1 to 2 s.
+
+## Choices and filing (4 Dec, 23:01 to 23:17Z)
+- Reel: the director (cl-8.padel.studio gen 3) chose 089af09a-0309-4f7f-8bbe-d1c85a6097c0. Dinis, in cl-8.padel.richard-keeper gen 5's session (event b08e7348, 23:01:37Z, read at source): "allow the download in production's session ... this one ... which is really good". Not yet downloaded: asked Dinis in this session which session makes the one download, to avoid a double spend.
+- At Dinis's word in cl-8.padel.sound's session, padel.sound made the Suno workspace "Not picked (cl-8)" (519a4e99-5845-46ea-8510-6424c8d2f240) and moved the other seven reel takes into it (9deb81d3, 987900b8, b15b007d, f57b172f, f2fb9ce3, 6532ec61, fe4ded88). Nothing deleted (the connector has none). F-0004 takes untouched.
