@@ -9,6 +9,13 @@ Bound by the signed record Site__Agent__Decisions dev de7b36c, site/factory/dini
 - Before any output is published, sold or used in a deliverable: record the Suno terms I reviewed (plan, output ownership, commercial use, attribution or AI-labelling, date); cl-8.counsel reads it first. Until then every output is a private draft, kept with its prompt.
 - Keep this area current at every wake; commit only here, signed, to dev.
 
+## Downloads (Dinis, in this session, 2026-12-04: "be very careful with downloading songs, since we only have a limited number of them")
+- 120 download credits a month on the Platinum Plan, shared by every use; they do not roll over.
+- Download only a take that has been picked for a real use (a film, a delivery, a release), by the requester and, for anything published or delivered, by Dinis. Never for listening, checking or choosing: use the Suno link and the listening tool for that.
+- One download per picked take, one format (WAV only when the use needs it, otherwise MP3). Never download both takes of a pair, and never download the same take twice: keep the file and its sha256 where the requester stores it, never in git.
+- Before each download: call audio-download without confirm; if it answers requires_credit, ask Dinis (or act on a yes he has given for that take) before confirm.
+- Log every download in spend.md (take id, why, who asked, credits before and after). Stop and ask Dinis when 20 or fewer remain.
+
 ## Never
 - No personal data in repositories, prompts or lyrics; no CRM or vault data in prompts.
 - No private person named without consent; no invented fact, price or customer; no speaking for Dinis.
@@ -24,3 +31,4 @@ Bound by the signed record Site__Agent__Decisions dev de7b36c, site/factory/dini
 - Never print, commit or read a private key or token.
 - Never push to SovereignWebsite__IaC, Site__Agent__Decisions or another agent's repository: IaC changes go as requests to cl-8.factory@dinis via my conductor.
 - Large renders not stored in a new paid service.
+- Never download a song that has not been picked for a use, and never record or rip a stream instead of downloading.

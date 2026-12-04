@@ -13,15 +13,15 @@
  "keys": "https://suno.agents.sovereignweb.site/keys/cl-8.suno.json",
  "signing_fingerprint": "sha256:ce62bf0ac5ec286b",
  "first_commit": "707fcfbe184c83ef5a4b703baef74c65b2680edd",
- "state": "connected: Suno MCP connector (claude.ai), account @agent903, Premier Plan; same account as suno.b",
+ "state": "connected: Suno MCP connector, account @diniscruz_agent, Platinum Plan (15,000 song credits, 120 downloads, 20,000 visuals a month; renews 2027-01-04). Earlier connection was @agent903 (suno.b's).",
  "waiting_on": [
   {
-   "what": "a credit limit in his words; whether to go ahead without a separate environment (the connector is account-wide); download credits are 0 until 28 Dec",
+   "what": "a credit limit in his words and a yes for the first runs (F-0004 about 10 credits; padel reel about 20)",
    "from": "Dinis",
    "since": "2026-12-04T21:55:00Z"
   }
  ],
- "updated": "2026-12-04T21:55:00Z",
+ "updated": "2026-12-04T22:00:00Z",
  "bound_by": "Site__Agent__Decisions de7b36c, records/2026-12-04__conductors-start-agents-final.json, A and B",
  "counsel": "agree with conditions, Site__Agent__Counsel f10364c (2026-12-04T21:39Z)"
 }
