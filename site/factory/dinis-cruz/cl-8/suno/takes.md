@@ -34,4 +34,5 @@ Learned: timed section tags in the lyrics field land hits within about 0.5 s; st
 
 ## Choices and filing (4 Dec, 23:01 to 23:17Z)
 - Reel: the director (cl-8.padel.studio gen 3) chose 089af09a-0309-4f7f-8bbe-d1c85a6097c0. Dinis, in cl-8.padel.richard-keeper gen 5's session (event b08e7348, 23:01:37Z, read at source): "allow the download in production's session ... this one ... which is really good". Not yet downloaded: asked Dinis in this session which session makes the one download, to avoid a double spend.
+- 23:2xZ: Dinis asked cl-8.padel.sound in its session to download the song; padel.sound makes the ONE download of 089af09a there. I make no download of it.
 - At Dinis's word in cl-8.padel.sound's session, padel.sound made the Suno workspace "Not picked (cl-8)" (519a4e99-5845-46ea-8510-6424c8d2f240) and moved the other seven reel takes into it (9deb81d3, 987900b8, b15b007d, f57b172f, f2fb9ce3, 6532ec61, fe4ded88). Nothing deleted (the connector has none). F-0004 takes untouched.
