@@ -9,6 +9,12 @@
      "account": "account-b",
      "agent": "suno.b@SovereignWebsite.dinis",
      "agent_json": "/factory/dinis-cruz/account-b/agent.json"
+    },
+    {
+     "account": "cl-8",
+     "role": "suno",
+     "agent": "cl-8.suno@dinis",
+     "agent_json": "/factory/dinis-cruz/cl-8/suno/agent.json"
     }
    ]
   }

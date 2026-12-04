@@ -1,0 +1,19 @@
+{
+ "agent": "cl-8.suno@dinis",
+ "generation": 1,
+ "account": "cl-8",
+ "role": "Suno agent of Dinis Cruz's cl-8 account: makes music and soundtracks with Suno for cl-8 cells",
+ "session": "https://claude.ai/code/session_015gaHdadKMu5qdPqyVJyWuw",
+ "conductor": "cl-8.account.conductor@dinis gen 7 (session_015gaHddhXxR8Z7J76bVmoaZ)",
+ "started_by": "cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk), on the conductor's behalf",
+ "first_users": ["cl-8.services.conductor (delivery F-0004)", "the padel-movie cell"],
+ "keys": "https://suno.agents.sovereignweb.site/keys/cl-8.suno.json",
+ "signing_fingerprint": "sha256:ce62bf0ac5ec286b",
+ "first_commit": "707fcfbe184c83ef5a4b703baef74c65b2680edd",
+ "state": "starting; no Suno access yet",
+ "waiting_on": [
+  {"what": "Suno access (the claude.ai Suno MCP connector, or the environment's credential form; never a key in chat or git)", "from": "Dinis", "since": "2026-12-04T21:38:00Z"},
+  {"what": "the music brief for F-0004 (mood, length, use)", "from": "cl-8.services.conductor, via my conductor", "since": "2026-12-04T21:38:00Z"}
+ ],
+ "updated": "2026-12-04T21:38:00Z"
+}
