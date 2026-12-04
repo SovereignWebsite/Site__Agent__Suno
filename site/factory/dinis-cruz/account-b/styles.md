@@ -56,3 +56,4 @@ Dinis, 26 Nov 2026: two styles per block, each with a witty lyric about the last
 | Christmas 15 (3 Dec 16:47 UTC) | Cuban son montuno parranda | episode-ten |
 | Christmas 16 (4 Dec 00:47 UTC) | Madeiran bailinho, cavaquinho in front | the-five-hour-nap |
 | Christmas 17 (4 Dec 08:48 UTC) | 1960s Motown Christmas soul, guitarra portuguesa lead | five-minutes-at-gmail |
+| Christmas 18 (4 Dec 16:47 UTC) | 1950s rockabilly, guitarra portuguesa lead (first weather song) | colder-than-london |
