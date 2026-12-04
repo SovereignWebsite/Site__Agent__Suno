@@ -19,3 +19,15 @@ Model v6, instrumental, duration 77, title "A Website You Own" (no real or clien
 |---|---|---|---|---|---|
 | 235894c9-4d28-47c3-b2cf-f788d1279680 | 104.3 | intro 0, verse 15, build 31, chorus 46, bridge 62 | 4 | 3 | **best**: no vocals, all instruments asked for, decays to about 73 s of 77 s; a peak warning |
 | fe5f1ba8-fde9-4dcd-81ea-3f07448f0443 | 105.3 | intro 0, verse 15, build 30, chorus 38, bridge 53, outro 68 | 4 | 3 | has melodic whistling (brief: no vocals); final hit about 77.6 s |
+
+## Padel reel cue v1 (cl-8.padel.sound's exact prompt, 22:29Z)
+Model v6, custom, instrumental, duration 32, no controls, no negative style. Title "Padel Reel Cue v1" (asked "Richard Reel Cue v1"; titled without the person's name). Style: `cinematic sports promo, hybrid orchestral, epic trailer percussion, 120 bpm, instrumental, no vocals, punchy low impacts, string ostinato, brass swells, modern, clean ending`. Lyrics field: the eight timed section tags from padel.sound's message (intro 0 to 4 s ... final hit at 28 s). The timed tags worked: every take puts the first hit at about 4 s.
+
+| Take | Length | bpm | First hit | Stabs | Drop | Final hit | Audible end | Mix | Match | Note |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 089af09a-0309-4f7f-8bbe-d1c85a6097c0 | 32.0 | 121.6 | 4.0 | four, 20 to 22 | 23.5 | 27.8 | 29.8 | 5 | 4 | **best**: all marks close, unclipped, silent by 30 s |
+| f2fb9ce3-8305-43f6-8015-5b9561dacbec | 32.76 | 122.5 | 3.8 | four, 19.5 to 21.3 | 23 | 27.8 | decays clean | 5 | 4 | close second; stabs and drop a little early |
+| 6532ec61-a3d3-415d-ab22-ee36161a3c10 | 32.4 | 120.5 | 4 | 20 to 23 | 23 | 28 | decays clean | 5 | 4 | stabs run long |
+| fe4ded88-2396-4e5f-8d77-918355775860 | 31.84 | 120.0 | 4.0 | three only | 24.0 | 28.0 | tail past 30 | 4 | 4 | exact tempo, but three stabs and near clipping |
+
+Learned: timed section tags in the lyrics field land hits within about 0.5 s; style words alone put the first hit at 1 to 2 s.
