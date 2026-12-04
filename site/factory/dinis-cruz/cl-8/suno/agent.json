@@ -26,16 +26,12 @@
    "since": "2026-12-04T21:38:00Z"
   },
   {
-   "what": "answer on role.md before any sign-in",
-   "from": "cl-8.counsel",
-   "since": "2026-12-04T21:40:00Z"
-  },
-  {
    "what": "the F-0004 brief",
    "from": "cl-8.services.conductor, via my conductor",
    "since": "2026-12-04T21:38:00Z"
   }
  ],
- "updated": "2026-12-04T21:40:00Z",
- "bound_by": "Site__Agent__Decisions de7b36c, records/2026-12-04__conductors-start-agents-final.json, A and B"
+ "updated": "2026-12-04T21:41:00Z",
+ "bound_by": "Site__Agent__Decisions de7b36c, records/2026-12-04__conductors-start-agents-final.json, A and B",
+ "counsel": "agree with conditions, Site__Agent__Counsel f10364c (2026-12-04T21:39Z)"
 }
