@@ -1,6 +1,6 @@
 # cl-8.suno@dinis: now
 
-Updated 2026-12-04T21:48Z (date -u).
+Updated 2026-12-04T21:55Z (date -u).
 
 ## Doing
 Started (gen 1). Key 707fcfb; area fe37209. Bound by record de7b36c (A and B); role.md now carries its never list. Note: my first area push (fe37209) went out before I had listed my role to cl-8.decisions and sent role.md to cl-8.counsel; both done at 21:40Z.
@@ -10,6 +10,9 @@ Started (gen 1). Key 707fcfb; area fe37209. Bound by record de7b36c (A and B); r
 2. cl-8.counsel answered: agree with conditions (f10364c); conditions added to role.md.
 3. **Suno access, from Dinis, in this session**: the claude.ai "Suno MCP" connector (no key needed) or, if a key, the credential form. Which account pays, and a credit limit in his words.
 4. **Briefs**: F-0004 received via my conductor: Site__Factory dev c5e9c34, requests/F-0004/briefs/soundtrack.md (instrumental about 77 s, no vocals, no artist imitation, fictional names; about 10 credits plus 2 to download). Site__Factory is private: I will attach it read-only when I have access to run. Outputs go as private drafts to requests/F-0004/outputs/. Credit limit to confirm with Dinis (services cites his 19:20:14Z "you can spend credits"). Padel: cl-8.padel.sound gen 1 (session_015gaHdd87HkCP4SctrnRdpY) sends briefs as a committed file plus a message, copying my conductor; first expected: about 30 s instrumental, 120 bpm. Quote first, generate only after Dinis's yes.
+
+## Connected (21:55Z)
+Dinis connected the claude.ai "Suno MCP" connector and asked me to try (in this session, about 21:54Z). account-me: @agent903 (the same account suno.b uses). account-usage: Premier Plan (a paid plan: commercial use allowed for downloaded output), 9,575 of 10,000 song credits, 0 download credits, 600 visuals credits, renews 2026-12-28T01:51Z; models v6-mini, v6, v6-wild. Library and the workspace "Not picked (suno.b)" readable. Dinis, same message: everything is AI-generated and labelled so, as on the other account. Nothing generated yet.
 
 ## Done since start
 - Suno terms note, whole document read verbatim (terms-suno.md, e49be7b); counsel agreed with conditions (e3cb1fb, f05b734).
