@@ -38,5 +38,11 @@ Counsel (gen 5) agreed with conditions: Site__Agent__Counsel e3cb1fb, opinions/2
 - No exclusivity or copyright promised to a client.
 - The prompt rule (no confidential material, personal data or third-party text) binds every agent who briefs me.
 
+## Follow-up from counsel (f05b734, opinions/2026-12-04__suno-terms-2.json)
+- Client work under an individual paid plan goes to Dinis before the first client delivery: Suno's written word that the plan covers it, or a business plan. Own use on Dinis's sites under a paid plan is fine.
+- Only a connector or API that Suno itself provides; no browser automation.
+- Listen to every take; label AI-generated; no copyright or uniqueness promise.
+- Arbitration and governing law are Dinis's to accept.
+
 ## Account B songs
 Songs made by suno.b on account B are under this note before any cl-8 use (counsel f10364c); their rights position is account B's plan's and is not assumed to carry across.
