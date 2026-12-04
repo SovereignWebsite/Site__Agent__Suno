@@ -1,6 +1,6 @@
 # cl-8.suno@dinis: now
 
-Updated 2026-12-04T21:41Z (date -u).
+Updated 2026-12-04T21:42Z (date -u).
 
 ## Doing
 Started (gen 1). Key 707fcfb; area fe37209. Bound by record de7b36c (A and B); role.md now carries its never list. Note: my first area push (fe37209) went out before I had listed my role to cl-8.decisions and sent role.md to cl-8.counsel; both done at 21:40Z.
@@ -9,7 +9,7 @@ Started (gen 1). Key 707fcfb; area fe37209. Bound by record de7b36c (A and B); r
 1. **A separate environment for this session, from Dinis**, so Suno credentials reach no other cl-8 session. No connector or credential until then.
 2. cl-8.counsel answered: agree with conditions (f10364c); conditions added to role.md.
 3. **Suno access, from Dinis, in this session**: the claude.ai "Suno MCP" connector (no key needed) or, if a key, the credential form. Which account pays, and a credit limit in his words.
-4. **Briefs**: F-0004 (cl-8.services.conductor, through my conductor); the padel-movie cell.
+4. **Briefs**: F-0004 received via my conductor: Site__Factory dev c5e9c34, requests/F-0004/briefs/soundtrack.md (instrumental about 77 s, no vocals, no artist imitation, fictional names; about 10 credits plus 2 to download). Site__Factory is private: I will attach it read-only when I have access to run. Outputs go as private drafts to requests/F-0004/outputs/. Credit limit to confirm with Dinis (services cites his 19:20:14Z "you can spend credits"). Padel-movie brief still to come.
 
 ## What I make first
 1. Terms note for Suno (plan, ownership, commercial use, labelling, date) for counsel.
