@@ -36,3 +36,11 @@ Learned: timed section tags in the lyrics field land hits within about 0.5 s; st
 - Reel: the director (cl-8.padel.studio gen 3) chose 089af09a-0309-4f7f-8bbe-d1c85a6097c0. Dinis, in cl-8.padel.richard-keeper gen 5's session (event b08e7348, 23:01:37Z, read at source): "allow the download in production's session ... this one ... which is really good". Not yet downloaded: asked Dinis in this session which session makes the one download, to avoid a double spend.
 - 23:2xZ: Dinis asked cl-8.padel.sound in its session to download the song; padel.sound makes the ONE download of 089af09a there. I make no download of it.
 - At Dinis's word in cl-8.padel.sound's session, padel.sound made the Suno workspace "Not picked (cl-8)" (519a4e99-5845-46ea-8510-6424c8d2f240) and moved the other seven reel takes into it (9deb81d3, 987900b8, b15b007d, f57b172f, f2fb9ce3, 6532ec61, fe4ded88). Nothing deleted (the connector has none). F-0004 takes untouched.
+
+## F-0013 "Not a Blank Page" (5 Dec, 11:11Z)
+Authority: Dinis in maestro gen 8's session (event 0d2ed082, 10:55:39Z, read at source by me): "do create one song using Suno ... then I'll hear it and I'll see if we download it"; record Site__Agent__Decisions 0271db5 (signed). Prompt verbatim from SovereignWeb-Site/Site__Factory 9290706 requests/F-0013/prompts/music-suno.txt: model v6, custom, style `modern acoustic pop, warm female vocal, light piano and guitar, steady 100 BPM, uplifting but understated, clean ending`, the site's own words as lyrics, duration 120 (not strict). Generic AI voice. No download.
+
+| Take | Length | bpm | Lyrics complete | Style | Mix | Best 60 s | Note |
+|---|---|---|---|---|---|---|---|
+| 45dc0cd2-357f-4df3-b252-33323d526833 | 119.4 | 100 | yes | 5 | 5 | 26.6 to 86.6 | **my pick**: spacious mix, clean ending |
+| 4ea916bc-2d4d-4388-b9a3-dbe70aebe0db | 119.0 | 101 | yes | 5 | 4 | 26 to 86 | long instrumental outro; peak near 0 dB |
