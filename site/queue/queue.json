@@ -1,6 +1,6 @@
 {
  "about": "Suno jobs for any Suno agent with access. Pull, take the first open job, do it. See README.md.",
- "updated": "2026-12-06T23:45:03Z",
+ "updated": "2026-12-06T23:45:42Z",
  "jobs": [
   {
    "id": "2026-12-06__cl-3__emoji-timelapse-music",
@@ -10,7 +10,7 @@
    "cell": {
     "account": "C",
     "cell": "cl-3 services",
-    "repository": "not yet named: asked of cl-3.services.conductor",
+    "repository": "https://github.com/SovereignWebsite/Site__Agent__Studio/tree/dev/site/factory/dinis-cruz/cl-3/video (cl-3.services.video's project area; vault usupzx9j, read key in vaults.json; interim until a services cell repository exists)",
     "client": "cl-3.services.video@dinis"
    },
    "brief": "https://github.com/SovereignWebsite/Site__Platform__Suno/blob/dev/site/factory/dinis-cruz/cl-3/suno/briefs/emoji-timelapse-v0.2.md",
