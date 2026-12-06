@@ -20,7 +20,10 @@
   {
    "repo": "SovereignWebsite/Site__Platform__Suno",
    "branch": "dev",
-   "use": "briefs and ledger"
+   "role": "platform (2nd): briefs and ledger",
+   "access": "push",
+   "push_needed": true,
+   "checked": "2026-12-06T23:35:16Z (pushed 4c94117)"
   }
  ],
  "key": {
@@ -82,7 +85,7 @@
    "source": "security review, Site__Agent__Maestro 5675587, as relayed"
   }
  ],
- "updated_at": "2026-12-06T23:29:07Z",
+ "updated_at": "2026-12-06T23:35:16Z",
  "repositories_order": {
   "note": "Dinis, 6 Dec 2026 in this session: adding the agent repository MUST happen automatically; the agent repository is always the first added",
   "1_agent": "SovereignWebsite/Site__Agent__Suno",
