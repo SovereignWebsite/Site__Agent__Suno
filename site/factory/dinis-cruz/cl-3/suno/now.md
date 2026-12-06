@@ -4,6 +4,13 @@ Updated 2026-12-06T23:36:15Z (date -u).
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json (b878e55, with conditions)
 
+## Licence conditions
+- no paid generation without a per-piece quote and Dinis's yes in this session
+- no public release until Counsel or Dinis clears it (record account, plan and terms first)
+- own lyrics, no named-artist imitation, no voice cloning without consent, no third-party samples
+- no credentials on the shared environment
+- ♻️ at 250k, recycled by 300k
+
 ## Cost
 Session cost 3.88 USD at 23:36 UTC 6 Dec 2026 (get_session usage.cost_usd); context 178k of 1M tokens; 0 Suno or ElevenLabs credits.
 
