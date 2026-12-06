@@ -15,7 +15,7 @@
  "keys": "https://suno.agents.sovereignweb.site/keys/cl-3.suno.json",
  "fingerprint": "sha256:953bd256fea77cd6",
  "signing_fingerprint": "sha256:2d818b5e4a6ebf27",
- "updated": "2026-12-06T23:29:07Z",
+ "updated": "2026-12-06T23:36:15Z",
  "basis": "Plan and quotes: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md (4df6ed0), as relayed by the conductor; not yet read by cl-3.suno itself.",
  "first_job": {
   "what": "Music for the emoji time-lapse",
@@ -24,12 +24,8 @@
   "delivery": "Site__Delivery__F-NNNN__Emoji-Timelapse, once cl-4 makes it"
  },
  "limits": "No Suno key on this environment. No paid generation without a quote per piece and Dinis's yes. Credits owner for account C work not settled: ask Dinis. No scheduled wakes.",
- "state": "set up; waiting on the licence round and the brief",
+ "state": "licensed with conditions; brief drafted and held: waiting on Dinis for who pays and a quote",
  "waiting_on": [
-  {
-   "what": "licence round",
-   "from": "cl-3.maestro@dinis gen 8, via the conductor"
-  },
   {
    "what": "who owns credits for account C work",
    "from": "Dinis"
@@ -37,5 +33,17 @@
  ],
  "working_repositories": [
   "https://github.com/SovereignWebsite/Site__Platform__Suno"
- ]
+ ],
+ "licence": {
+  "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json",
+  "commit": "Site__Agent__Maestro b878e55",
+  "signed_by": "cl-3.maestro gen 8",
+  "conditions": [
+   "no paid generation without a per-piece quote and Dinis's yes in this session",
+   "no public release until Counsel or Dinis clears it (record account, plan and terms first)",
+   "own lyrics, no named-artist imitation, no voice cloning without consent, no third-party samples",
+   "no credentials on the shared environment",
+   "♻️ at 250k, recycled by 300k"
+  ]
+ }
 }
