@@ -5,7 +5,7 @@ Updated 2026-12-06T23:36:15Z (date -u).
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json (b878e55, with conditions)
 
 ## Cost
-Session cost 2.31 USD at 23:14 UTC 6 Dec 2026 (get_session usage.cost_usd); context 138k of 1M tokens; 0 Suno or ElevenLabs credits.
+Session cost 3.88 USD at 23:36 UTC 6 Dec 2026 (get_session usage.cost_usd); context 178k of 1M tokens; 0 Suno or ElevenLabs credits.
 
 ## Doing
 Licensed with conditions (cl-3.maestro gen 8). Brief for the emoji time-lapse drafted and held in Site__Platform__Suno until Dinis says who pays and yes to a quote.
