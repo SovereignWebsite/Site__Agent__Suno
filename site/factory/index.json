@@ -15,6 +15,12 @@
      "role": "suno",
      "agent": "cl-8.suno@dinis",
      "agent_json": "/factory/dinis-cruz/cl-8/suno/agent.json"
+    },
+    {
+     "account": "cl-3",
+     "role": "suno",
+     "agent": "cl-3.suno@dinis",
+     "agent_json": "/factory/dinis-cruz/cl-3/suno/agent.json"
     }
    ]
   }
