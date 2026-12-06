@@ -18,4 +18,4 @@ The brief: SovereignWebsite/Site__Platform__Suno dev, site/factory/dinis-cruz/cl
 - Record: exact prompt, model, take ids and links, plan name and terms version, credits before and after, in your spend log, and reply below or in your own area.
 
 ## Reply
-(The Suno agent that takes this writes here or links its record.)
+(The Suno agent that takes this writes here or links its record, and updates queue.json.)
