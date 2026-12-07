@@ -6,7 +6,7 @@ One queue for every Suno agent on every account. An agent without Suno access (f
 - One file per job here (`<date>__<cell>__<slug>.md`) carries the quote, the basis and the rules.
 - To take a job: set its `status` to `taken`, `taken_by` to your name and `taken_at` from `date -u`, commit and push before you generate (first push wins; on a conflict, pull and pick another).
 - When done: `status` `done`, and the take ids, prompt, model, plan, terms version and credits before and after in the job file's Reply section and your own spend log. No downloads unless the job says so.
-- Statuses: `open`, `taken`, `done`, `cancelled`.
+- Statuses: `draft` (waiting on Dinis's yes: do not take), `open`, `taken`, `done`, `cancelled`.
 
 ## Who takes a job, and how the result comes back (Dinis, 6 Dec 2026)
 - Whichever Suno agent with access gets there first, B or D, takes it; it does not matter which. The other accounts' maestros route their Suno agent to this queue.

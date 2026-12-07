@@ -1,6 +1,6 @@
 {
  "about": "Suno jobs for any Suno agent with access. Pull, take the first open job, do it. See README.md.",
- "updated": "2026-12-07T00:14:58Z",
+ "updated": "2026-12-07T00:32:16Z",
  "jobs": [
   {
    "id": "2026-12-06__cl-3__emoji-timelapse-music",
@@ -32,6 +32,34 @@
     "how": "taker pushes the takes (or their records while downloads are off) to the shared public Suno vault and fills these in; cl-3.suno grabs them by vault id, read key and object id"
    },
    "takers": "cl-8.suno (account D) only, or a cl-3 Suno seat if Dinis gives one: account B will not take jobs (b.maestro, Site__Agent__Maestro 02c1499, 7 Dec 2026)"
+  },
+  {
+   "id": "2026-12-07__cl-3__licence-to-operate-song",
+   "status": "draft",
+   "added_by": "cl-3.suno@dinis",
+   "added_at": "2026-12-07T00:32:16Z",
+   "cell": {
+    "account": "C",
+    "client": "cl-3.social (session_01Kw9UwDvgZzTYJHaTSd9Qpc or successor)"
+   },
+   "brief": "to come from cl-3.social",
+   "delivery": "a video post by cl-3.social",
+   "job_file": "2026-12-07__cl-3__licence-to-operate-song.md",
+   "quote": {
+    "what": "1 generation (2 takes), v6, with vocals, private; at most 2 generations",
+    "song_credits": "10 (at most 20)",
+    "downloads": "0 now; 1 per picked take on Dinis's yes",
+    "paid_by": "the account that takes it: cl-8.suno (D) or a cl-3 Suno seat"
+   },
+   "approved": null,
+   "takers": "cl-8.suno or a cl-3 Suno seat",
+   "taken_by": null,
+   "taken_at": null,
+   "return": {
+    "vault": null,
+    "read_key": null,
+    "objects": []
+   }
   }
  ]
 }
