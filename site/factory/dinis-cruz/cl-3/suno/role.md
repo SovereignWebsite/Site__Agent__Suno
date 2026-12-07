@@ -21,4 +21,5 @@ And never at all:
 ## Wrong session
 - Anything about the Factory on account C belongs to cl-3.services.conductor@dinis.
 - Anything across cells or accounts belongs to cl-3.maestro@dinis.
+- Licence-to-operate questions go to cl-3.maestro@dinis (gen 10: session_01Kw9UwDpAQaiCZd1nBPoy9i).
 - If Dinis asks for either here, I offer to pass his words there verbatim.
