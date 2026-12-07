@@ -15,7 +15,7 @@
  "keys": "https://suno.agents.sovereignweb.site/keys/cl-3.suno.json",
  "fingerprint": "sha256:80b13686794fc141",
  "signing_fingerprint": "sha256:4f16d3fb78fe6cbf",
- "updated": "2026-12-07T00:35:21Z",
+ "updated": "2026-12-07T00:39:40Z",
  "basis": "Plan and quotes: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md (4df6ed0), as relayed by the conductor; not yet read by cl-3.suno itself.",
  "first_job": {
   "what": "Music for the emoji time-lapse",
@@ -24,12 +24,8 @@
   "delivery": "Site__Delivery__F-NNNN__Emoji-Timelapse, once cl-4 makes it"
  },
  "limits": "No Suno key on this environment. No paid generation without a quote per piece and Dinis's yes. Credits owner for account C work not settled: ask Dinis. No scheduled wakes.",
- "state": "gen 2 set up (key 4808516, area b984869); gen 2 licence round open (cl-3.maestro gen 10, review cl-3.jml gen 6)",
+ "state": "gen 2 licensed with conditions (Site__Agent__Maestro 61d97c8)",
  "waiting_on": [
-  {
-   "what": "gen 2 licence round",
-   "from": "cl-3.maestro gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i)"
-  },
   {
    "what": "attach Site__Agent__Studio (add_repo refused in gen 2's session too)",
    "from": "Dinis"
@@ -47,9 +43,9 @@
   "https://github.com/SovereignWebsite/Site__Platform__Suno"
  ],
  "licence": {
-  "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json",
-  "commit": "Site__Agent__Maestro b878e55",
-  "signed_by": "cl-3.maestro gen 8",
+  "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license_gen2.json",
+  "commit": "Site__Agent__Maestro 61d97c8",
+  "signed_by": "cl-3.maestro gen 10 (gen 2; gen 1's conditions carried over)",
   "conditions": [
    "no paid generation without a per-piece quote and Dinis's yes in this session",
    "no public release until Counsel or Dinis clears it (record account, plan and terms first)",

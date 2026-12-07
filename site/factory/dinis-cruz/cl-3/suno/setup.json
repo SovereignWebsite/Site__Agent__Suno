@@ -2,7 +2,7 @@
  "schema": "agent.setup/1",
  "agent": "cl-3.suno@dinis",
  "generation": 2,
- "title": "🟣 ▶️ 🎵 cl-3.suno@dinis (gen 2)",
+ "title": "🟣 ▶️ 🎵 🪪 cl-3.suno@dinis (gen 2)",
  "account": "C",
  "parent": {
   "agent": "cl-3.services.conductor@dinis gen 2",
@@ -96,7 +96,7 @@
    "source": "security review, Site__Agent__Maestro 5675587, as relayed"
   }
  ],
- "updated_at": "2026-12-07T00:38:05Z",
+ "updated_at": "2026-12-07T00:39:40Z",
  "repositories_order": {
   "note": "Dinis, 6 Dec 2026 in this session: adding the agent repository MUST happen automatically; the agent repository is always the first added",
   "1_agent": "SovereignWebsite/Site__Agent__Suno",
@@ -105,8 +105,18 @@
   "4_delivery": "none yet (waits on cl-4)"
  },
  "licence": {
-  "gen_2": null,
-  "note": "gen 2 licence round by cl-3.maestro gen 10; review by cl-3.jml gen 6 open",
+  "gen_2": {
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license_gen2.json",
+   "commit": "Site__Agent__Maestro 61d97c8",
+   "signed_by": "cl-3.maestro gen 10",
+   "conditions": "gen 1's carried over",
+   "reviews": [
+    "JML pass, Site__Agent__JML b5622e5",
+    "ABP pass, Site__Agent__Maestro 176be95",
+    "security and accountant conditions, Site__Agent__Maestro 050c2b4"
+   ]
+  },
+  "note": "issued with conditions 2026-12-07T00:39:40Z",
   "previous": {
    "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json",
    "commit": "Site__Agent__Maestro b878e55",
