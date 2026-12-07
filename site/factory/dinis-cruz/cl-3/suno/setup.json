@@ -96,7 +96,7 @@
    "source": "security review, Site__Agent__Maestro 5675587, as relayed"
   }
  ],
- "updated_at": "2026-12-07T00:36:48Z",
+ "updated_at": "2026-12-07T00:38:05Z",
  "repositories_order": {
   "note": "Dinis, 6 Dec 2026 in this session: adding the agent repository MUST happen automatically; the agent repository is always the first added",
   "1_agent": "SovereignWebsite/Site__Agent__Suno",
@@ -122,5 +122,5 @@
    "generation": 1
   }
  },
- "start_prompt": "The first message of session_01Kw9UwBCp6hw8hs21UL9cxA (https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA), sent by cl-3.services.conductor@dinis gen 2 at 2026-12-07T00:33Z; not copied into the repository"
+ "start_prompt": "start-prompt.md (copied as sent; the first message of session_01Kw9UwBCp6hw8hs21UL9cxA, from cl-3.services.conductor@dinis gen 2 at about 00:33 UTC 7 Dec 2026)"
 }
