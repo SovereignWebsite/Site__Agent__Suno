@@ -24,13 +24,23 @@
    "access": "push",
    "push_needed": true,
    "checked": "2026-12-07T00:34:13Z (cloned dev, edbc350; attached with push in gen 2)"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Studio",
+   "branch": "dev",
+   "role": "cell (3rd, interim): cl-3.services.video's area site/factory/dinis-cruz/cl-3/video/",
+   "access": "read",
+   "push_needed": false,
+   "attached": false,
+   "refusal": "add_repo refused in gen 2's session, 2026-12-07T00:33Z (auto mode classifier: Unauthorized Access); not routed round; attach is for Dinis or cl-3.services.conductor"
   }
  ],
  "key": {
-  "file": "site/keys/cl-3.suno.json (published in place by gen 1; gen 1's key to site/keys/retired/)",
+  "file": "site/keys/cl-3.suno.json",
   "id": "cl-3.suno-2",
   "fingerprint": "sha256:80b13686794fc141",
-  "signing_fingerprint": "sha256:4f16d3fb78fe6cbf"
+  "signing_fingerprint": "sha256:4f16d3fb78fe6cbf",
+  "commit": "Site__Agent__Suno 4808516 (published in place by gen 1; gen 1 key at site/keys/retired/cl-3.suno-1.json)"
  },
  "wake": "none: no scheduled wakes",
  "recycle": {
@@ -85,7 +95,7 @@
    "source": "security review, Site__Agent__Maestro 5675587, as relayed"
   }
  ],
- "updated_at": "2026-12-07T00:34:13Z",
+ "updated_at": "2026-12-07T00:35:21Z",
  "repositories_order": {
   "note": "Dinis, 6 Dec 2026 in this session: adding the agent repository MUST happen automatically; the agent repository is always the first added",
   "1_agent": "SovereignWebsite/Site__Agent__Suno",
@@ -94,16 +104,21 @@
   "4_delivery": "none yet (waits on cl-4)"
  },
  "licence": {
-  "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json",
-  "commit": "Site__Agent__Maestro b878e55",
-  "signed_by": "cl-3.maestro gen 8",
-  "conditions": [
-   "no paid generation without a per-piece quote and Dinis's yes in this session",
-   "no public release until Counsel or Dinis clears it (record account, plan and terms first)",
-   "own lyrics, no named-artist imitation, no voice cloning without consent, no third-party samples",
-   "no credentials on the shared environment",
-   "♻️ at 250k, recycled by 300k"
-  ],
-  "page": "rendered by cl-3.maestro (account-c/licence/_render); URL to come from cl-3.jml"
+  "gen_2": null,
+  "note": "gen 2 licence round by cl-3.maestro gen 10; review by cl-3.jml gen 6 open",
+  "previous": {
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json",
+   "commit": "Site__Agent__Maestro b878e55",
+   "signed_by": "cl-3.maestro gen 8",
+   "conditions": [
+    "no paid generation without a per-piece quote and Dinis's yes in this session",
+    "no public release until Counsel or Dinis clears it (record account, plan and terms first)",
+    "own lyrics, no named-artist imitation, no voice cloning without consent, no third-party samples",
+    "no credentials on the shared environment",
+    "♻️ at 250k, recycled by 300k"
+   ],
+   "page": "rendered by cl-3.maestro (account-c/licence/_render); URL to come from cl-3.jml",
+   "generation": 1
+  }
  }
 }

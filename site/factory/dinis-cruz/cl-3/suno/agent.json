@@ -15,7 +15,7 @@
  "keys": "https://suno.agents.sovereignweb.site/keys/cl-3.suno.json",
  "fingerprint": "sha256:80b13686794fc141",
  "signing_fingerprint": "sha256:4f16d3fb78fe6cbf",
- "updated": "2026-12-07T00:34:13Z",
+ "updated": "2026-12-07T00:35:21Z",
  "basis": "Plan and quotes: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md (4df6ed0), as relayed by the conductor; not yet read by cl-3.suno itself.",
  "first_job": {
   "what": "Music for the emoji time-lapse",
@@ -24,12 +24,8 @@
   "delivery": "Site__Delivery__F-NNNN__Emoji-Timelapse, once cl-4 makes it"
  },
  "limits": "No Suno key on this environment. No paid generation without a quote per piece and Dinis's yes. Credits owner for account C work not settled: ask Dinis. No scheduled wakes.",
- "state": "gen 2 setting up; gen 1 licensed with conditions (b878e55); gen 2 licence round by cl-3.maestro gen 10",
+ "state": "gen 2 set up (key 4808516, area b984869); gen 2 licence round open (cl-3.maestro gen 10, review cl-3.jml gen 6)",
  "waiting_on": [
-  {
-   "what": "gen 1 to publish the gen 2 key at site/keys/cl-3.suno.json",
-   "from": "cl-3.suno gen 1"
-  },
   {
    "what": "gen 2 licence round",
    "from": "cl-3.maestro gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i)"

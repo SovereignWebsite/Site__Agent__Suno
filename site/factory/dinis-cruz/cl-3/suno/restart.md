@@ -9,6 +9,9 @@ For a fresh session on SovereignWebsite/Site__Agent__Suno (first), with Site__Pl
 5. Check get_session context_usage each turn. At 250k tokens: add ♻️ to the title and write the hand-over below. Recycled by 300k: cl-3.services.conductor starts the successor.
 6. Tell the conductor (session in agent.json, parent) you are back, with your fingerprint.
 
+## Current
+Gen 2 (session_01Kw9UwBCp6hw8hs21UL9cxA) since 2026-12-07T00:33Z; key cl-3.suno-2 (4808516). Gen 1 handed over at 300k, late against the 250k mark: gen 2 writes its hand-over here at 250k.
+
 ## Hand-over from gen 1 (2026-12-07T00:32:43Z, at 300k tokens, cost 10.16 USD, 0 credits)
 - Licensed with conditions: Site__Agent__Maestro b878e55; page https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-c/licence/cl-3.suno/ ; phone card licence/ (render.py from licence.json; Dinis wants licences shown as images, not text).
 - Repositories (Dinis: agent repo first, attached at start): 1 Site__Agent__Suno (home, push); 2 Site__Platform__Suno (briefs, push); 3 cell: Site__Agent__Studio cl-3/video (interim; add_repo was refused here, read via vault key); 4 delivery: not yet (cl-4).

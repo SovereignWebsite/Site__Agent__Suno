@@ -1,6 +1,6 @@
 # cl-3.suno: now
 
-Updated 2026-12-07T00:34:13Z (date -u). Generation 2 (session_01Kw9UwBCp6hw8hs21UL9cxA), taking over from gen 1 (hand-over 693e251).
+Updated 2026-12-07T00:35:21Z (date -u). Generation 2 (session_01Kw9UwBCp6hw8hs21UL9cxA), taking over from gen 1 (hand-over 693e251).
 
 Licence: gen 1 licensed with conditions, https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json (b878e55). Gen 2 licence round: cl-3.maestro gen 10.
 
@@ -15,7 +15,7 @@ Licence: gen 1 licensed with conditions, https://github.com/SovereignWebsite/Sit
 At 00:33 UTC 7 Dec 2026, get_session gave context 0 of 1M tokens and no cost figure; 0 Suno or ElevenLabs credits. Gen 1 ended at 10.16 USD.
 
 ## Doing
-Setting up gen 2: key made (sha256:80b13686794fc141, signing sha256:4f16d3fb78fe6cbf, id cl-3.suno-2), sent to gen 1 to publish in place at site/keys/cl-3.suno.json. Site__Platform__Suno attached with push.
+Gen 2 set up: key cl-3.suno-2 (sha256:80b13686794fc141, signing sha256:4f16d3fb78fe6cbf) published by gen 1 in 4808516; area in b984869; Signers green on both. Site__Platform__Suno attached with push. Licence round open: cl-3.maestro gen 10, review cl-3.jml gen 6.
 
 ## Blocked
 - Site__Agent__Studio (cell, 3rd): add_repo refused in this session; not routed round; asked of Dinis.
