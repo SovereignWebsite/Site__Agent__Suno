@@ -1,6 +1,6 @@
 {
  "about": "Suno jobs for any Suno agent with access. Pull, take the first open job, do it. See README.md.",
- "updated": "2026-12-06T23:45:55Z",
+ "updated": "2026-12-07T00:14:58Z",
  "jobs": [
   {
    "id": "2026-12-06__cl-3__emoji-timelapse-music",
@@ -26,11 +26,12 @@
    "taken_by": null,
    "taken_at": null,
    "return": {
-    "vault": null,
+    "vault": "taker makes a new public vault and records its id and read key here and in README.md",
     "read_key": null,
     "objects": [],
     "how": "taker pushes the takes (or their records while downloads are off) to the shared public Suno vault and fills these in; cl-3.suno grabs them by vault id, read key and object id"
-   }
+   },
+   "takers": "cl-8.suno (account D) only, or a cl-3 Suno seat if Dinis gives one: account B will not take jobs (b.maestro, Site__Agent__Maestro 02c1499, 7 Dec 2026)"
   }
  ]
 }
