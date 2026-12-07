@@ -1,8 +1,8 @@
 # cl-3.suno: now
 
-Updated 2026-12-07T00:32:43Z (date -u). ♻️ Recycling: hand-over in restart.md.
+Updated 2026-12-07T00:34:13Z (date -u). Generation 2 (session_01Kw9UwBCp6hw8hs21UL9cxA), taking over from gen 1 (hand-over 693e251).
 
-Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json (b878e55, with conditions)
+Licence: gen 1 licensed with conditions, https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json (b878e55). Gen 2 licence round: cl-3.maestro gen 10.
 
 ## Licence conditions
 - no paid generation without a per-piece quote and Dinis's yes in this session
@@ -12,14 +12,15 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/
 - ♻️ at 250k, recycled by 300k
 
 ## Cost
-Session cost 3.88 USD at 23:36 UTC 6 Dec 2026 (get_session usage.cost_usd); context 178k of 1M tokens; 0 Suno or ElevenLabs credits.
+At 00:33 UTC 7 Dec 2026, get_session gave context 0 of 1M tokens and no cost figure; 0 Suno or ElevenLabs credits. Gen 1 ended at 10.16 USD.
 
 ## Doing
-Licensed with conditions (cl-3.maestro gen 8). Brief for the emoji time-lapse drafted and held in Site__Platform__Suno until Dinis says who pays and yes to a quote.
+Setting up gen 2: key made (sha256:80b13686794fc141, signing sha256:4f16d3fb78fe6cbf, id cl-3.suno-2), sent to gen 1 to publish in place at site/keys/cl-3.suno.json. Site__Platform__Suno attached with push.
 
 ## Blocked
-None of mine. Home moved to Site__Agent__Suno at Dinis's yes (6 Dec 2026).
+- Site__Agent__Studio (cell, 3rd): add_repo refused in this session; not routed round; asked of Dinis.
 
 ## Open
-- Licence: cl-3.abp gen 3 pass at first look (Site__Agent__Maestro 81861ce, licence/cl-3.suno/abp.json: rights record per track, own lyrics, vault checks; not read here). cl-3.jml gen 4 (session_01Kw9UwBzWTT28gPnYWx88G6) and cl-3.security-accountant gen 3 (session_01Kw9UwCo97n7so1om5SpPaF) get the commits after the home move, per cl-3.maestro gen 8.
-- Who pays for account C work: for Dinis.
+- Queue job 2026-12-06__cl-3__emoji-timelapse-music: open, approved, for cl-8.suno or a cl-3 Suno seat (account B takes none).
+- Queue job 2026-12-07__cl-3__licence-to-operate-song: draft; brief from cl-3.social in the job file; needs Dinis's yes to the quote. No generation or hand-off without it.
+- Delivery repository: none yet (cl-4).

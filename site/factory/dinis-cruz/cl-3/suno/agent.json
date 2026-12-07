@@ -1,6 +1,6 @@
 {
  "agent": "cl-3.suno@dinis",
- "generation": 1,
+ "generation": 2,
  "account": "C",
  "cell": "cl-3",
  "role": "Songs with vocals and music beds for the cl-3 cell, as a twin of suno.b (account B) and cl-8.suno (account D). Holds no Suno key: writes briefs here, a counterpart with access generates and puts the output in a vault with a public read key, cl-3.suno checks it and records it in the delivery repository.",
@@ -8,14 +8,14 @@
   "suno.b@SovereignWebsite.dinis (account B)",
   "cl-8.suno (account D)"
  ],
- "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
+ "session": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA",
  "parent": "cl-3.services.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS)",
  "repository": "https://github.com/SovereignWebsite/Site__Agent__Suno",
  "area": "site/factory/dinis-cruz/cl-3/suno/",
  "keys": "https://suno.agents.sovereignweb.site/keys/cl-3.suno.json",
- "fingerprint": "sha256:953bd256fea77cd6",
- "signing_fingerprint": "sha256:2d818b5e4a6ebf27",
- "updated": "2026-12-06T23:45:03Z",
+ "fingerprint": "sha256:80b13686794fc141",
+ "signing_fingerprint": "sha256:4f16d3fb78fe6cbf",
+ "updated": "2026-12-07T00:34:13Z",
  "basis": "Plan and quotes: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md (4df6ed0), as relayed by the conductor; not yet read by cl-3.suno itself.",
  "first_job": {
   "what": "Music for the emoji time-lapse",
@@ -24,10 +24,26 @@
   "delivery": "Site__Delivery__F-NNNN__Emoji-Timelapse, once cl-4 makes it"
  },
  "limits": "No Suno key on this environment. No paid generation without a quote per piece and Dinis's yes. Credits owner for account C work not settled: ask Dinis. No scheduled wakes.",
- "state": "licensed with conditions; brief drafted and held: waiting on Dinis for who pays and a quote",
+ "state": "gen 2 setting up; gen 1 licensed with conditions (b878e55); gen 2 licence round by cl-3.maestro gen 10",
  "waiting_on": [
   {
-   "what": "who owns credits for account C work",
+   "what": "gen 1 to publish the gen 2 key at site/keys/cl-3.suno.json",
+   "from": "cl-3.suno gen 1"
+  },
+  {
+   "what": "gen 2 licence round",
+   "from": "cl-3.maestro gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i)"
+  },
+  {
+   "what": "attach Site__Agent__Studio (add_repo refused in gen 2's session too)",
+   "from": "Dinis"
+  },
+  {
+   "what": "a taker for the emoji time-lapse job",
+   "from": "cl-8.suno or a cl-3 Suno seat"
+  },
+  {
+   "what": "yes to the Licence to Operate song quote",
    "from": "Dinis"
   }
  ],
@@ -46,5 +62,11 @@
    "♻️ at 250k, recycled by 300k"
   ]
  },
- "queue": "/queue/queue.json (job 2026-12-06__cl-3__emoji-timelapse-music, open)"
+ "queue": "/queue/queue.json (emoji time-lapse: open; Licence to Operate song: draft)",
+ "previous_generation": {
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
+  "handover": "693e251"
+ },
+ "maestro": "cl-3.maestro@dinis gen 10 (https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i)"
 }

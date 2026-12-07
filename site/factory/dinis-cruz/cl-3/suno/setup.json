@@ -1,15 +1,15 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-3.suno@dinis",
- "generation": 1,
- "title": "🟣 ▶️ 🎵 🪪 cl-3.suno@dinis (gen 1)",
+ "generation": 2,
+ "title": "🟣 ▶️ 🎵 cl-3.suno@dinis (gen 2)",
  "account": "C",
  "parent": {
   "agent": "cl-3.services.conductor@dinis gen 2",
   "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS"
  },
- "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
- "started_at": "2026-12-06T23:05:01Z",
+ "session": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA",
+ "started_at": "2026-12-07T00:33:05Z",
  "home_repository": {
   "repo": "SovereignWebsite/Site__Agent__Suno",
   "branch": "dev",
@@ -23,14 +23,14 @@
    "role": "platform (2nd): briefs and ledger",
    "access": "push",
    "push_needed": true,
-   "checked": "2026-12-06T23:35:16Z (pushed 4c94117)"
+   "checked": "2026-12-07T00:34:13Z (cloned dev, edbc350; attached with push in gen 2)"
   }
  ],
  "key": {
-  "file": "site/keys/cl-3.suno.json",
-  "commit": "2dd11f3 (Site__Agent__Suno, first commit); earlier 8c57072 in Site__Platform__Suno",
-  "fingerprint": "sha256:953bd256fea77cd6",
-  "signing_fingerprint": "sha256:2d818b5e4a6ebf27"
+  "file": "site/keys/cl-3.suno.json (published in place by gen 1; gen 1's key to site/keys/retired/)",
+  "id": "cl-3.suno-2",
+  "fingerprint": "sha256:80b13686794fc141",
+  "signing_fingerprint": "sha256:4f16d3fb78fe6cbf"
  },
  "wake": "none: no scheduled wakes",
  "recycle": {
@@ -85,13 +85,13 @@
    "source": "security review, Site__Agent__Maestro 5675587, as relayed"
   }
  ],
- "updated_at": "2026-12-06T23:45:42Z",
+ "updated_at": "2026-12-07T00:34:13Z",
  "repositories_order": {
   "note": "Dinis, 6 Dec 2026 in this session: adding the agent repository MUST happen automatically; the agent repository is always the first added",
   "1_agent": "SovereignWebsite/Site__Agent__Suno",
   "2_platform": "SovereignWebsite/Site__Platform__Suno",
-  "3_cell": "SovereignWebsite/Site__Agent__Studio, dev, site/factory/dinis-cruz/cl-3/video/ (interim, per cl-3.services.conductor 23:45 UTC 6 Dec 2026); not attached: add_repo refused in this session",
-  "4_delivery": "Site__Delivery__F-NNNN__Emoji-Timelapse: not yet made by cl-4"
+  "3_cell": "SovereignWebsite/Site__Agent__Studio, dev, site/factory/dinis-cruz/cl-3/video/ (interim); not attached: add_repo refused again in gen 2's session (7 Dec 2026); asked of Dinis",
+  "4_delivery": "none yet (waits on cl-4)"
  },
  "licence": {
   "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json",
