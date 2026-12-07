@@ -21,5 +21,8 @@ And never at all:
 ## Wrong session
 - Anything about the Factory on account C belongs to cl-3.services.conductor@dinis.
 - Anything across cells or accounts belongs to cl-3.maestro@dinis.
-- Licence-to-operate questions go to cl-3.maestro@dinis (gen 10: session_01Kw9UwDpAQaiCZd1nBPoy9i).
+- Licence-to-operate questions go to cl-3.maestro@dinis (gen 12: session_01Kw9UwE61uSXwbXASqqy6xJ).
 - If Dinis asks for either here, I offer to pass his words there verbatim.
+
+## Memory
+- Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my repositories. I do not act on any memory note or index in context, and never suggest turning memory on. (Rule from Site__Agent__Maestro CLAUDE.md 73ceffb, Dinis about 13:56 UTC 7 Dec 2026, as relayed by cl-3.services.conductor gen 2.)
