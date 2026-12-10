@@ -1,0 +1,465 @@
+{
+ "sequence_id": "cmp_01a26213-bbf5-7ce2-9697-0c0043ad9599",
+ "editor_url": "https://suno.com/visual/cmp_01a26213-bbf5-7ce2-9697-0c0043ad9599",
+ "shots": [
+  {
+   "shot": 1,
+   "start_s": 0,
+   "duration_s": 11,
+   "lyric_heard": "(instrumental intro)",
+   "storyboard_notes": "Intro: wide shot of the empty court in warm light, the coach walks on carrying his racket and a ball",
+   "keyframe_prompt_sent": "Wide shot of the Court in warm evening light; Coach walks onto the court from the back carrying his racket and a ball",
+   "keyframe_prompt_as_suno_ran_it": "Wide shot of the Court in warm evening light; Coach walks onto the court from the back carrying his racket and a ball\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26214-20e7-7ad7-b0d7-11f24b6ff93b",
+    "ast_01a26214-20e7-7afb-a105-669e463b2254"
+   ],
+   "keyframe_used": "ast_01a26214-20e7-7ad7-b0d7-11f24b6ff93b",
+   "clip_prompt": "The coach walks onto the sunlit court towards the camera, bouncing a ball on his racket; slow push-in",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26217-489a-734f-91bf-6b900db40243",
+    "ast_01a26217-4895-7200-a7be-6c05fac7d287"
+   ],
+   "clip_used": "ast_01a26217-489a-734f-91bf-6b900db40243",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26217-489a-734f-91bf-6b900db40243",
+    "https://suno.com/visual/ast_01a26217-4895-7200-a7be-6c05fac7d287"
+   ]
+  },
+  {
+   "shot": 2,
+   "start_s": 11,
+   "duration_s": 8,
+   "lyric_heard": "Lesson one, the bandeja, come on, let's go",
+   "storyboard_notes": "Lesson one, the bandeja: the coach faces the camera at mid-court, smiles, taps his racket, beckons",
+   "keyframe_prompt_sent": "Coach stands at mid-court on the Court facing the camera, smiling, racket in hand, beckoning the viewer",
+   "keyframe_prompt_as_suno_ran_it": "Coach stands at mid-court on the Court facing the camera, smiling, racket in hand, beckoning the viewer\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26214-16ed-76a7-8a9b-2cf15018dced",
+    "ast_01a26214-16ed-799a-a4f0-9947116ba00d"
+   ],
+   "keyframe_used": "ast_01a26214-16ed-76a7-8a9b-2cf15018dced",
+   "clip_prompt": "The coach smiles at the camera, taps his racket strings and beckons the viewer to follow; gentle handheld camera",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26217-3e14-7c2d-a950-7b256d32afce",
+    "ast_01a26217-3e15-7c7a-9802-5674b6cbe466"
+   ],
+   "clip_used": "ast_01a26217-3e14-7c2d-a950-7b256d32afce",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26217-3e14-7c2d-a950-7b256d32afce",
+    "https://suno.com/visual/ast_01a26217-3e15-7c7a-9802-5674b6cbe466"
+   ]
+  },
+  {
+   "shot": 3,
+   "start_s": 19,
+   "duration_s": 9,
+   "lyric_heard": "They lob you high, you're halfway in / Don't run back, don't lose the net, don't give it to them",
+   "storyboard_notes": "They lob you high: a high lob arcs over the net towards the coach standing between service line and net; he holds position instead of running back",
+   "keyframe_prompt_sent": "Coach stands between the net and the service line on the Court, looking up at a high yellow ball arcing over the net towards him",
+   "keyframe_prompt_as_suno_ran_it": "Coach stands between the net and the service line on the Court, looking up at a high yellow ball arcing over the net towards him\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26214-2b05-7c93-9fcf-1152c95b8726",
+    "ast_01a26214-5324-73c2-8f76-1748066b010c"
+   ],
+   "keyframe_used": "ast_01a26214-2b05-7c93-9fcf-1152c95b8726",
+   "clip_prompt": "A high lob arcs over the net towards the coach; he stays near the service line instead of running back, eyes on the ball; camera tilts up with the ball",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26217-4260-705c-a006-aac944276052",
+    "ast_01a26217-425f-7a27-b92a-3e329569e8b1"
+   ],
+   "clip_used": "ast_01a26217-4260-705c-a006-aac944276052",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26217-4260-705c-a006-aac944276052",
+    "https://suno.com/visual/ast_01a26217-425f-7a27-b92a-3e329569e8b1"
+   ]
+  },
+  {
+   "shot": 4,
+   "start_s": 28,
+   "duration_s": 8.4,
+   "lyric_heard": "Turn your side, shoulders to the glass / Continental grip, the hammer in your hand",
+   "storyboard_notes": "Turn your side, continental grip: the coach turns sideways, shoulders to the side glass; close-up of the hand holding the racket like a hammer",
+   "keyframe_prompt_sent": "Coach turned sideways on the Court, shoulders facing the side glass, racket held up with a continental grip like a hammer, close medium shot",
+   "keyframe_prompt_as_suno_ran_it": "Coach turned sideways on the Court, shoulders facing the side glass, racket held up with a continental grip like a hammer, close medium shot\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26214-33b6-7816-8e1b-4af75dd1ba8a",
+    "ast_01a26214-33b6-71c0-953f-36d3aed6ea4e"
+   ],
+   "keyframe_used": "ast_01a26214-33b6-7816-8e1b-4af75dd1ba8a",
+   "clip_prompt": "The coach turns sideways with shoulders to the side glass and shows his continental grip, holding the racket like a hammer; camera moves in to the grip",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26217-48b0-7487-8039-70baf826d4f8",
+    "ast_01a26217-48b9-7c02-99fc-3f9971c6d739"
+   ],
+   "clip_used": "ast_01a26217-48b0-7487-8039-70baf826d4f8",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26217-48b0-7487-8039-70baf826d4f8",
+    "https://suno.com/visual/ast_01a26217-48b9-7c02-99fc-3f9971c6d739"
+   ]
+  },
+  {
+   "shot": 5,
+   "start_s": 36.4,
+   "duration_s": 5,
+   "lyric_heard": "Point your free hand at the ball, track it as it falls",
+   "storyboard_notes": "Point your free hand at the ball: the coach points his free hand up at the falling ball, racket raised behind",
+   "keyframe_prompt_sent": "Coach sideways on the Court, free hand pointing up at a falling yellow ball, racket raised behind his head",
+   "keyframe_prompt_as_suno_ran_it": "Coach sideways on the Court, free hand pointing up at a falling yellow ball, racket raised behind his head\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26214-21d2-784a-bdd6-5a2e9d243015",
+    "ast_01a26214-21d2-7b1a-a555-0c522e5466d5"
+   ],
+   "keyframe_used": "ast_01a26214-21d2-7b1a-a555-0c522e5466d5",
+   "clip_prompt": "The coach points his free hand at the falling ball and tracks it, racket up behind his head; steady side view",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26217-38d2-7767-b99d-a8c7865a4099",
+    "ast_01a26217-38db-7b2f-a5cd-1baa083cdebf"
+   ],
+   "clip_used": "ast_01a26217-38d2-7767-b99d-a8c7865a4099",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26217-38d2-7767-b99d-a8c7865a4099",
+    "https://suno.com/visual/ast_01a26217-38db-7b2f-a5cd-1baa083cdebf"
+   ]
+  },
+  {
+   "shot": 6,
+   "start_s": 41.4,
+   "duration_s": 8.6,
+   "lyric_heard": "Bandeja, bandeja, the tray that keeps the net / Not a smash, not a kill, a shot you won't regret",
+   "storyboard_notes": "Chorus, hit it high and in front: contact above and in front of the head, slicing tray-like swing",
+   "keyframe_prompt_sent": "Coach on the Court striking a yellow ball above and in front of his head with a slicing tray-like overhead swing, side view",
+   "keyframe_prompt_as_suno_ran_it": "Coach on the Court striking a yellow ball above and in front of his head with a slicing tray-like overhead swing, side view\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26214-2af2-7772-b587-01773aaf545a",
+    "ast_01a26214-2aee-7419-ab05-d3e73a5d085b"
+   ],
+   "keyframe_used": "ast_01a26214-2af2-7772-b587-01773aaf545a",
+   "clip_prompt": "The coach hits the ball high and in front of his head with a smooth slicing bandeja swing, not a smash; side view, slight slow motion at contact",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26217-576c-71cf-8f95-818b4339ed01",
+    "ast_01a26217-576c-7756-93a1-3ba4f8e6bcfe"
+   ],
+   "clip_used": "ast_01a26217-576c-71cf-8f95-818b4339ed01",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26217-576c-71cf-8f95-818b4339ed01",
+    "https://suno.com/visual/ast_01a26217-576c-7756-93a1-3ba4f8e6bcfe"
+   ]
+  },
+  {
+   "shot": 7,
+   "start_s": 50,
+   "duration_s": 9.4,
+   "lyric_heard": "Hit it high and out in front, slice it, keep it low / Deep into the corner, and forward you go",
+   "storyboard_notes": "Deep into the corner and forward you go: the ball travels deep to the back corner, the coach moves forward to the net",
+   "keyframe_prompt_sent": "Coach stepping forward towards the net on the Court after his shot, the yellow ball flying deep towards the far back corner",
+   "keyframe_prompt_as_suno_ran_it": "Coach stepping forward towards the net on the Court after his shot, the yellow ball flying deep towards the far back corner\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26214-4c18-72e6-85ed-792ea5978748",
+    "ast_01a26214-21ee-7bc6-9d51-b4f47bd4cb4b"
+   ],
+   "keyframe_used": "ast_01a26214-4c18-72e6-85ed-792ea5978748",
+   "clip_prompt": "After the bandeja the ball flies deep into the far corner and the coach steps forward towards the net; camera follows him",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26217-41a4-7870-ba01-c5f9d59b0e19",
+    "ast_01a26217-41a8-77a4-b7df-0963e73d13e6"
+   ],
+   "clip_used": "ast_01a26217-41a4-7870-ba01-c5f9d59b0e19",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26217-41a4-7870-ba01-c5f9d59b0e19",
+    "https://suno.com/visual/ast_01a26217-41a8-77a4-b7df-0963e73d13e6"
+   ]
+  },
+  {
+   "shot": 8,
+   "start_s": 59.4,
+   "duration_s": 8.6,
+   "lyric_heard": "(instrumental break)",
+   "storyboard_notes": "Instrumental: from behind the coach, a rally, a lob comes, he sets up sideways",
+   "keyframe_prompt_sent": "View from behind Coach on the Court during a rally, a high yellow ball coming over the net, Coach turning sideways to prepare",
+   "keyframe_prompt_as_suno_ran_it": "View from behind Coach on the Court during a rally, a high yellow ball coming over the net, Coach turning sideways to prepare\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26214-16b0-7956-9e5b-63c256ecd887",
+    "ast_01a26214-16af-76fe-babb-86d1d11e51b2"
+   ],
+   "keyframe_used": "ast_01a26214-16b0-7956-9e5b-63c256ecd887",
+   "clip_prompt": "From behind the coach, a rally across the net; a high lob comes and he turns sideways to set up; camera behind his shoulder",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26217-4af1-7d22-9a9f-05a928fafae2",
+    "ast_01a26217-4af1-79f3-ad0c-56d3c0866fac"
+   ],
+   "clip_used": "ast_01a26217-4af1-7d22-9a9f-05a928fafae2",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26217-4af1-7d22-9a9f-05a928fafae2",
+    "https://suno.com/visual/ast_01a26217-4af1-79f3-ad0c-56d3c0866fac"
+   ]
+  },
+  {
+   "shot": 9,
+   "start_s": 68,
+   "duration_s": 8.6,
+   "lyric_heard": "(instrumental break)",
+   "storyboard_notes": "Instrumental: slow motion of the bandeja contact, ball on the strings, racket face slightly open",
+   "keyframe_prompt_sent": "Close-up of Coach's black racket meeting a yellow ball above his head on the Court, racket face slightly open, motion frozen",
+   "keyframe_prompt_as_suno_ran_it": "Close-up of Coach's black racket meeting a yellow ball above his head on the Court, racket face slightly open, motion frozen\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26216-6ab9-7efe-a31f-880e8fc9027e",
+    "ast_01a26216-6aba-7380-8964-3ac5c28c45d6"
+   ],
+   "keyframe_used": "ast_01a26216-6ab9-7efe-a31f-880e8fc9027e",
+   "clip_prompt": "Slow motion close-up: the racket with face slightly open meets the ball above the head and slices under it, ball spins away",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26217-e45b-7979-bc3a-59cd1a8b8615",
+    "ast_01a26217-e450-7de7-9c1c-584c2a409f35"
+   ],
+   "clip_used": "ast_01a26217-e45b-7979-bc3a-59cd1a8b8615",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26217-e45b-7979-bc3a-59cd1a8b8615",
+    "https://suno.com/visual/ast_01a26217-e450-7de7-9c1c-584c2a409f35"
+   ]
+  },
+  {
+   "shot": 10,
+   "start_s": 76.6,
+   "duration_s": 13.4,
+   "lyric_heard": "Contact up above your head, a little to the side / Racket face a little open, cut beneath the ball, let it ride",
+   "storyboard_notes": "Contact above your head, a little to the side, racket face a little open, cut beneath the ball: side-on demonstration, repeated slowly",
+   "keyframe_prompt_sent": "Side-on view of Coach on the Court demonstrating the bandeja contact point above his head and a little to the side, racket face slightly open",
+   "keyframe_prompt_as_suno_ran_it": "Side-on view of Coach on the Court demonstrating the bandeja contact point above his head and a little to the side, racket face slightly open\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26216-753c-76b0-af1a-6376a52841cd",
+    "ast_01a26216-753b-789c-b962-cb2c176f9166"
+   ],
+   "keyframe_used": "ast_01a26216-753c-76b0-af1a-6376a52841cd",
+   "clip_prompt": "Side-on, the coach slowly demonstrates the bandeja contact above his head and a little to the side, racket face slightly open, cutting beneath the ball; he repeats it twice",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26219-2ade-713c-9f71-475f1611a550",
+    "ast_01a26219-2ae4-7938-ab39-a7d466601b14"
+   ],
+   "clip_used": "ast_01a26219-2ade-713c-9f71-475f1611a550",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26219-2ade-713c-9f71-475f1611a550",
+    "https://suno.com/visual/ast_01a26219-2ae4-7938-ab39-a7d466601b14"
+   ]
+  },
+  {
+   "shot": 11,
+   "start_s": 90,
+   "duration_s": 12.7,
+   "lyric_heard": "Finish across your body, don't swing it like a smash / Steady, steady, keep it deep, no need to hit it hard",
+   "storyboard_notes": "Finish across your body, not like a smash, steady and deep: the follow-through crosses the body, controlled, the ball goes deep",
+   "keyframe_prompt_sent": "Coach on the Court finishing a controlled overhead with his racket crossing in front of his body, balanced, calm",
+   "keyframe_prompt_as_suno_ran_it": "Coach on the Court finishing a controlled overhead with his racket crossing in front of his body, balanced, calm\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26214-2193-79b1-a7db-6358c373bf8e",
+    "ast_01a26214-2193-7dc2-aebf-76d3d794eb63"
+   ],
+   "keyframe_used": "ast_01a26214-2193-79b1-a7db-6358c373bf8e",
+   "clip_prompt": "The coach plays a smooth overhead and follows through with the racket crossing in front of his body, calm and balanced, then resets",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a2624f-d8f5-75b2-a433-e3835b71806b",
+    "ast_01a2624f-d8f7-73bc-bab5-8ab7f8de67f0"
+   ],
+   "clip_used": "ast_01a2624f-d8f5-75b2-a433-e3835b71806b",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a2624f-d8f5-75b2-a433-e3835b71806b",
+    "https://suno.com/visual/ast_01a2624f-d8f7-73bc-bab5-8ab7f8de67f0"
+   ]
+  },
+  {
+   "shot": 12,
+   "start_s": 102.7,
+   "duration_s": 7.9,
+   "lyric_heard": "The common fault: you hit it flat and hard / It bounces up off the glass and they put it away",
+   "storyboard_notes": "The common fault: a flat hard hit bounces high off the back glass and a generic opponent smashes it away; the coach shakes his head",
+   "keyframe_prompt_sent": "Coach on the Court watching a yellow ball bounce high off the back glass towards a generic opponent ready to smash, Coach shaking his head",
+   "keyframe_prompt_as_suno_ran_it": "Coach on the Court watching a yellow ball bounce high off the back glass towards a generic opponent ready to smash, Coach shaking his head\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26214-3588-7b76-a7ee-02d6aacfd13e",
+    "ast_01a26214-3589-7006-ba5f-53d3924bb36d"
+   ],
+   "keyframe_used": "ast_01a26214-3588-7b76-a7ee-02d6aacfd13e",
+   "clip_prompt": "The coach hits the ball flat and hard; it bounces high off the back glass and a generic opponent smashes it away; the coach shakes his head",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26219-2a4c-749e-8bdd-de5764f525d4",
+    "ast_01a26219-2a4e-7089-87f4-358b9f9b6e2b"
+   ],
+   "clip_used": "ast_01a26219-2a4c-749e-8bdd-de5764f525d4",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26219-2a4c-749e-8bdd-de5764f525d4",
+    "https://suno.com/visual/ast_01a26219-2a4e-7089-87f4-358b9f9b6e2b"
+   ]
+  },
+  {
+   "shot": 13,
+   "start_s": 110.6,
+   "duration_s": 9.2,
+   "lyric_heard": "So slow it down, cut it, aim for the back / Then split step, feet ready, and you take the net back",
+   "storyboard_notes": "Slow it down, cut it, aim for the back, split step and take the net back: the coach plays a calm sliced bandeja, then split steps at the net",
+   "keyframe_prompt_sent": "Coach at the net on the Court in a split step, knees bent, racket up in front, ready",
+   "keyframe_prompt_as_suno_ran_it": "Coach at the net on the Court in a split step, knees bent, racket up in front, ready\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26216-6aed-763e-b5ea-bdaa1b0a8e13",
+    "ast_01a26216-6aec-7cf6-8d6c-f257fbe61d16"
+   ],
+   "keyframe_used": "ast_01a26216-6aed-763e-b5ea-bdaa1b0a8e13",
+   "clip_prompt": "The coach plays a calm sliced bandeja, runs forward and lands a split step at the net, knees bent, racket up",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26219-283c-7375-ac05-3cb740b224b8",
+    "ast_01a26219-2833-7820-91af-86f05415e5a2"
+   ],
+   "clip_used": "ast_01a26219-283c-7375-ac05-3cb740b224b8",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26219-283c-7375-ac05-3cb740b224b8",
+    "https://suno.com/visual/ast_01a26219-2833-7820-91af-86f05415e5a2"
+   ]
+  },
+  {
+   "shot": 14,
+   "start_s": 119.8,
+   "duration_s": 14.2,
+   "lyric_heard": "(chorus again)",
+   "storyboard_notes": "Chorus again: the full bandeja at real speed in a point against generic opponents, ball deep in the corner",
+   "keyframe_prompt_sent": "Coach playing a bandeja in a match on the Court against two generic opponents across the net, yellow ball high above",
+   "keyframe_prompt_as_suno_ran_it": "Coach playing a bandeja in a match on the Court against two generic opponents across the net, yellow ball high above\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26216-7493-7c58-a20e-2ecbdd115380",
+    "ast_01a26216-7490-74c2-85cc-e2e1e477595c"
+   ],
+   "keyframe_used": "ast_01a26216-7493-7c58-a20e-2ecbdd115380",
+   "clip_prompt": "In a match against two generic opponents, the coach plays a full bandeja at real speed and the ball lands deep in the corner",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26219-369f-7e6b-9927-7e5eff8bfe6a",
+    "ast_01a26219-369d-75d0-890b-e5ca87bc7dd1"
+   ],
+   "clip_used": "ast_01a26219-369f-7e6b-9927-7e5eff8bfe6a",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26219-369f-7e6b-9927-7e5eff8bfe6a",
+    "https://suno.com/visual/ast_01a26219-369d-75d0-890b-e5ca87bc7dd1"
+   ]
+  },
+  {
+   "shot": 15,
+   "start_s": 134,
+   "duration_s": 14,
+   "lyric_heard": "... and forward you go",
+   "storyboard_notes": "Forward you go: the coach moves to the net, ready position, racket up in front",
+   "keyframe_prompt_sent": "Coach moving forward to the net on the Court, ready position, racket up in front of his chest",
+   "keyframe_prompt_as_suno_ran_it": "Coach moving forward to the net on the Court, ready position, racket up in front of his chest\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26216-77ab-7c9e-9475-28f31282134b",
+    "ast_01a26216-a058-7b65-9c91-e494a84c5088"
+   ],
+   "keyframe_used": "ast_01a26216-77ab-7c9e-9475-28f31282134b",
+   "clip_prompt": "The coach moves forward to the net and settles in the ready position, racket up in front; camera tracks with him",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26219-312c-74ad-aad1-5129d2583289",
+    "ast_01a26219-3128-7288-9ed2-3ea7d785241a"
+   ],
+   "clip_used": "ast_01a26219-312c-74ad-aad1-5129d2583289",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26219-312c-74ad-aad1-5129d2583289",
+    "https://suno.com/visual/ast_01a26219-3128-7288-9ed2-3ea7d785241a"
+   ]
+  },
+  {
+   "shot": 16,
+   "start_s": 148,
+   "duration_s": 14,
+   "lyric_heard": "Sideways, point, slice, deep, and forward!",
+   "storyboard_notes": "Outro, sideways, point, slice, deep, forward: four quick demonstrations of each step, one per call",
+   "keyframe_prompt_sent": "Coach on the Court in a sideways bandeja stance, free hand pointing up, racket back, demonstrating to camera",
+   "keyframe_prompt_as_suno_ran_it": "Coach on the Court in a sideways bandeja stance, free hand pointing up, racket back, demonstrating to camera\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26216-805c-71f8-8786-738b08465752",
+    "ast_01a26216-805f-7ec9-8d83-a1e6d38e2fbc"
+   ],
+   "keyframe_used": "ast_01a26216-805c-71f8-8786-738b08465752",
+   "clip_prompt": "The coach demonstrates four quick steps to camera: sideways turn, point at the ball, slicing swing, step forward",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a26218-0716-745d-8c34-0b55d45f3871",
+    "ast_01a26218-071f-7805-be9f-04aa7bdfce30"
+   ],
+   "clip_used": "ast_01a26218-0716-745d-8c34-0b55d45f3871",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a26218-0716-745d-8c34-0b55d45f3871",
+    "https://suno.com/visual/ast_01a26218-071f-7805-be9f-04aa7bdfce30"
+   ]
+  },
+  {
+   "shot": 17,
+   "start_s": 162,
+   "duration_s": 13,
+   "lyric_heard": "Bandeja!",
+   "storyboard_notes": "Bandeja! The coach finishes at the net, smiles at the camera, wide shot of the court as the music ends",
+   "keyframe_prompt_sent": "Coach at the net on the Court smiling at the camera, racket raised in a small salute, wide view of the court in warm light",
+   "keyframe_prompt_as_suno_ran_it": "Coach at the net on the Court smiling at the camera, racket raised in a small salute, wide view of the court in warm light\n\nImage 1: Coach — friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket\nImage 2: Court — indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows",
+   "keyframe_model": "image-1 (Suno 'Fast', image_edit from the Coach and Court reference images)",
+   "keyframe_assets": [
+    "ast_01a26216-776c-77c6-831f-fd17d5bd4069",
+    "ast_01a26216-776d-7a74-abca-fe271cb4f06e"
+   ],
+   "keyframe_used": "ast_01a26216-776c-77c6-831f-fd17d5bd4069",
+   "clip_prompt": "At the net the coach smiles at the camera and raises his racket in a small salute; camera pulls back to a wide shot of the sunlit court",
+   "clip_model": "video-1 (Suno 'Fast', 480p, 15 visuals credits per second)",
+   "lip_sync": false,
+   "clip_assets": [
+    "ast_01a2624f-d3d6-7238-880b-88a1edc3ca97",
+    "ast_01a2624f-d3d3-7858-b525-c22009534e5a"
+   ],
+   "clip_used": "ast_01a2624f-d3d6-7238-880b-88a1edc3ca97",
+   "clip_links": [
+    "https://suno.com/visual/ast_01a2624f-d3d6-7238-880b-88a1edc3ca97",
+    "https://suno.com/visual/ast_01a2624f-d3d3-7858-b525-c22009534e5a"
+   ]
+  }
+ ]
+}

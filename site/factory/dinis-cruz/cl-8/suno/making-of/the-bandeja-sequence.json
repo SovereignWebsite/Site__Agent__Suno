@@ -1,0 +1,15 @@
+{
+ "sequence_id": "cmp_01a26213-bbf5-7ce2-9697-0c0043ad9599",
+ "title": "The Bandeja (Padel Lesson 1)",
+ "song_id": "d51a61ac-3bfc-4147-b223-8d4ebd352cb9",
+ "aspect": "9:16",
+ "lyrics_burned_in": true,
+ "style": {
+  "look": "bright, friendly coaching video, natural warm evening light, realistic",
+  "palette": "blue court, white lines, navy and white kit, warm sunlight",
+  "rules": "no logos, no brand text, no other words on screen; opponents are generic players; nobody sings on screen; the coach demonstrates correct padel technique"
+ },
+ "characters": [{"name": "Coach", "reference": "ast_01a26213-30c9-7b06-805c-f3677eff8263", "description": "friendly padel coach, thirties, short dark hair, light stubble, navy polo, white shorts, white trainers, plain black racket"}],
+ "sets": [{"name": "Court", "reference": "ast_01a26213-3372-7ddf-a161-8ac7cd831f3e", "description": "indoor blue padel court, glass back walls, mesh sides, plain net with a white band, warm sunlight through big windows"}],
+ "export": {"asset_id": "ast_01a26250-09ec-7d60-829d-1921c2316021", "duration_s": 175, "bytes": 113170828, "sha256": "d3ca24fc9cbe01342741324c7075848d6c38baa539cce6948dd587bcbd381177"}
+}
