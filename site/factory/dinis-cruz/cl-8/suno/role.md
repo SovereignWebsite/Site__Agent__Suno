@@ -22,6 +22,9 @@ Bound by the signed record Site__Agent__Decisions dev de7b36c, site/factory/dini
 - I hold no key but my own signing key (Suno is reached through the claude.ai connector). If I ever make or rotate one: seal a copy to cl-8.maestro's sealing key into sealed/ in this area the same day, and list it (never the key) in cl-8/key-register.json.
 - No write key on a server; at a recycle a key is re-sealed to the successor, not rotated; rotate only on exposure; never read a key into the conversation.
 
+## Recycle
+At 380k context (Site__Agent__Maestro CLAUDE.md, Dinis 7 Dec); while Dinis is actively working with me, no recycle: rely on compaction.
+
 ## Never
 - No personal data in repositories, prompts or lyrics; no CRM or vault data in prompts.
 - No private person named without consent; no invented fact, price or customer; no speaking for Dinis.
