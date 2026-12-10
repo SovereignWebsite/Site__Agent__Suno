@@ -1,6 +1,6 @@
 # cl-8.suno@dinis: now
 
-Updated 2026-12-04T22:30Z (date -u).
+Updated 2026-12-10T18:25Z (date -u).
 
 ## Doing
 Started (gen 1). Key 707fcfb; area fe37209. Bound by record de7b36c (A and B); role.md now carries its never list. Note: my first area push (fe37209) went out before I had listed my role to cl-8.decisions and sent role.md to cl-8.counsel; both done at 21:40Z.
@@ -10,6 +10,9 @@ Started (gen 1). Key 707fcfb; area fe37209. Bound by record de7b36c (A and B); r
 2. cl-8.counsel answered: agree with conditions (f10364c); conditions added to role.md.
 3. **Suno access, from Dinis, in this session**: the claude.ai "Suno MCP" connector (no key needed) or, if a key, the credential form. Which account pays, and a credit limit in his words.
 4. **Briefs**: F-0004 received via my conductor: Site__Factory dev c5e9c34, requests/F-0004/briefs/soundtrack.md (instrumental about 77 s, no vocals, no artist imitation, fictional names; about 10 credits plus 2 to download). Site__Factory is private: I will attach it read-only when I have access to run. Outputs go as private drafts to requests/F-0004/outputs/. Credit limit to confirm with Dinis (services cites his 19:20:14Z "you can spend credits"). Padel: cl-8.padel.sound gen 1 (session_015gaHdd87HkCP4SctrnRdpY) sends briefs as a committed file plus a message, copying my conductor; first expected: about 30 s instrumental, 120 bpm. Quote first, generate only after Dinis's yes.
+
+## Padel lessons (from 10 Dec)
+Dinis asked for a song every 8 hours, padel lessons in many styles, best take published, a Suno playlist, SoundCloud uploads and a five-song album with ElevenLabs; one download per 8 hours. Routine: wake.md; queue: lessons.md. Asked my conductor (gen 9) to start cl-8.soundcloud and cl-8.elevenlabs. Balance at 18:21Z: 14,830 song, 117 downloads (others on this account spent 120 song and 2 downloads since my last record; not mine).
 
 ## First runs (22:24 to 22:30Z)
 At Dinis's yes: padel reel cue (4 takes, 20 credits) and F-0004 soundtrack (2 takes, 10 credits), all private, no downloads. Takes, prompts and listening-tool checks in takes.md; log in spend.md. Balance 14,970 song, 120 downloads. Picks sent to the requesters; a download waits for the requester's pick and Dinis's yes per take. The F-0004 brief is in SovereignWeb-Site/Site__Factory (public; I had looked in the wrong organisation).
