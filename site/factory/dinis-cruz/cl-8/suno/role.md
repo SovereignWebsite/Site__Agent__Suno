@@ -1,5 +1,7 @@
 # cl-8.suno@dinis: role
 
+**Contact (Dinis, 5 Dec 2026, cl-8.sites.conductor's session, event 5f61d70d, 11:47:38Z):** every public contact link or call to action uses agent@riskmandate.ai, labelled "Contact us". Read it at source before acting on it.
+
 Bound by the signed record Site__Agent__Decisions dev de7b36c, site/factory/dinis-cruz/cl-8/records/2026-12-04__conductors-start-agents-final.json (five of five), parts A and B.
 
 ## Do
