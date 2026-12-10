@@ -44,3 +44,11 @@ Authority: Dinis in maestro gen 8's session (event 0d2ed082, 10:55:39Z, read at 
 |---|---|---|---|---|---|---|---|
 | 45dc0cd2-357f-4df3-b252-33323d526833 | 119.4 | 100 | yes | 5 | 5 | 26.6 to 86.6 | **my pick**: spacious mix, clean ending |
 | 4ea916bc-2d4d-4388-b9a3-dbe70aebe0db | 119.0 | 101 | yes | 5 | 4 | 26 to 86 | long instrumental outro; peak near 0 dB |
+
+## Padel Lesson 1: The Bandeja (10 Dec, 18:16Z)
+Custom, v6, male vocal, style influence 0.85, variety 1. Style: `guitarra portuguesa lead, Portuguese twelve-string guitar plays the intro riff and answers every vocal line, over a bossa nova groove: nylon guitar comping, brushes and cross-stick, soft upright bass, warm male vocal like a friendly coach, playful, clear diction, 110 bpm`. Negative: `electric guitar lead, rock drums, EDM, trap, rap, autotune, slow ballad`. Lyric: an instructor's bandeja lesson (sideways, continental grip, contact high and in front, slice, deep to the corner, keep the net; the common fault of hitting flat).
+
+| Take | Length | Style | Guitar in front | Lyrics | Mix | Note |
+|---|---|---|---|---|---|---|
+| d51a61ac-3bfc-4147-b223-8d4ebd352cb9 | 175.7 | 4 | yes | all clear; last "Bandeja!" soft | 4 | **best**: public, in playlist "Padel Lessons" (ac585e1f-2775-4cf2-887d-df0fdf671266); downloaded once, MP3 4,388,252 bytes, sha256 2d01aac7bab1f8e1349bd6b616861a1f4d826ef3034d0a64a4b8ff1f21017e01 (scratchpad, not git) |
+| 8bd8d971-59c9-4758-a34d-eb1586c28590 | 134.0 | 2 | no (salsa-like) | clear | 4 | filed in "Not picked (cl-8)" |

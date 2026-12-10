@@ -2,3 +2,4 @@
 
 | Song | Style | Lead |
 |---|---|---|
+| The Bandeja (Padel Lesson 1) | bossa nova groove | guitarra portuguesa |
