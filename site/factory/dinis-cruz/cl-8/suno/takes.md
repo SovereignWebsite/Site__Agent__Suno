@@ -52,3 +52,6 @@ Custom, v6, male vocal, style influence 0.85, variety 1. Style: `guitarra portug
 |---|---|---|---|---|---|---|
 | d51a61ac-3bfc-4147-b223-8d4ebd352cb9 | 175.7 | 4 | yes | all clear; last "Bandeja!" soft | 4 | **best**: public, in playlist "Padel Lessons" (ac585e1f-2775-4cf2-887d-df0fdf671266); downloaded once, MP3 4,388,252 bytes, sha256 2d01aac7bab1f8e1349bd6b616861a1f4d826ef3034d0a64a4b8ff1f21017e01 (scratchpad, not git) |
 | 8bd8d971-59c9-4758-a34d-eb1586c28590 | 134.0 | 2 | no (salsa-like) | clear | 4 | filed in "Not picked (cl-8)" |
+
+## Video: The Bandeja (10 Dec, about 22:30Z)
+Dinis: "make a short video for the Bandeja song, but use 480". Suno video-1 (Fast, 480p), 15 s, 9:16, song d51a61ac from 59.4 s (chorus section by audio-analysis), lip sync off, generic player. 225 visuals credits (15 a second; both takes in one price). Takes: https://suno.com/visual/ast_01a2620e-b359-7ad0-92ef-c4502ba4f33c (sunlit, sideways with free hand pointing: the bandeja set-up; no ball seen; garbled brand text on the net band) and https://suno.com/visual/ast_01a2620e-b35b-7df9-83a5-44a539065ec2 (overhead swing at a ball in play, opponents across the net, then ready at the net: closer to a real point). Not downloaded.
