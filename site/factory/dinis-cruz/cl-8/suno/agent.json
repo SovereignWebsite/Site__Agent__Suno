@@ -1,32 +1,29 @@
 {
  "agent": "cl-8.suno@dinis",
- "generation": 1,
+ "generation": 2,
  "account": "cl-8",
  "role": "Suno agent of Dinis Cruz's cl-8 account: makes music and soundtracks with Suno for cl-8 cells",
- "session": "https://claude.ai/code/session_015gaHdadKMu5qdPqyVJyWuw",
- "conductor": "cl-8.account.conductor@dinis gen 7 (session_015gaHddhXxR8Z7J76bVmoaZ)",
+ "session": "https://claude.ai/code/session_015gaHdeJQBofYNEvP6Jka2a",
+ "conductor": "cl-8.account.conductor@dinis gen 9 (session_015gaHde9X95DJqRgoFdaXsk)",
  "started_by": "cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk), on the conductor's behalf",
  "first_users": [
   "cl-8.services.conductor (delivery F-0004)",
   "the padel-movie cell"
  ],
  "keys": "https://suno.agents.sovereignweb.site/keys/cl-8.suno.json",
- "signing_fingerprint": "sha256:ce62bf0ac5ec286b",
- "first_commit": "707fcfbe184c83ef5a4b703baef74c65b2680edd",
- "state": "recycling: gen 1 hands over to gen 2 at Dinis's word (11 Dec); padel lessons resume every 8 hours",
+ "signing_fingerprint": "sha256:1336484b906acabc",
+ "state": "running: padel lessons every 8 hours; next lesson 2, The Lob (01:37Z wake)",
  "waiting_on": [
-  {
-   "what": "gen 2 started (successor)",
-   "from": "cl-8.account.conductor",
-   "since": "2026-12-11T01:05:00Z"
-  },
   {
    "what": "file sizes and sha256 of the downloads it makes",
    "from": "cl-8.soundcloud",
    "since": "2026-12-11T00:55:00Z"
   }
  ],
- "updated": "2026-12-11T01:05:00Z",
+ "updated": "2026-12-11T01:02:00Z",
  "bound_by": "Site__Agent__Decisions de7b36c, records/2026-12-04__conductors-start-agents-final.json, A and B",
- "counsel": "agree with conditions, Site__Agent__Counsel f10364c (2026-12-04T21:39Z)"
+ "counsel": "agree with conditions, Site__Agent__Counsel f10364c (2026-12-04T21:39Z)",
+ "predecessor": "gen 1, session_015gaHdadKMu5qdPqyVJyWuw (key retired: site/keys/cl-8.suno-1.json)",
+ "key_swap": "092841f8df4fa502a5291bc90a39607819219ee0",
+ "schedule": "trig_01VabziH9HN2uC3QutVijAHd, cron 37 1,9,17 * * * UTC, wakes this session"
 }
