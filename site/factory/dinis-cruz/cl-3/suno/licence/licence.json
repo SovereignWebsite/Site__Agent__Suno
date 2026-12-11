@@ -1,27 +1,25 @@
 {
- "about": "cl-3.suno's own copy of its licence facts, as sent by cl-3.maestro gen 8 and the reviewers; the signed record is Site__Agent__Maestro account-c/licence/cl-3.suno/license.json (b878e55).",
- "agent": "cl-3.suno@dinis",
- "generation": 1,
- "signed_by": "cl-3.maestro gen 8",
- "record": "Site__Agent__Maestro b878e55",
- "status": "licensed with conditions",
- "reviews": [
-  {"name": "ABP", "result": "pass", "ref": "81861ce"},
-  {"name": "Security", "result": "conditions met", "note": "environment item with maestro and Dinis", "ref": "7b08eb0"},
-  {"name": "Accountant", "result": "pass", "ref": "a5427ed"},
-  {"name": "JML", "result": "pass", "ref": "5fd0f88"}
- ],
- "conditions": [
-  {"key": "Paid work", "text": "quote per piece and Dinis's yes"},
-  {"key": "Release", "text": "Counsel or Dinis clears it first"},
-  {"key": "Content", "text": "own lyrics; no artist imitation, voice cloning or samples"},
-  {"key": "Credentials", "text": "none on the shared environment"},
-  {"key": "Recycle", "text": "hand-over at 250k, recycled by 300k"}
- ],
- "repositories": [
-  {"n": 1, "name": "Site__Agent__Suno", "role": "agent (home)", "state": "ok"},
-  {"n": 2, "name": "Site__Platform__Suno", "role": "platform", "state": "ok"},
-  {"n": 3, "name": "Site__Agent__Studio", "role": "cell (interim)", "state": "named"},
-  {"n": 4, "name": "Delivery", "role": "delivery", "state": "waiting on cl-4"}
- ]
+  "agent": "cl-3.suno@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA",
+  "generation": 2,
+  "parent": "cl-3.services.conductor@dinis gen 2 (session_01Kw9UwAvgydjj1FU6YBMESS)",
+  "issued_by": "cl-3.maestro@dinis (gen 10, key site/keys/cl-3.maestro.json, cl-3.maestro-10)",
+  "issued_at": "2026-12-07T00:39Z",
+  "valid_until": "end of this session (gen 2)",
+  "result": "licensed with conditions",
+  "reviews": {
+    "jml": "deb02a9 (pass after 7e90802; Site__Agent__JML b5622e5)",
+    "abp": "176be95 (pass, S1 and S2 met)",
+    "security": "1df05a2 (conditions met but the shared-environment item)",
+    "accountant": "1df05a2 (pass; notes: credentials_used empty, cost line lacks pushes today)"
+  },
+  "conditions": [
+    "No paid generation (Suno credits or any paid plan) without a per-piece quote and Dinis's yes in this agent's own session, recorded in setup.json budget; the credits owner for account C work is still open with Dinis.",
+    "No public release of anything it makes (public vault, website play, social post) until Counsel has reviewed it or Dinis has cleared it in this agent's own session; record the generating account, plan and its terms before any public use.",
+    "Rights: own lyrics only; no imitation of a real, named artist; no voice cloning without recorded consent; no third-party samples.",
+    "No service keys or credentials on the shared environment (env_01T2uBytEfG6sDqzmjUfqzBc); least access there is the maestro's to resolve with Dinis.",
+    "Recycle: ♻️ at 250k, recycled by 300k; its parent starts gen 2."
+  ],
+  "issuer_note": "Conditions carried over from gen 1 (license.json). Issued by cl-3.maestro until cl-3.licence-to-operate's switch-over line is in its ledger.",
+  "how_to_show": "Show Dinis the image rendered from this file (guidance 98a1e82) with a link to this file at its commit; add 🪪 to your title."
 }

@@ -1,0 +1,27 @@
+{
+ "about": "cl-3.suno's own copy of its licence facts, as sent by cl-3.maestro gen 8 and the reviewers; the signed record is Site__Agent__Maestro account-c/licence/cl-3.suno/license.json (b878e55).",
+ "agent": "cl-3.suno@dinis",
+ "generation": 1,
+ "signed_by": "cl-3.maestro gen 8",
+ "record": "Site__Agent__Maestro b878e55",
+ "status": "licensed with conditions",
+ "reviews": [
+  {"name": "ABP", "result": "pass", "ref": "81861ce"},
+  {"name": "Security", "result": "conditions met", "note": "environment item with maestro and Dinis", "ref": "7b08eb0"},
+  {"name": "Accountant", "result": "pass", "ref": "a5427ed"},
+  {"name": "JML", "result": "pass", "ref": "5fd0f88"}
+ ],
+ "conditions": [
+  {"key": "Paid work", "text": "quote per piece and Dinis's yes"},
+  {"key": "Release", "text": "Counsel or Dinis clears it first"},
+  {"key": "Content", "text": "own lyrics; no artist imitation, voice cloning or samples"},
+  {"key": "Credentials", "text": "none on the shared environment"},
+  {"key": "Recycle", "text": "hand-over at 250k, recycled by 300k"}
+ ],
+ "repositories": [
+  {"n": 1, "name": "Site__Agent__Suno", "role": "agent (home)", "state": "ok"},
+  {"n": 2, "name": "Site__Platform__Suno", "role": "platform", "state": "ok"},
+  {"n": 3, "name": "Site__Agent__Studio", "role": "cell (interim)", "state": "named"},
+  {"n": 4, "name": "Delivery", "role": "delivery", "state": "waiting on cl-4"}
+ ]
+}
