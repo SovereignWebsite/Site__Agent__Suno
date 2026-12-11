@@ -66,3 +66,4 @@ Dinis asked for out-of-copyright Christmas songs in this style. "Rudolph the Red
 
 ## Alegrem-se os céus e a terra (10 Dec, 23:56Z): refused by Suno
 Traditional Portuguese Christmas carol (credited "Música Tradicional" or "Autor: Desconhecido" by Portuguese parish songbooks; 6/8, ABA, folk song from Portugal per Beth's Notes). Sent with the traditional text of the first two stanzas (opening stanza repeated), Portuguese guitar lead, bossa in the rhythm section, female vocal, v6. Suno refused both takes: "Your lyrics contain copyrighted material. Please change it and try again." No credits charged (14,800 before and after). Not reworded to get past the check; the options went to Dinis.
+- 11 Dec: Dinis: "I REALLY like" db3f78ef. Liked it on Suno; the bossa alternative 08fed166 disliked and filed in Not picked (cl-8), at his word. All four Jingle Bells takes stay private.
