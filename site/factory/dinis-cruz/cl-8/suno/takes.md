@@ -101,3 +101,6 @@ Dinis liked Natal de Elvas 413bf3e7 and Pastorinhos do Deserto 93c4f7ad (both li
 - **d0ea7b9e-afb0-434e-bd95-505159890a9b**: style 5, guitar in front, accordion back, group refrain, European Portuguese, 159 s, resolved instrumental ending; last "Bom" may be clipped (best).
 - 8bcdf06d-6ff1-4a82-b62d-bbdc081993b2: style 5, same strengths, 206 s, ending less clear (alternative).
 Private.
+
+## Episode 12 complete (11 Dec, about 00:55Z)
+Dinis liked Charola do Ano Bom d0ea7b9e (alternative 8bcdf06d filed), confirmed Natal de Elvas 413bf3e7 as a keeper, then: "Yes, publish them and send to SoundCloud". Published 413bf3e7, 93c4f7ad, d0ea7b9e. Episode 12 of Fresh From the Blocks, in order: Jingle Bells db3f78ef, Silent Night 37473acd, Natal de Elvas 413bf3e7, Pastorinhos do Deserto 93c4f7ad, Charola do Ano Bom d0ea7b9e. Sent to cl-8.soundcloud (download and upload, 1 download credit each, at Dinis's word) and to cl-8.elevenlabs (order, sources and notes).
