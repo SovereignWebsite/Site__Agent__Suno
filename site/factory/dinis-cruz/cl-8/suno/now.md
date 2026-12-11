@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (11 Dec, 10:55Z)
+## Latest (11 Dec, 11:35Z)
+Lesson 3 Off the Back Wall done (1bee2a4c, public, playlist, handed to soundcloud and elevenlabs). The Lob on SoundCloud (2454888306). Recycle point now 600k (role.md, restart.md). Next wake 17:37Z: lesson 4, The Serve (roots reggae).
+
+## Earlier (11 Dec, 10:55Z)
 Natal de Elvas portrait cut done at Dinis's word (2,206 visuals credits), captioned, sent to Dinis, uploaded to SG/Send (link in session only); method in making-of/natal-de-elvas.md. Balance 10:45Z: 14,690 song, 109 downloads, 12,642 visuals. The Lob download waits on Dinis (my confirm and cl-8.soundcloud's were both held by permission checks). Wake 09:37Z: lesson 3 next.
 
 ## Earlier (11 Dec, 01:50Z)

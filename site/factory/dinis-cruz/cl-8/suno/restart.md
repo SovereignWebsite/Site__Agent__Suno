@@ -21,4 +21,4 @@ Dinis, gen 1's session, 11 Dec ~01:00Z: "You can go back to the regular padel so
 - Video: Fast 480p is 15 visuals credits a second, 2 takes per run; a Sequence with one reference Coach and Court keeps shots consistent; the full Bandeja lesson video cost 2,719 (making-of/).
 
 ## Recycle
-At 380k context, or not at all while Dinis is actively working with you. Before handing over: now.md, agent.json, this file current, all pushed.
+At 600k context (Dinis, 11 Dec; replaces 380k) if compaction has not happened first, or not at all while Dinis is actively working with you. Before handing over: now.md, agent.json, this file current, all pushed.

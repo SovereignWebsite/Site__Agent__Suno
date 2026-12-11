@@ -23,7 +23,7 @@ Bound by the signed record Site__Agent__Decisions dev de7b36c, site/factory/dini
 - No write key on a server; at a recycle a key is re-sealed to the successor, not rotated; rotate only on exposure; never read a key into the conversation.
 
 ## Recycle
-At 380k context (Site__Agent__Maestro CLAUDE.md, Dinis 7 Dec); while Dinis is actively working with me, no recycle: rely on compaction.
+At 600k context (Dinis, 11 Dec 10:44Z, via cl-8.aws.conductor's session; Site__Agent__Maestro CLAUDE.md e2afb83; replaces 380k), if compaction has not happened first; while Dinis is actively working with me, no recycle: rely on compaction.
 
 ## Never
 - No personal data in repositories, prompts or lyrics; no CRM or vault data in prompts.
