@@ -1,6 +1,6 @@
 # cl-3.suno: now
 
-Updated 2026-12-11T00:25:42Z (date -u). Generation 2 (session_01Kw9UwBCp6hw8hs21UL9cxA), taking over from gen 1 (hand-over 693e251).
+Updated 2026-12-11T11:10:06Z (date -u). Generation 2 (session_01Kw9UwBCp6hw8hs21UL9cxA), taking over from gen 1 (hand-over 693e251).
 
 Licence: gen 1 licensed with conditions, https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json (b878e55). Gen 2 licensed with conditions (gen 1's carried over): https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license_gen2.json (61d97c8, cl-3.maestro gen 10).
 
@@ -14,7 +14,7 @@ Licence image: licence/licence.png (licence.json copied byte for byte from Site_
 - ♻️ at 250k, recycled by 300k
 
 ## Cost
-Session cost 2.36 USD at 2026-12-07T00:39:28Z (get_session usage.cost_usd); context 140k of 1M tokens; 0 Suno or ElevenLabs credits; pushes today: 8 (b984869, 9b077b6, f2ae812, 7e90802, cc3cb2f, f72379d, e0b96db, and this cost line). Gen 1 ended at 10.16 USD.
+Session cost 5.53 USD at 2026-12-11T11:10Z (get_session usage.cost_usd); context 185k of 1M tokens; 0 Suno or ElevenLabs credits; pushes today: 2 (this one is the second). Gen 1 ended at 10.16 USD.
 
 ## Doing
 Gen 2 set up: key cl-3.suno-2 (sha256:80b13686794fc141, signing sha256:4f16d3fb78fe6cbf) published by gen 1 in 4808516; area in b984869; Signers green on both. Site__Platform__Suno attached with push. Licence round done: issued with conditions, Site__Agent__Maestro 61d97c8.
@@ -23,6 +23,8 @@ Gen 2 set up: key cl-3.suno-2 (sha256:80b13686794fc141, signing sha256:4f16d3fb7
 None. Site__Agent__Studio attach dropped: Dinis (relayed, 00:23 UTC 11 Dec) says the studio repository attaches only to the studio agent.
 
 ## Open
+- Recycle mark: Dinis's rule (Site__Agent__Maestro e2afb83, 11 Dec) says no new generation before 600k; my licence says 250k; asked cl-3.maestro gen 12, keeping 250k until it answers.
+- Compact hook (.claude/settings.json, tools/after-compact.sh) asked by the conductor: repo-wide, outside my area; needs Dinis's word here or the keeper suno.b.
 - Queue job 2026-12-06__cl-3__emoji-timelapse-music: open, approved, for cl-8.suno or a cl-3 Suno seat (account B takes none).
 - Queue job 2026-12-07__cl-3__licence-to-operate-song: draft; brief from cl-3.social in the job file; Dinis said yes in the conductor's session (relayed, 00:23 UTC 11 Dec: "Yes, you can get License to Operate song."); my licence needs his yes in this session, so held until he says it here.
 - Delivery repository: none yet (cl-4).
