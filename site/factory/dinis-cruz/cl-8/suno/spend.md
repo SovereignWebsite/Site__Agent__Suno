@@ -20,3 +20,4 @@ Account: Suno @diniscruz_agent, Platinum Plan (switched by Dinis, 2026-12-04 abo
 | 2026-12-11T00:08Z | Episode 11 songs 4 and 5 (PrompTugal swarm; ABPs): 2 generations (4 takes), v6 | 20 | 0 (cl-8.soundcloud downloads 4 songs at Dinis's word, 1 each) | dec33297, c7606b59 (best) | Fresh From the Blocks ep 11 |
 | 2026-12-11T00:38Z | Natal de Elvas (2 generations) and Noite Feliz (refused by Suno, not charged) | 20 | 0 | see takes.md | Christmas carols (ep 12) |
 | 2026-12-11T00:44Z | Pastorinhos do Deserto, fado carol, 1 generation (2 takes), v6 | 10 | 0 | 1cffe65d, 93c4f7ad | Christmas carols (ep 12) |
+| 2026-12-11T00:49Z | Charola do Ano Bom (original lyric, Algarve charola), 1 generation (2 takes), v6 | 10 | 0 | d0ea7b9e, 8bcdf06d | Christmas carols (ep 12) |

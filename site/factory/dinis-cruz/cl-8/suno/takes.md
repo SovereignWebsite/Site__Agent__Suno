@@ -95,3 +95,9 @@ Dinis: "try that with Pastorinhos ... traditional Portuguese songs ... give it t
 - **93c4f7ad-f5e4-4087-8552-477022442ab6**: style 4, Portuguese guitar in front, European Portuguese, answers faint, clean instrumental ending (best).
 - 1cffe65d-9cc4-47e0-bd24-31f413531627: style 4, guitar in front, solo voice sings the answers, last "ó pastores" clipped (alternative).
 Both heard in 4/4, not the 3/4 of the score. Private.
+
+## Charola do Ano Bom (11 Dec, 00:49Z)
+Dinis liked Natal de Elvas 413bf3e7 and Pastorinhos do Deserto 93c4f7ad (both liked on Suno; their alternatives 7538f1f3 and 1cffe65d filed in Not picked, not disliked). He asked for an Algarve song; no traditional charola text could be verified online, so at his yes an original lyric was written in the charola form (quadras greeting the house, the Child, the Ano Bom, the Reis, asking for figs and almonds, vivas to the family; Loulé, Tavira, barrocal, serra and mar named as places). Charola instruments (viola, pandeiro, ferrinhos, accordion kept back), Portuguese guitar lead, male lead with a village group on the refrain.
+- **d0ea7b9e-afb0-434e-bd95-505159890a9b**: style 5, guitar in front, accordion back, group refrain, European Portuguese, 159 s, resolved instrumental ending; last "Bom" may be clipped (best).
+- 8bcdf06d-6ff1-4a82-b62d-bbdc081993b2: style 5, same strengths, 206 s, ending less clear (alternative).
+Private.
