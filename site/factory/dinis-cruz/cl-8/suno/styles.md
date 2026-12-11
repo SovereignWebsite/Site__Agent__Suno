@@ -3,3 +3,4 @@
 | Song | Style | Lead |
 |---|---|---|
 | The Bandeja (Padel Lesson 1) | bossa nova groove | guitarra portuguesa |
+| The Lob (Padel Lesson 2) | West African highlife | clean highlife electric guitar |

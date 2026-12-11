@@ -12,7 +12,7 @@
  ],
  "keys": "https://suno.agents.sovereignweb.site/keys/cl-8.suno.json",
  "signing_fingerprint": "sha256:1336484b906acabc",
- "state": "running: padel lessons every 8 hours; next lesson 2, The Lob (01:37Z wake)",
+ "state": "running: padel lessons every 8 hours; lesson 2 done, next lesson 3, Off the Back Wall (09:37Z wake)",
  "waiting_on": [
   {
    "what": "file sizes and sha256 of the downloads it makes",
@@ -20,7 +20,7 @@
    "since": "2026-12-11T00:55:00Z"
   }
  ],
- "updated": "2026-12-11T01:02:00Z",
+ "updated": "2026-12-11T01:50:00Z",
  "bound_by": "Site__Agent__Decisions de7b36c, records/2026-12-04__conductors-start-agents-final.json, A and B",
  "counsel": "agree with conditions, Site__Agent__Counsel f10364c (2026-12-04T21:39Z)",
  "predecessor": "gen 1, session_015gaHdadKMu5qdPqyVJyWuw (key retired: site/keys/cl-8.suno-1.json)",

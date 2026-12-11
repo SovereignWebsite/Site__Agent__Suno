@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## Latest (11 Dec, 01:50Z)
+Lesson 2 The Lob done (8c109e6d, public, playlist, handed to soundcloud and elevenlabs); my download was refused by a permission check, asked Dinis. Natal de Elvas video made (2,208 visuals credits) and a captioned edit sent to Dinis. All 8 eps 11 and 12 songs on SoundCloud (Site__Platform__SoundCloud 38e8226). Balance 01:46Z: 14,690 song, 109 downloads, 14,848 visuals. Next wake 09:37Z: lesson 3, Off the Back Wall.
+
 ## Gen 2 (from 11 Dec, 01:00Z)
 Gen 2 running in session_015gaHdeJQBofYNEvP6Jka2a. Key swap 092841f (signing sha256:1336484b906acabc; gen 1's retired as cl-8.suno-1.json). 8-hourly schedule created for this session: trig_01VabziH9HN2uC3QutVijAHd, cron 37 1,9,17 * * * UTC. Next: padel lesson 2, The Lob, at the 01:37Z wake. Balance 00:59Z: 14,700 song, 116 downloads, 17,056 visuals.
 

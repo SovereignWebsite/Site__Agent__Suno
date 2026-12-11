@@ -104,3 +104,11 @@ Private.
 
 ## Episode 12 complete (11 Dec, about 00:55Z)
 Dinis liked Charola do Ano Bom d0ea7b9e (alternative 8bcdf06d filed), confirmed Natal de Elvas 413bf3e7 as a keeper, then: "Yes, publish them and send to SoundCloud". Published 413bf3e7, 93c4f7ad, d0ea7b9e. Episode 12 of Fresh From the Blocks, in order: Jingle Bells db3f78ef, Silent Night 37473acd, Natal de Elvas 413bf3e7, Pastorinhos do Deserto 93c4f7ad, Charola do Ano Bom d0ea7b9e. Sent to cl-8.soundcloud (download and upload, 1 download credit each, at Dinis's word) and to cl-8.elevenlabs (order, sources and notes).
+
+## Natal de Elvas music video (11 Dec, 01:00 to 01:45Z)
+Dinis asked for a video of 413bf3e7: very Portuguese and Christmas, flowing from image to image, few visible people, not photorealistic, communicating emotion; two sub-agents for narrative and best practice. Concept: hand-painted gouache night of Elvas, a red ribbon (the "fitinha" of verse 1) carried through 16 shots cut on Suno's word timings. Sequence cmp_01a262a0-dc0a-7d36-92ae-c2b47be0b674 (16:9), keyframes image-1 (shot 1 redone for a Portuguese guitar, shot 7 redone, still a hooded figure with no face), clips video-1 480p, each ending on the next shot's keyframe (leads_into_shot_id); shot 16 made separately from 135.36 s because a 7 s window from 135.5 s ran past the song. Export ast_01a262b8-cc5d-71d4-88ec-63421084d8e0 (142.4 s, 1080p). Then at Dinis's ask a captioned edit made locally with ffmpeg and libass: title and context card over the intro, Portuguese lyric filling word by word with an English line beneath, credits card (6 s held tail); 148.5 s, sent to Dinis in session; not committed (101 MB).
+
+## The Lob (Padel Lesson 2) (11 Dec, 01:46Z)
+Style: West African highlife, clean highlife guitar lead answering every line, horns, congas, female vocal, 120 bpm; style influence 0.85, variety 1.
+- **8c109e6d-fe80-4558-8a0b-b5b9abf8f8c0**: style 5, lyrics clear, complete with "The lob!", mix 4 (peaks near 0 dB). 141.2 s. Best: public, in Padel Lessons.
+- 89ad9b57-f7db-4be0-b4c8-de43b5ca24f7: style 1 (synth pop, no guitar lead), last line cut. Filed in Not picked (cl-8).
