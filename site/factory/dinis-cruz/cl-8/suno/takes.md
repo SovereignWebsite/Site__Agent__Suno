@@ -112,3 +112,6 @@ Dinis asked for a video of 413bf3e7: very Portuguese and Christmas, flowing from
 Style: West African highlife, clean highlife guitar lead answering every line, horns, congas, female vocal, 120 bpm; style influence 0.85, variety 1.
 - **8c109e6d-fe80-4558-8a0b-b5b9abf8f8c0**: style 5, lyrics clear, complete with "The lob!", mix 4 (peaks near 0 dB). 141.2 s. Best: public, in Padel Lessons.
 - 89ad9b57-f7db-4be0-b4c8-de43b5ca24f7: style 1 (synth pop, no guitar lead), last line cut. Filed in Not picked (cl-8).
+
+## Natal de Elvas portrait cut (11 Dec, 09:40 to 10:55Z)
+Dinis: the social team needs portrait; text not always easy to read; show the Child where the song sings of him. New Sequence cmp_01a262cd-c430-7f33-859e-0496afe4b4f2 (9:16), same 16 shots with prompts rewritten for a tall frame and a dark bottom quarter; the Child shown at shots 6, 14 and 15 (asleep, holding the red ribbon). Export ast_01a264b3-dd25-717b-9b77-dc714cb52f5c; captioned with making-of/natal-de-elvas/captions_portrait.py (148.5 s, 1080x1920); sent to Dinis and uploaded to SG/Send. Full method: making-of/natal-de-elvas.md.
