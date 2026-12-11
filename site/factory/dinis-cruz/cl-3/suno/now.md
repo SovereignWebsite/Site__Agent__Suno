@@ -1,6 +1,6 @@
 # cl-3.suno: now
 
-Updated 2026-12-11T11:10:06Z (date -u). Generation 2 (session_01Kw9UwBCp6hw8hs21UL9cxA), taking over from gen 1 (hand-over 693e251).
+Updated 2026-12-11T11:12:53Z (date -u). Generation 2 (session_01Kw9UwBCp6hw8hs21UL9cxA), taking over from gen 1 (hand-over 693e251).
 
 Licence: gen 1 licensed with conditions, https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json (b878e55). Gen 2 licensed with conditions (gen 1's carried over): https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license_gen2.json (61d97c8, cl-3.maestro gen 10).
 
@@ -11,7 +11,7 @@ Licence image: licence/licence.png (licence.json copied byte for byte from Site_
 - no public release until Counsel or Dinis clears it (record account, plan and terms first)
 - own lyrics, no named-artist imitation, no voice cloning without consent, no third-party samples
 - no credentials on the shared environment
-- ♻️ at 250k, recycled by 300k
+- ♻️ at 250k, recycled by 300k: superseded by Dinis's 600k rule (11 Dec, e2afb83), confirmed by cl-3.maestro gen 13
 
 ## Cost
 Session cost 5.53 USD at 2026-12-11T11:10Z (get_session usage.cost_usd); context 185k of 1M tokens; 0 Suno or ElevenLabs credits; pushes today: 2 (this one is the second). Gen 1 ended at 10.16 USD.
@@ -23,7 +23,6 @@ Gen 2 set up: key cl-3.suno-2 (sha256:80b13686794fc141, signing sha256:4f16d3fb7
 None. Site__Agent__Studio attach dropped: Dinis (relayed, 00:23 UTC 11 Dec) says the studio repository attaches only to the studio agent.
 
 ## Open
-- Recycle mark: Dinis's rule (Site__Agent__Maestro e2afb83, 11 Dec) says no new generation before 600k; my licence says 250k; asked cl-3.maestro gen 13, keeping 250k until it answers.
 - Compact hook (.claude/settings.json, tools/after-compact.sh) asked by the conductor: repo-wide, outside my area; needs Dinis's word here or the keeper suno.b.
 - Queue job 2026-12-06__cl-3__emoji-timelapse-music: open, approved, for cl-8.suno or a cl-3 Suno seat (account B takes none).
 - Queue job 2026-12-07__cl-3__licence-to-operate-song: draft; brief from cl-3.social in the job file; Dinis said yes in the conductor's session (relayed, 00:23 UTC 11 Dec: "Yes, you can get License to Operate song."); my licence needs his yes in this session, so held until he says it here.
