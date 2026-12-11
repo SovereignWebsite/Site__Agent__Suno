@@ -18,3 +18,4 @@ Account: Suno @diniscruz_agent, Platinum Plan (switched by Dinis, 2026-12-04 abo
 | 2026-12-10T23:51Z | Jingle Bells (public domain, 1857 words), Portuguese guitar and bossa: 2 generations (4 takes), v6, at Dinis's word | 20 | 0 | 08fed166, 497aff58, f67445bb, db3f78ef | Christmas test |
 | 2026-12-11T00:05Z | Carols: Silent Night (morna, then fado), O Come All Ye Faithful (highlife), Joy to the World (Cuban son); We Wish You a Merry Christmas refused by Suno's lyric check (not charged) | 40 | 0 | see takes.md | Christmas carols |
 | 2026-12-11T00:08Z | Episode 11 songs 4 and 5 (PrompTugal swarm; ABPs): 2 generations (4 takes), v6 | 20 | 0 (cl-8.soundcloud downloads 4 songs at Dinis's word, 1 each) | dec33297, c7606b59 (best) | Fresh From the Blocks ep 11 |
+| 2026-12-11T00:38Z | Natal de Elvas (2 generations) and Noite Feliz (refused by Suno, not charged) | 20 | 0 | see takes.md | Christmas carols (ep 12) |
