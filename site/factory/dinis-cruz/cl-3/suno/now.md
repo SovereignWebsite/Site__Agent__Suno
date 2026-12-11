@@ -23,7 +23,7 @@ Gen 2 set up: key cl-3.suno-2 (sha256:80b13686794fc141, signing sha256:4f16d3fb7
 None. Site__Agent__Studio attach dropped: Dinis (relayed, 00:23 UTC 11 Dec) says the studio repository attaches only to the studio agent.
 
 ## Open
-- Recycle mark: Dinis's rule (Site__Agent__Maestro e2afb83, 11 Dec) says no new generation before 600k; my licence says 250k; asked cl-3.maestro gen 12, keeping 250k until it answers.
+- Recycle mark: Dinis's rule (Site__Agent__Maestro e2afb83, 11 Dec) says no new generation before 600k; my licence says 250k; asked cl-3.maestro gen 13, keeping 250k until it answers.
 - Compact hook (.claude/settings.json, tools/after-compact.sh) asked by the conductor: repo-wide, outside my area; needs Dinis's word here or the keeper suno.b.
 - Queue job 2026-12-06__cl-3__emoji-timelapse-music: open, approved, for cl-8.suno or a cl-3 Suno seat (account B takes none).
 - Queue job 2026-12-07__cl-3__licence-to-operate-song: draft; brief from cl-3.social in the job file; Dinis said yes in the conductor's session (relayed, 00:23 UTC 11 Dec: "Yes, you can get License to Operate song."); my licence needs his yes in this session, so held until he says it here.
