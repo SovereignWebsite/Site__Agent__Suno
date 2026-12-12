@@ -138,3 +138,5 @@ Learned: exclude keyboard, organ, accordion and electronic drums by name; ask fo
 Story: Mértola's Igreja Matriz was an Almohad mosque of the 12th and 13th centuries; the 16th-century remodelling closed the mihrab and set stone vaults on the original columns; a Roman marble with leaves, of the 2nd century AD, is set in a wall; National Monument 1910 (Infopédia, "Igreja Matriz de Mértola"). Style: cante alentejano (UNESCO 2014): unaccompanied male choir, ponto opens, alto above, the group in parallel thirds.
 - **901164ab-e5b3-42b4-a76c-0a9069566bb5**: tradition 5, a cappella, clear European Portuguese, complete cadence, mix 4 (peaks near clipping), 109 s. Pick. Private.
 - a769152c-f614-44ea-b0eb-1f4bc2366736: tradition 5, a cappella, clear, complete, mix 4, 133 s. Equally good. Private.
+
+Dinis, 12 Dec: 2c12aebf and 901164ab "great". Story and materials for each song in portugal-by-region/.

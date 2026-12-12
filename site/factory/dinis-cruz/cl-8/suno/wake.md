@@ -16,3 +16,4 @@ Dinis, 10 Dec 2026 in this session (about 18:20Z): "the next batch of songs ... 
 
 ## From 12 Dec: Portugal by region (episode 14)
 Dinis, 12 Dec: after padel lesson 5 (wake of 12 Dec 09:37Z), each wake makes one Portugal-by-region song: a place, its traditional style (researched, sources named), an original European Portuguese lyric on something unique and old about it (every fact sourced; no invented facts), made as in steps 4 and 5, private until Dinis says otherwise; brief and learned notes in briefs/2026-12-12__portugal-by-region.md; log in takes.md and spend.md.
+Dinis, 12 Dec: "very important to also capture the story of these songs and the materials": for every song, a file in portugal-by-region/ (story, the music and why, lyric in Portuguese and English, Suno prompts and settings, takes with listening scores, sources with links), listed in its README, and sent to the Portugal by region delivery (cl-8.services.conductor).
