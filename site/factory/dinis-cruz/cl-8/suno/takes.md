@@ -118,3 +118,9 @@ Dinis: the social team needs portrait; text not always easy to read; show the Ch
 
 ## Off the Back Wall (Padel Lesson 3) (11 Dec, 10:54Z)
 Style: Western swing, pedal steel lead answering every line, swing fiddle, walking bass, brushes, male country vocal, 130 bpm. Run 1 (style influence 0.85, variety 1): 266c768b style 5, mix 5, last shout cut; 9c21e14c style 2 (horns, no steel), last shout cut. Run 2 (0.9, variety 0, horns and big band in the negative style, an instrumental tag after the last shout): ebe1bc35 style 5, mix 4; **1bee2a4c-9729-4189-8f63-f021417da570** style 5, mix 5, lyrics clear, 136.4 s (13 s longer than its pair, which fits the instrumental tag). For all four the listening tool's transcript stops at "Off the", so the last word is not confirmed by it. Best 1bee2a4c: public, in Padel Lessons; the other three in Not picked (cl-8).
+
+## The Serve (Padel Lesson 4) (11 Dec, 17:38Z)
+Style: roots reggae, melodica lead answering every line, one drop drums, round bass, offbeat chop guitar, organ bubble, female vocal, 76 bpm; style influence 0.9, variety 0. First run refused before generating: Suno read the reggae guitar term "skank" in the style as an artist name (not charged); replaced by "offbeat chop guitar".
+- **a1e65a62-b421-4008-8153-a2d54554d56b**: style 4, mix 4, lyrics clear, instrumental outro, 202 s; the answering lead heard as organ or synth rather than melodica. Best: public, in Padel Lessons.
+- 0a64efc7-55fa-4e2d-af3a-0a81c4033b5f: style 4, mix 4, no distinct melodica, one bridge line heard as garbled, 214 s. Filed in Not picked (cl-8).
+For both, the listening tool's transcript does not confirm the last shout "The serve!" in full.
