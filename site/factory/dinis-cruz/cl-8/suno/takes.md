@@ -124,3 +124,17 @@ Style: roots reggae, melodica lead answering every line, one drop drums, round b
 - **a1e65a62-b421-4008-8153-a2d54554d56b**: style 4, mix 4, lyrics clear, instrumental outro, 202 s; the answering lead heard as organ or synth rather than melodica. Best: public, in Padel Lessons.
 - 0a64efc7-55fa-4e2d-af3a-0a81c4033b5f: style 4, mix 4, no distinct melodica, one bridge line heard as garbled, 214 s. Filed in Not picked (cl-8).
 For both, the listening tool's transcript does not confirm the last shout "The serve!" in full.
+
+## Portugal by region (episode 14), from 12 Dec
+Dinis, 12 Dec about 01:30Z: a new series, per town or region of Portugal: the traditional style of that place, an original lyric on something unique and old about it, made on Suno; a brief to the maestro for a new delivery that publishes the songs on a web page (briefs/2026-12-12__portugal-by-region.md). Then one song every 8 hours; padel lesson 5 at the next wake.
+
+### O Menino da Cartolinha (Miranda do Douro) (12 Dec, 01:38Z)
+Story: the town's legend (Infopédia, "Miranda do Douro"): in a battle against the Spanish, the exhausted defenders were rallied by a boy in a top hat who then vanished; the people cried "milagre foi o Menino Jesus!" and carved the image, the Menino Jesus da Cartolinha, kept in the Sé. Sources differ on the date (mid-17th century in Infopédia; the War of the Spanish Succession in a local blog), so the lyric gives none. Style: Terra de Miranda gaita de foles, caixa de guerra and bombo, pauliteiros stick clacks, male singer and village group, 2/4.
+- **2c12aebf-a003-4581-a15a-b2286941392f**: tradition 3, European Portuguese with a Miranda accent, group refrain, complete with an instrumental tag, mix 4; keyboard backing gives it a pop-folk polish. Best. Private.
+- 58f3cca8-2c5a-4906-807b-f321e492fb8c: tradition 2 (processed pipe, electronic-sounding drums), mix 5. Private.
+Learned: exclude keyboard, organ, accordion and electronic drums by name; ask for a live, acoustic, village sound.
+
+### Pedra sobre Pedra (Mértola, cante alentejano) (12 Dec, 01:40Z)
+Story: Mértola's Igreja Matriz was an Almohad mosque of the 12th and 13th centuries; the 16th-century remodelling closed the mihrab and set stone vaults on the original columns; a Roman marble with leaves, of the 2nd century AD, is set in a wall; National Monument 1910 (Infopédia, "Igreja Matriz de Mértola"). Style: cante alentejano (UNESCO 2014): unaccompanied male choir, ponto opens, alto above, the group in parallel thirds.
+- **901164ab-e5b3-42b4-a76c-0a9069566bb5**: tradition 5, a cappella, clear European Portuguese, complete cadence, mix 4 (peaks near clipping), 109 s. Pick. Private.
+- a769152c-f614-44ea-b0eb-1f4bc2366736: tradition 5, a cappella, clear, complete, mix 4, 133 s. Equally good. Private.

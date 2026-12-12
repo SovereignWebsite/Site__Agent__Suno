@@ -28,3 +28,5 @@ Account: Suno @diniscruz_agent, Platinum Plan (switched by Dinis, 2026-12-04 abo
 | 2026-12-11T10:55Z | Padel lesson 3, Off the Back Wall, 2 generations (4 takes), v6; second run because both first takes cut the last shout (per wake.md) | 20 | 0 | 1bee2a4c (best), 266c768b, 9c21e14c, ebe1bc35 | Padel Lessons |
 | 2026-12-11T11:29Z | cl-8.soundcloud downloaded The Lob on Dinis's word: 3,492,160 bytes, sha256 540ab6d90bf51026569344f1ca58c668ba2b16680e823a664f0035d543659b58; on SoundCloud (2454888306) | 0 | 1 (its own) | 8c109e6d | SoundCloud |
 | 2026-12-11T17:38Z | Padel lesson 4, The Serve: first run refused by Suno (the tag "skank" read as an artist name; not charged), second run 1 generation (2 takes), v6 | 10 | 0 | a1e65a62 (best), 0a64efc7 | Padel Lessons |
+| 2026-12-12T01:38Z | Portugal by region, song 1 (pilot): O Menino da Cartolinha (Miranda do Douro), 1 generation (2 takes), v6, private | 10 | 0 | 2c12aebf (best), 58f3cca8 | Episode 14 |
+| 2026-12-12T01:40Z | Portugal by region, song 2: Pedra sobre Pedra (Mértola, cante alentejano), 1 generation (2 takes), v6, private | 10 | 0 | 901164ab, a769152c | Episode 14 |

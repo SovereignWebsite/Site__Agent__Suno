@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (11 Dec, 17:45Z)
+## Latest (12 Dec, 01:45Z)
+New series at Dinis's word: Portugal by region (episode 14), one song every 8 hours; brief for the maestro at briefs/2026-12-12__portugal-by-region.md (sent via the conductor). Songs 1 and 2 made, private until Dinis has listened: O Menino da Cartolinha (2c12aebf), Pedra sobre Pedra (901164ab). Next wake 09:37Z: padel lesson 5, The Volley (closes episode 13), and Portugal song 3.
+
+## Earlier (11 Dec, 17:45Z)
 Lesson 4 The Serve done (a1e65a62, public, playlist, handed to soundcloud and elevenlabs). Balance 17:37Z: 14,670 song, 108 downloads (the drop of 1 is cl-8.soundcloud's download of The Lob), 12,642 visuals. Next wake 01:37Z: lesson 5, The Volley (samba-jazz); after it, the five ids of episode 13 go to cl-8.elevenlabs.
 
 ## Earlier (11 Dec, 11:35Z)
