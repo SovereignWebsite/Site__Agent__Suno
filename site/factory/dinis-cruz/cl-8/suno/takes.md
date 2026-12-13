@@ -140,3 +140,14 @@ Story: Mértola's Igreja Matriz was an Almohad mosque of the 12th and 13th centu
 - a769152c-f614-44ea-b0eb-1f4bc2366736: tradition 5, a cappella, clear, complete, mix 4, 133 s. Equally good. Private.
 
 Dinis, 12 Dec: 2c12aebf and 901164ab "great". Story and materials for each song in portugal-by-region/.
+
+## The Volley (Padel Lesson 5) (12 Dec, 17:38Z)
+Style: samba-jazz, nylon-string guitar lead answering every line, flute, brushes, pandeiro, upright bass, male vocal, 112 bpm; style influence 0.9, variety 0.
+- **c1537f9a-e0e8-4a1f-ae54-5d5a024118ba**: style 5, mix 5, lyrics present, complete with instrumental tag, 161 s. Best. Publishing, playlist and filing wait on an approval in Dinis's session (every Suno write has asked for one since 12 Dec about 09:40Z, and each request closed when the session restarted).
+- fc3c666b-fcf3-4e5a-a4bb-9116ee3f8723: style 5, mix 5, last vocal cut after "The".
+Episode 13 complete: The Bandeja d51a61ac, The Lob 8c109e6d, Off the Back Wall 1bee2a4c, The Serve a1e65a62, The Volley c1537f9a.
+
+### O Rio do Esquecimento (Ponte de Lima) (12 Dec, 17:38Z)
+Story and materials: portugal-by-region/03-ponte-de-lima-o-rio-do-esquecimento.md.
+- **cbc84a78-f241-4356-9a43-3be85f9c9bed**: tradition 4, complete, mix 4. Pick. Private.
+- 606e5d30-0986-4a28-8f35-206b4217c183: tradition 2, fifth verse unclear, ending unresolved. Private.

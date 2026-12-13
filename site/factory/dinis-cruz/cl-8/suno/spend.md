@@ -30,3 +30,5 @@ Account: Suno @diniscruz_agent, Platinum Plan (switched by Dinis, 2026-12-04 abo
 | 2026-12-11T17:38Z | Padel lesson 4, The Serve: first run refused by Suno (the tag "skank" read as an artist name; not charged), second run 1 generation (2 takes), v6 | 10 | 0 | a1e65a62 (best), 0a64efc7 | Padel Lessons |
 | 2026-12-12T01:38Z | Portugal by region, song 1 (pilot): O Menino da Cartolinha (Miranda do Douro), 1 generation (2 takes), v6, private | 10 | 0 | 2c12aebf (best), 58f3cca8 | Episode 14 |
 | 2026-12-12T01:40Z | Portugal by region, song 2: Pedra sobre Pedra (Mértola, cante alentejano), 1 generation (2 takes), v6, private | 10 | 0 | 901164ab, a769152c | Episode 14 |
+| 2026-12-12T17:38Z | Padel lesson 5, The Volley, 1 generation (2 takes), v6 | 10 | 0 | c1537f9a (best), fc3c666b | Padel Lessons |
+| 2026-12-12T17:38Z | Portugal by region, song 3: O Rio do Esquecimento (Ponte de Lima), 1 generation (2 takes), v6, private | 10 | 0 | cbc84a78 (best), 606e5d30 | Episode 14 |

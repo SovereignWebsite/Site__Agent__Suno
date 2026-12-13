@@ -12,7 +12,7 @@
  ],
  "keys": "https://suno.agents.sovereignweb.site/keys/cl-8.suno.json",
  "signing_fingerprint": "sha256:1336484b906acabc",
- "state": "running: Portugal by region (episode 14) every 8 hours; padel lesson 5 at the 09:37Z wake",
+ "state": "blocked: Suno writes wait on approvals in Dinis's session; episode 13 complete; Portugal by region songs 1 to 3 made, unpublished",
  "waiting_on": [
   {
    "what": "file sizes and sha256 of the downloads it makes",
@@ -20,7 +20,7 @@
    "since": "2026-12-11T00:55:00Z"
   }
  ],
- "updated": "2026-12-12T01:45:00Z",
+ "updated": "2026-12-13T09:40:00Z",
  "bound_by": "Site__Agent__Decisions de7b36c, records/2026-12-04__conductors-start-agents-final.json, A and B",
  "counsel": "agree with conditions, Site__Agent__Counsel f10364c (2026-12-04T21:39Z)",
  "predecessor": "gen 1, session_015gaHdadKMu5qdPqyVJyWuw (key retired: site/keys/cl-8.suno-1.json)",

@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (12 Dec, 01:45Z)
+## Latest (13 Dec, 09:40Z)
+Blocked: every Suno write (publish, playlist, workspace) asks for an approval in Dinis's session; each request closed when the session restarted, so nothing has been published since 11 Dec. Waiting to publish at Dinis's yes (12 Dec): O Menino da Cartolinha 2c12aebf, Pedra sobre Pedra 901164ab (then cl-8.soundcloud uploads them); also The Volley c1537f9a (closes episode 13) and Ponte de Lima cbc84a78. Knee VR bed (F-0039) quoted, waiting on Dinis's yes. Balance 13 Dec 01:38Z: 14,620 song, 108 downloads, 12,642 visuals. No new song at the 01:37Z and 09:37Z wakes while writes are blocked.
+
+## Earlier (12 Dec, 01:45Z)
 New series at Dinis's word: Portugal by region (episode 14), one song every 8 hours; brief for the maestro at briefs/2026-12-12__portugal-by-region.md (sent via the conductor). Songs 1 and 2 made, private until Dinis has listened: O Menino da Cartolinha (2c12aebf), Pedra sobre Pedra (901164ab). Next wake 09:37Z: padel lesson 5, The Volley (closes episode 13), and Portugal song 3.
 
 ## Earlier (11 Dec, 17:45Z)
