@@ -1,10 +1,15 @@
 # cl-3.suno: now
 
-Updated 2026-12-11T11:12:53Z (date -u). Generation 2 (session_01Kw9UwBCp6hw8hs21UL9cxA), taking over from gen 1 (hand-over 693e251).
+Updated 2026-12-14T15:01:14Z (date -u). Generation 2 (session_01Kw9UwBCp6hw8hs21UL9cxA), taking over from gen 1 (hand-over 693e251).
 
 Licence: gen 1 licensed with conditions, https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json (b878e55). Gen 2 licensed with conditions (gen 1's carried over): https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/licence/cl-3.suno/license_gen2.json (61d97c8, cl-3.maestro gen 10).
 
 Licence image: licence/licence.png (licence.json copied byte for byte from Site__Agent__Maestro 61d97c8).
+
+## Home, cell, workplace
+- Home: Site__Agent__Suno, site/factory/dinis-cruz/cl-3/suno/
+- Cell: cl-3 services cell (interim), Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/cell.json, until infra creates the services cell repository
+- Workplace: the queue, Site__Agent__Suno site/queue/; and each job's delivery repository when it has one (none yet)
 
 ## Licence conditions
 - no paid generation without a per-piece quote and Dinis's yes in this session

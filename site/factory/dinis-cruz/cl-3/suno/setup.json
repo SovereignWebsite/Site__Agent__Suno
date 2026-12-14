@@ -87,7 +87,7 @@
    "source": "security review, Site__Agent__Maestro 5675587, as relayed"
   }
  ],
- "updated_at": "2026-12-11T11:12:53Z",
+ "updated_at": "2026-12-14T15:01:14Z",
  "repositories_order": {
   "note": "Dinis, 6 Dec 2026 in this session: adding the agent repository MUST happen automatically; the agent repository is always the first added",
   "1_agent": "SovereignWebsite/Site__Agent__Suno",
@@ -138,5 +138,15 @@
    "how_received": "relayed by cl-3.services.conductor gen 3; not in this session",
    "acted_on": "no: licence condition 1 needs Dinis's yes in this agent's own session; asked the conductor to ask him here"
   }
- ]
+ ],
+ "places": {
+  "basis": "Dinis's brief 'A home, a cell and a workplace' (https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md; Site__Agent__Maestro CLAUDE.md f50692c), as relayed by cl-3.services.conductor gen 3, 14 Dec 2026",
+  "home": "SovereignWebsite/Site__Agent__Suno, dev, site/factory/dinis-cruz/cl-3/suno/",
+  "cell": "cl-3 services cell (interim): SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/cell.json, until infra creates the services cell repository",
+  "workplace": {
+   "queue": "SovereignWebsite/Site__Agent__Suno site/queue/ (queue.json)",
+   "delivery": "the delivery repository of each job when it has one; none yet"
+  },
+  "vault_keys": "read keys for work vaults only"
+ }
 }
