@@ -33,3 +33,4 @@ Account: Suno @diniscruz_agent, Platinum Plan (switched by Dinis, 2026-12-04 abo
 | 2026-12-12T17:38Z | Padel lesson 5, The Volley, 1 generation (2 takes), v6 | 10 | 0 | c1537f9a (best), fc3c666b | Padel Lessons |
 | 2026-12-12T17:38Z | Portugal by region, song 3: O Rio do Esquecimento (Ponte de Lima), 1 generation (2 takes), v6, private | 10 | 0 | cbc84a78 (best), 606e5d30 | Episode 14 |
 | 2026-12-15T14:47Z | Portugal by region songs 4 to 8 (Monsanto, Pico, Coimbra, Machico, Olhão), 6 generations (Machico's first refused, not charged), v6, all picks public | 50 | 0 | cfa05b23, c8498fff, 2aaa4dee, 0f7962f2, 85ab0870 (picks) | Episodes 14 and 15 |
+| 2026-12-15T17:39Z | Portugal by region, song 9: Alfama de Pedra (Lisbon, fado), 1 generation (2 takes), v6, pick public | 10 | 0 | cd50d279 (pick), c3c2461e | Episode 15; balance 14,560 song, 108 downloads, 12,642 visuals |

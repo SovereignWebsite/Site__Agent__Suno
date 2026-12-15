@@ -157,3 +157,8 @@ Story and materials: portugal-by-region/03-ponte-de-lima-o-rio-do-esquecimento.m
 
 ## Portugal by region songs 4 to 8 (15 Dec, 14:44 to 14:48Z)
 At Dinis's word ("do those 5 in a sequence now ... publish each one straight away"): five research sub-agents, then one song each; stories, lyrics, takes and sources in portugal-by-region/04 to 08. Picks: Monsanto cfa05b23 (tradition 5), Pico c8498fff (4), Coimbra 2aaa4dee (5), Machico 0f7962f2 (5), Olhão 85ab0870 (3). Others: 42bc7498, 67c695eb, 3993d806, 913ff2ad, 682143dd (private). Learned: voices with frame drums or guitars only come out most traditional; the accordion corridinho drew drum kit and keyboard; Suno reads some instrument words as artist names ("skank", "arame"): describe the instrument instead.
+
+### Alfama de Pedra (Lisbon, Alfama) (15 Dec, 17:39Z)
+Story and materials: portugal-by-region/09-lisboa-alfama-de-pedra.md. Lisbon fado on the 1755 earthquake and the quarter that stood on its rock.
+- **cd50d279-449b-451b-9fbd-671e79f9726a**: tradition 5, all verses, clean ending, mix 5. Pick. Public at once; sent to cl-8.soundcloud.
+- c3c2461e-fcfc-4183-98e4-5f53ec73435a: tradition 5, one refrain missing, last line cut short, mix 4. Private.

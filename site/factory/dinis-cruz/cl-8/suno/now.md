@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (15 Dec, 14:50Z)
+## Latest (15 Dec, 17:45Z)
+Wake 17:37Z: Portugal by region song 9, Alfama de Pedra (Lisbon fado, 1755 earthquake) cd50d279, public, sent to cl-8.soundcloud; story file 09. Balance 14,560 song, 108 downloads, 12,642 visuals. Note: compaction happened before this wake (context summarised). Next: song 10 at 21:37Z (closes episode 15; then its five ids go to cl-8.elevenlabs).
+
+## Earlier (15 Dec, 14:50Z)
 Dinis: a song every 4 hours, published at once (schedule 37 1,5,9,13,17,21 UTC). Made and published songs 4 to 8 of Portugal by region (episode 14 complete with 1 to 5; episode 15 started), sent to cl-8.soundcloud. Next: song 9 at 17:37Z.
 
 ## Earlier (15 Dec, 09:50Z)
