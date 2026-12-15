@@ -7,3 +7,10 @@ Episode 14 of "Fresh From the Blocks". Each song: a place in Portugal, its own t
 | 1 | [O Menino da Cartolinha](01-miranda-do-douro-o-menino-da-cartolinha.md) | Miranda do Douro, Trás-os-Montes | Terra de Miranda bagpipe, caixa and bombo | [2c12aebf](https://suno.com/song/2c12aebf-a003-4581-a15a-b2286941392f) | public (15 Dec); Dinis: "great" |
 | 2 | [Pedra sobre Pedra](02-mertola-pedra-sobre-pedra.md) | Mértola, Baixo Alentejo | cante alentejano | [901164ab](https://suno.com/song/901164ab-e5b3-42b4-a76c-0a9069566bb5) | public (15 Dec); Dinis: "great" |
 | 3 | [O Rio do Esquecimento](03-ponte-de-lima-o-rio-do-esquecimento.md) | Ponte de Lima, Minho | Minho concertina, cavaquinho, ferrinhos and bombo (vira) | [cbc84a78](https://suno.com/song/cbc84a78-f241-4356-9a43-3be85f9c9bed) | public (15 Dec) |
+| 4 | [O Cerco de Monsanto](04-monsanto-o-cerco-de-monsanto.md) | Monsanto, Beira Baixa | women's singing with adufes | [cfa05b23](https://suno.com/song/cfa05b23-a0ad-4502-b27a-de8d70a0988f) | public (15 Dec) |
+| 5 | [Os Baleeiros do Pico](05-lajes-do-pico-os-baleeiros.md) | Lajes do Pico, Azores | viola da terra, chamarrita | [c8498fff](https://suno.com/song/c8498fff-0930-4445-9f34-2ef36ec89800) | public (15 Dec) |
+| 6 | [A Fonte das Lágrimas](06-coimbra-a-fonte-das-lagrimas.md) | Coimbra | fado de Coimbra serenade | [2aaa4dee](https://suno.com/song/2aaa4dee-26c5-4bbb-816a-42d5ac6e57bd) | public (15 Dec) |
+| 7 | [Machim e Ana](07-machico-machim-e-ana.md) | Machico, Madeira | bailinho, Madeiran small guitars | [0f7962f2](https://suno.com/song/0f7962f2-6e71-4dca-89e1-abad9f35899d) | public (15 Dec) |
+| 8 | [O Bom Sucesso](08-olhao-o-bom-sucesso.md) | Olhão, Algarve | corridinho, accordion | [85ab0870](https://suno.com/song/85ab0870-73c3-42e2-8aba-11e158f1f8a1) | public (15 Dec) |
+
+Episode 14: songs 1 to 5. Episode 15: from song 6.

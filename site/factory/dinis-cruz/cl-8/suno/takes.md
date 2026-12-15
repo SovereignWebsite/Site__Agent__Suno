@@ -154,3 +154,6 @@ Story and materials: portugal-by-region/03-ponte-de-lima-o-rio-do-esquecimento.m
 
 15 Dec, about 09:45Z, at Dinis's word ("publish both Portugal songs"): 2c12aebf and 901164ab public; The Volley c1537f9a public and in Padel Lessons (episode 13 complete). All three sent to cl-8.soundcloud; episode 13 sent to cl-8.elevenlabs. Dinis: "don't worry about the Knee VR bed" (F-0039): not made; visualisation-2's session inactive, so not told directly. O Rio do Esquecimento cbc84a78 still private (Dinis named two songs).
 15 Dec: Dinis "yes": O Rio do Esquecimento cbc84a78 public, sent to cl-8.soundcloud.
+
+## Portugal by region songs 4 to 8 (15 Dec, 14:44 to 14:48Z)
+At Dinis's word ("do those 5 in a sequence now ... publish each one straight away"): five research sub-agents, then one song each; stories, lyrics, takes and sources in portugal-by-region/04 to 08. Picks: Monsanto cfa05b23 (tradition 5), Pico c8498fff (4), Coimbra 2aaa4dee (5), Machico 0f7962f2 (5), Olhão 85ab0870 (3). Others: 42bc7498, 67c695eb, 3993d806, 913ff2ad, 682143dd (private). Learned: voices with frame drums or guitars only come out most traditional; the accordion corridinho drew drum kit and keyboard; Suno reads some instrument words as artist names ("skank", "arame"): describe the instrument instead.
