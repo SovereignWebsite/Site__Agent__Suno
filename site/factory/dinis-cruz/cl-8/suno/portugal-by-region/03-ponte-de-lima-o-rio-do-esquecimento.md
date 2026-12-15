@@ -2,7 +2,7 @@
 
 Portugal by region, song 3 (episode 14 of "Fresh From the Blocks"). Made on 12 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno.
 
-- **Song:** https://suno.com/song/cbc84a78-f241-4356-9a43-3be85f9c9bed (private; publishing waits on an approval in Dinis's session)
+- **Song:** https://suno.com/song/cbc84a78-f241-4356-9a43-3be85f9c9bed (public since 15 Dec 2026)
 - **Place:** Ponte de Lima, on the river Lima, Minho, north-west Portugal.
 - **Tradition:** the folk music of the Minho: concertina, cavaquinho, viola braguesa, ferrinhos and bombo, for the vira and chula dances and the sung contests (cantares ao desafio) of the Feiras Novas.
 - **Length:** 190.5 s. Model: Suno v6.
