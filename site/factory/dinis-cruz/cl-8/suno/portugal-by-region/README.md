@@ -13,5 +13,6 @@ Episode 14 of "Fresh From the Blocks". Each song: a place in Portugal, its own t
 | 7 | [Machim e Ana](07-machico-machim-e-ana.md) | Machico, Madeira | bailinho, Madeiran small guitars | [0f7962f2](https://suno.com/song/0f7962f2-6e71-4dca-89e1-abad9f35899d) | public (15 Dec) |
 | 8 | [O Bom Sucesso](08-olhao-o-bom-sucesso.md) | Olhão, Algarve | corridinho, accordion | [85ab0870](https://suno.com/song/85ab0870-73c3-42e2-8aba-11e158f1f8a1) | public (15 Dec) |
 | 9 | [Alfama de Pedra](09-lisboa-alfama-de-pedra.md) | Lisbon, Alfama | Lisbon fado | [cd50d279](https://suno.com/song/cd50d279-449b-451b-9fbd-671e79f9726a) | public (15 Dec) |
+| 10 | [Os Marcos do Douro](10-douro-os-marcos-do-douro.md) | Alto Douro | grape pickers' work song (roga), voices and bombo | [8c88a573](https://suno.com/song/8c88a573-6790-41ec-9690-0105cea8fdcd) | public (15 Dec) |
 
-Episode 14: songs 1 to 5. Episode 15: from song 6.
+Episode 14: songs 1 to 5. Episode 15: songs 6 to 10 (complete). Episode 16: from song 11.

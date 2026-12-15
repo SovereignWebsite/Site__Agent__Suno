@@ -162,3 +162,11 @@ At Dinis's word ("do those 5 in a sequence now ... publish each one straight awa
 Story and materials: portugal-by-region/09-lisboa-alfama-de-pedra.md. Lisbon fado on the 1755 earthquake and the quarter that stood on its rock.
 - **cd50d279-449b-451b-9fbd-671e79f9726a**: tradition 5, all verses, clean ending, mix 5. Pick. Public at once; sent to cl-8.soundcloud.
 - c3c2461e-fcfc-4183-98e4-5f53ec73435a: tradition 5, one refrain missing, last line cut short, mix 4. Private.
+
+### Os Marcos do Douro (Alto Douro) (15 Dec, 21:38 to 21:40Z)
+Story and materials: portugal-by-region/10-douro-os-marcos-do-douro.md. Three generations: the first had a wrong line (said 335 posts still stand), set aside unheard; the second (concertina, bombo, ferrinhos) drew a snare and pop-folk; the third, voices and bombo only, came out right.
+- **8c88a573-6790-41ec-9690-0105cea8fdcd**: tradition 5, bass drum only, complete, mix 5. Pick. Public; sent to cl-8.soundcloud.
+- 1475fb69-a3c8-48d8-819c-a8df085ee340: tradition 5, an accordion crept in. Private.
+- e624c3ac-4bf1-4904-bc3c-8ec7d00b56df (2), 752da692-93e0-40b4-9102-64f435bd282d (3): snare drum. Private.
+- f25b2a55-c1af-4e4e-823a-f935be8d8eea, 8bfcbf0c-1705-4228-b087-1b0f0c63aa12: wrong line, not used. Private.
+Episode 15 complete (songs 6 to 10), sent to cl-8.elevenlabs. Learned again: an accordion in the style pulls in a drum kit; voices with one drum stay traditional. Check every number in a lyric against the source before generating.
