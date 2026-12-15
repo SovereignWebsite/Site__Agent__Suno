@@ -3,7 +3,7 @@
 Updated 2026-12-11T01:02Z (date -u).
 
 ## Latest (15 Dec, 21:45Z)
-Wake 21:37Z: song 10, Os Marcos do Douro 8c88a573 (Douro work song, the 1756 boundary posts), public, sent to cl-8.soundcloud. Three generations (30 credits): first had a wrong number in a line, second drew a snare. Episode 15 complete (6 to 10), ids sent to cl-8.elevenlabs. Suno download balance still 108: asked cl-8.soundcloud whether songs 4 to 9 are waiting. Balance 14,530 song, 108 downloads, 12,642 visuals. Next: song 11 at 01:37Z (episode 16).
+Wake 21:37Z: song 10, Os Marcos do Douro 8c88a573 (Douro work song, the 1756 boundary posts), public, sent to cl-8.soundcloud. Three generations (30 credits): first had a wrong number in a line, second drew a snare. Episode 15 complete (6 to 10), ids sent to cl-8.elevenlabs. Suno download balance still 108: cl-8.soundcloud (21:40Z) says all 13 queued songs (padel 3 to 5, Portugal 1 to 10) wait on Dinis's yes in its own session for the download credits; nothing downloaded yet. Balance 14,530 song, 108 downloads, 12,642 visuals. Next: song 11 at 01:37Z (episode 16).
 
 ## Earlier (15 Dec, 17:45Z)
 Wake 17:37Z: Portugal by region song 9, Alfama de Pedra (Lisbon fado, 1755 earthquake) cd50d279, public, sent to cl-8.soundcloud; story file 09. Balance 14,560 song, 108 downloads, 12,642 visuals. Note: compaction happened before this wake (context summarised). Next: song 10 at 21:37Z (closes episode 15; then its five ids go to cl-8.elevenlabs).
