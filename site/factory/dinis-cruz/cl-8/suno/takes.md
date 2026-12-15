@@ -151,3 +151,5 @@ Episode 13 complete: The Bandeja d51a61ac, The Lob 8c109e6d, Off the Back Wall 1
 Story and materials: portugal-by-region/03-ponte-de-lima-o-rio-do-esquecimento.md.
 - **cbc84a78-f241-4356-9a43-3be85f9c9bed**: tradition 4, complete, mix 4. Pick. Private.
 - 606e5d30-0986-4a28-8f35-206b4217c183: tradition 2, fifth verse unclear, ending unresolved. Private.
+
+15 Dec, about 09:45Z, at Dinis's word ("publish both Portugal songs"): 2c12aebf and 901164ab public; The Volley c1537f9a public and in Padel Lessons (episode 13 complete). All three sent to cl-8.soundcloud; episode 13 sent to cl-8.elevenlabs. Dinis: "don't worry about the Knee VR bed" (F-0039): not made; visualisation-2's session inactive, so not told directly. O Rio do Esquecimento cbc84a78 still private (Dinis named two songs).

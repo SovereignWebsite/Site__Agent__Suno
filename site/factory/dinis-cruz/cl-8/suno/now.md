@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (13 Dec, 09:40Z)
+## Latest (15 Dec, 09:50Z)
+Suno writes go through again (Dinis was present). Published at his word: O Menino da Cartolinha 2c12aebf, Pedra sobre Pedra 901164ab; also The Volley c1537f9a (episode 13 complete). Sent to cl-8.soundcloud and cl-8.elevenlabs. Knee VR bed dropped (Dinis). Ponte de Lima cbc84a78 private until Dinis says. Wakes 13 Dec 17:37Z to 15 Dec 09:37Z made no songs while writes were blocked.
+
+## Earlier (13 Dec, 09:40Z)
 Blocked: every Suno write (publish, playlist, workspace) asks for an approval in Dinis's session; each request closed when the session restarted, so nothing has been published since 11 Dec. Waiting to publish at Dinis's yes (12 Dec): O Menino da Cartolinha 2c12aebf, Pedra sobre Pedra 901164ab (then cl-8.soundcloud uploads them); also The Volley c1537f9a (closes episode 13) and Ponte de Lima cbc84a78. Knee VR bed (F-0039) quoted, waiting on Dinis's yes. Balance 13 Dec 01:38Z: 14,620 song, 108 downloads, 12,642 visuals. No new song at the 01:37Z and 09:37Z wakes while writes are blocked.
 
 ## Earlier (12 Dec, 01:45Z)
