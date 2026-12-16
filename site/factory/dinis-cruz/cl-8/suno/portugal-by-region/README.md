@@ -1,5 +1,7 @@
 # Portugal by region: the songs and their stories
 
+Web pages: https://suno.agents.sovereignweb.site/factory/dinis-cruz/cl-8/suno/portugal-by-region/ (built from these files by build-pages.py).
+
 Episode 14 of "Fresh From the Blocks". Each song: a place in Portugal, its own traditional music, and an original lyric on something unique and old about it. One file per song, written for the web pages the "Portugal by region" delivery (cl-8.services.conductor) publishes: the story, the music and why, the lyric in Portuguese and English, the exact Suno prompts and settings, both takes with their listening scores, and the sources. Brief: ../briefs/2026-12-12__portugal-by-region.md.
 
 | # | Song | Place | Tradition | Suno | Status |

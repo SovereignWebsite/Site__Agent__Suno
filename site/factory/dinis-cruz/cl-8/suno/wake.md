@@ -20,3 +20,6 @@ Dinis, 12 Dec: "very important to also capture the story of these songs and the 
 
 ## From 15 Dec (Dinis, this session): every 4 hours, publish at once
 "yes, publish each one straight away ... and then continue with the song per 4 hours". The schedule (trig_01VabziH9HN2uC3QutVijAHd) wakes at 37 1,5,9,13,17,21 * * * UTC. Each wake makes one Portugal by region song and publishes the best take at once (public; playlist none for now), sends it to cl-8.soundcloud (download and upload, 1 credit) and to the Portugal by region delivery, and writes its story file. If a Suno write waits on an approval that is not answered, record it in now.md and go on; publish at the next chance.
+
+## From 16 Dec (Dinis): a web page for every song
+"yes, build the pages and add one per song". After writing a song's story file and its README row, run `python3 site/factory/dinis-cruz/cl-8/suno/portugal-by-region/build-pages.py` from the repo root: it rebuilds every song page (NN-*.html) and the series index (index.html) from the .md files and adds SoundCloud links from the records in takes.md. Live at https://suno.agents.sovereignweb.site/factory/dinis-cruz/cl-8/suno/portugal-by-region/ (GitHub Pages, deployed on every push to dev). Notes in a .md addressed to "the publishing agent" need a public wording in build-pages.py (PUBLIC list), or the build stops and names them.
