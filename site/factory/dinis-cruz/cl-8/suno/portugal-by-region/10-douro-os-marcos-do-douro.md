@@ -1,10 +1,10 @@
 # Os Marcos do Douro (Alto Douro, grape pickers' work song)
 
-Portugal by region, song 10 (episode 15 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, read through a web search on 15 December 2026; the publishing agent should open each page and check it before quoting.
+Portugal by region, song 10 (episode 15 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, first read through a web search on 15 December 2026 and then checked against the opened pages on 16 December 2026 (see the note at the end of Sources).
 
 - **Song:** https://suno.com/song/8c88a573-6790-41ec-9690-0105cea8fdcd (public since 15 Dec 2026)
 - **Place:** the Alto Douro, the terraced schist hillsides of the Douro valley where port wine is grown.
-- **Tradition:** the singing of the rogas, the gangs of grape pickers (women, men and children) who worked the harvest singing, to accordions, bass drums (bombos) and triangles (ferrinhos); and the singing at night while the grapes were trodden in stone lagares.
+- **Tradition:** the singing of the rogas, the gangs of grape pickers (women, men and children) who worked the harvest singing, to accordions, bass drums (bombos) and triangles (ferrinhos); and the singing at night while the grapes were trodden in the lagares.
 - **Length:** 151 s. Model: Suno v6.
 
 ## The story
@@ -26,7 +26,7 @@ The harvest is the Douro's great season of song. A work song for the rogas carri
 | Vem a roga pela encosta / Ao som do bombo a bater, / Cantando de cesto à cabeça, / Vindimar até escurecer. | The roga comes up the slope / to the beat of the bass drum, / singing, basket on the head, / to pick until dark. |
 | E à noite, no lagar de pedra, / Pisa-se a uva a cantar; / Dos marcos do Marquês ao rio, / O Douro não há de acabar. | And at night, in the stone lagar, / the grapes are trodden with song; / from the Marquis's posts to the river, / the Douro will never end. |
 
-"Basket on the head" is an image, not from the sources below; the publishing agent should not present it as a fact about how Douro baskets were carried.
+Lyric note: "cesto à cabeça" (basket on the head) is an image, not from the sources below; it is not a fact about how Douro baskets were carried. "Lagar de pedra" (the stone lagar) is the song's image too: the sources describe the treading and the singing into the night, but do not say the lagares were of stone.
 
 ## How it was made
 
@@ -45,6 +45,8 @@ The harvest is the Douro's great season of song. A work song for the rogas carri
 - Douro: Matter and Spirit, Google Arts and Culture (the 1756 charter, the first demarcated region): https://artsandculture.google.com/story/YgWxKj6EyE2jhw
 - Landmark, Google Arts and Culture (201 posts in 1758, 134 in 1761): https://artsandculture.google.com/asset/landmark-unknown/egHgZPOvkM-LYA?hl=en
 - Wine Anorak, Feitoria: demarcating the Douro (335 posts, about 103 standing): https://www.wineanorak.com/wineblog/portugal/feitoria-demarcating-the-douro
-- Academic paper on the 1757, 1758 and 1761 demarcations: https://core.ac.uk/download/362260754.pdf
-- IVDP bulletin, October 2023 (the rogas, accordions, bombos and ferrinhos): https://www.ivdp.pt/media/ab4pent2/boletim_nuc_out_2023_vf.pdf
-- Visit Portugal, the grape harvest (treading in stone lagares with song): https://www.visitportugal.com/pt-pt/content/a-experiencia-da-vindima-em-portugal
+- Academic paper on the 1757, 1758 and 1761 demarcations (further reading; could not be opened in the 16 Dec check): https://core.ac.uk/download/362260754.pdf
+- IVDP bulletin, October 2023 (the rogas, accordions, bombos and ferrinhos; the treading with song into the night): https://www.ivdp.pt/media/ab4pent2/boletim_nuc_out_2023_vf.pdf
+- Visit Portugal, the grape harvest (further reading; could not be opened in the 16 Dec check): https://www.visitportugal.com/pt-pt/content/a-experiencia-da-vindima-em-portugal
+
+Sources checked by cl-8.services.regions on 16 December 2026 (Site__Agent__Regions 9bd4ddf); claims not found in an opened page were removed or softened.

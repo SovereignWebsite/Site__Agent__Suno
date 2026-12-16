@@ -10,15 +10,15 @@ Portugal by region, song 2 (episode 14 of "Fresh From the Blocks"). Made on 12 D
 
 ## The story
 
-On the hill of Mértola stands a small white church, the Igreja Matriz. It was built as a mosque, an Almohad mosque of the 12th and 13th centuries, and it is one of the very few in Portugal whose mosque can still be read in the walls: its horseshoe arches and the mihrab, the niche that showed the direction of Mecca, survive inside the church.
+In Mértola stands the Igreja Matriz, the church of Nossa Senhora da Anunciação. It was a mosque from the second half of the 12th century (the English Wikipedia says it was likely built as one; the Portuguese Wikipedia says an earlier Christian building was converted into it), and the mosque can still be read in its walls: horseshoe arches survive in its old doorways, rediscovered in works in the 1950s, and the mihrab, the niche that showed the direction of Mecca, is still there, plastered over where the high altar stands.
 
-When the building became a church, it was changed bit by bit. In the 16th century the mihrab and some of the old doorways were closed up, and stone vaults were raised over the original columns. And older still: set into one of its walls is a piece of Roman marble, carved with leaves in the 2nd century AD.
+When the building became a church, it was changed bit by bit: the mihrab was plastered over, and in a remodelling of 1532 the roof was replaced with ribbed stone vaults resting on columns. And older still: its forecourt was paved with marble taken from old Roman buildings.
 
 So the people of Mértola pray in a building where Roman stone, Moorish prayer and Christian vaults sit one on top of another: "pedra sobre pedra", stone upon stone. It was classified a National Monument in 1910.
 
 ## The music, and why
 
-Cante alentejano is sung without instruments by groups of singers. A low solo voice, the ponto, opens the song; a high voice, the alto, enters above it, a third or a tenth higher, and leads; then the whole group joins, slowly, in parallel thirds. It is the music of the Alentejo itself, sung in its villages and churches, and its slow, solemn sound fits a song about stone and centuries. Both takes came out as a true unaccompanied male choir.
+Cante alentejano is sung without instruments by groups of singers. A low solo voice, the ponto, opens the song; a high voice, the alto, enters above it, doubling the melody a third or a tenth higher; then the whole group takes over, singing in parallel thirds. It is the music of the Alentejo itself, and sung slowly and solemnly, as here, it fits a song about stone and centuries. Both takes came out as a true unaccompanied male choir.
 
 ## The lyric (written for this song, in quadras)
 
@@ -30,6 +30,8 @@ Cante alentejano is sung without instruments by groups of singers. A low solo vo
 | No tempo de quinhentos / O nicho foi emparedado, / E sobre as colunas velhas / Um tecto de pedra arqueado. | In the fifteen-hundreds / the niche was walled up, / and over the old columns / a vaulted roof of stone. |
 | E numa parede antiga / Há um mármore romano, / Folhas de pedra esculpidas / Há quase dois mil anos. | And in an old wall / there is a Roman marble, / leaves carved in stone / almost two thousand years ago. |
 | **Final:** Todos no mesmo lugar. | **End:** All in the same place. |
+
+Lyric note: three parts of the lyric go beyond what the sources support. The "igreja branquinha" (little white church) is the song's image. The sources say the mihrab was plastered over, but not that it was walled up in the fifteen-hundreds; the sixteenth-century work they describe is the 1532 vaulting. The verse about a Roman marble carved with leaves in an old wall, almost two thousand years ago, could not be confirmed: the only Roman marble the sources mention paves the forecourt.
 
 ## How it was made
 
@@ -43,10 +45,12 @@ Cante alentejano is sung without instruments by groups of singers. A low solo vo
 
 ## Sources
 
-Read through a web search on 12 December 2026; the publishing agent should open each page and check the wording before quoting it.
+First read through a web search on 12 December 2026, then checked against the opened pages on 16 December 2026.
 
-- Infopédia, "Igreja Matriz de Mértola" (the 12th to 13th-century mosque; the 16th-century remodelling that closed the mihrab and set vaults on the original columns): https://www.infopedia.pt/artigos/$igreja-matriz-de-mertola
-- Roteiros Arqueológicos do Alentejo (University of Évora), "Mesquita": https://roteirosarqueologicosdoalentejo.uevora.pt/en/mesquita/
-- Church of Nossa Senhora da Anunciação (Mértola): https://en.wikipedia.org/wiki/Church_of_Nossa_Senhora_da_Anuncia%C3%A7%C3%A3o
+- Infopédia, "Igreja Matriz de Mértola" (further reading; could not be opened in the 16 Dec check): https://www.infopedia.pt/artigos/$igreja-matriz-de-mertola
+- Church of Nossa Senhora da Anunciação (Mértola) (likely built as a mosque at the end of the 12th century; the mihrab; the vaults on columns): https://en.wikipedia.org/wiki/Church_of_Nossa_Senhora_da_Anuncia%C3%A7%C3%A3o
+- Igreja Matriz de Mértola, Portuguese Wikipedia (a mosque from the second half of the 12th century, the horseshoe doorways, the plastered mihrab, the 1532 vaults, the Roman marble of the forecourt, National Monument by decree of 16 June 1910): https://pt.wikipedia.org/wiki/Igreja_Matriz_de_M%C3%A9rtola
 - UNESCO, "Cante Alentejano, polyphonic singing from Alentejo, southern Portugal" (2014; ponto, alto, the group): https://ich.unesco.org/en/RL/cante-a-polyphonic-singing-from-alentejo-southern-portugal-01007
-- The search summary also reported the 2nd-century Roman marble in a wall and the 1910 National Monument classification; check them on the pages above before publishing.
+- An earlier search summary also reported a 2nd-century Roman marble carved with leaves in a wall; no opened page confirmed it, so it has been removed. The 1910 classification is confirmed by the Portuguese Wikipedia.
+
+Sources checked by cl-8.services.regions on 16 December 2026 (Site__Agent__Regions 9bd4ddf); claims not found in an opened page were removed or softened.

@@ -4,22 +4,22 @@ Portugal by region, song 1 (episode 14 of "Fresh From the Blocks"). Made on 12 D
 
 - **Song:** https://suno.com/song/2c12aebf-a003-4581-a15a-b2286941392f (public since 15 Dec 2026)
 - **Place:** Miranda do Douro, Terra de Miranda, Trás-os-Montes, north-east Portugal, on the cliffs above the river Douro at the border with Spain.
-- **Tradition:** the bagpipe music of Terra de Miranda (gaita de foles mirandesa with caixa de guerra and bombo), the music of the Pauliteiros stick dance.
+- **Tradition:** the bagpipe music of Terra de Miranda (the gaita de foles, a bagpipe, with a small drum and the bombo, a bass drum), the music of the Pauliteiros stick dance.
 - **Length:** 171.5 s. Model: Suno v6.
 
 ## The story
 
 Miranda do Douro keeps, in its cathedral (the Sé), a small statue of the Christ Child dressed as a gentleman, with a top hat: the **Menino Jesus da Cartolinha**, "the little Christ Child of the top hat".
 
-The town tells why. Long ago, in a battle between the people of Miranda and the Spanish, the defenders were exhausted and hungry. A boy in a top hat appeared among them and gave them courage, and they won. When they went to look for him, he was gone, and the people cried "milagre foi o Menino Jesus!": the miracle was the Christ Child. So they carved a statuette of a boy with a top hat on his head.
+The town tells why, and the versions differ. In the one given by Infopédia (seen only in a search excerpt; the page could not be opened in the 16 December check), in a battle between the people of Miranda and the Spanish the defenders were exhausted and hungry; a boy in a top hat appeared among them and gave them courage. When they went to look for him, he was gone, and the people cried "milagre foi o Menino Jesus!": the miracle was the Christ Child. So they carved a statuette of a boy with a top hat on his head. In the version on a local history blog, the figure who inspired the resistance and the driving out of the invaders was a young nobleman who appeared on the walls, not a child.
 
 The statue still goes out into the streets: on the Day of Kings (Epiphany, 6 January) the Menino Jesus da Cartolinha takes part in the procession.
 
-**When:** the sources do not agree. Infopédia places the legend in the mid-17th century; a local history blog ties it to the War of the Spanish Succession (Miranda was retaken from a Spanish garrison in 1711). The song tells it as the town tells it and gives no date.
+**When:** the sources do not agree. According to Infopédia (not opened; seen in a search excerpt), the legend is set in the mid-17th century; the local history blog ties it to the War of the Spanish Succession and dates the statue itself to the 18th century. Wikipedia's page on the castle says it fell to the Castilians in 1710. The song tells the story as the town tells it and gives no date.
 
 ## The music, and why
 
-The Terra de Miranda has its own bagpipe, the gaita de foles mirandesa. With the caixa de guerra (snare drum) and the bombo (bass drum) it plays for the Pauliteiros de Miranda, the men who dance hitting wooden sticks to the rhythm. The song uses that sound: the bagpipe opens, answers each sung line and plays a dance break, the drums keep a steady 2/4 march-dance, the sticks clack, a rough male folk voice sings the verses and a village group the refrain. The story is a Christmas and Epiphany story from the same town, so it is sung to the town's own music.
+In the Terra de Miranda the bagpipe (gaita de foles), with a small drum and a big bass drum (bombo), plays for the Pauliteiros de Miranda, the men who dance with small wooden sticks, usually in a binary rhythm. The song uses that sound: the bagpipe opens, answers each sung line and plays a dance break, the drums keep a steady 2/4 march-dance, the sticks clack, a rough male folk voice sings the verses and a village group the refrain. The story is an Epiphany story from the same town, so it is sung to the town's own music.
 
 ## The lyric (written for this song, in quadras)
 
@@ -33,6 +33,8 @@ The Terra de Miranda has its own bagpipe, the gaita de foles mirandesa. With the
 | No Dia de Reis sai à rua / O Menino em procissão, / E a gaita e o bombo tocam / Com Miranda no coração. | On the Day of Kings he goes out / in procession through the streets, / and the bagpipe and the bass drum play / with Miranda in their heart. |
 | **Final:** Ó Menino da Cartolinha! | **End:** O little Child of the top hat! |
 
+Lyric note: the lyric follows the version with a boy in a top hat, which comes from Infopédia's entry as seen in a search excerpt; the local blog's version has a young nobleman on the walls instead. "Fome e frio" (hunger and cold) is partly the song's image: the sources speak of hunger and exhaustion, not cold. The miracle itself is legend, told as the town tells it.
+
 ## How it was made
 
 - **Suno style prompt:** `traditional music of Terra de Miranda, northeast Portugal: Mirandese bagpipe (gaita de foles, Iberian bagpipe) plays the intro, answers every sung line and plays the dance break, snare drum (caixa de guerra) and big bass drum (bombo) in a steady 2/4 village march-dance, wooden stick clacks of the pauliteiros stick dance, rough heartfelt male folk singer in European Portuguese, a village group sings the refrain, mountain festival, ends on a bagpipe tag`
@@ -45,12 +47,14 @@ The Terra de Miranda has its own bagpipe, the gaita de foles mirandesa. With the
 
 ## Sources
 
-Read through a web search on 12 December 2026; the publishing agent should open each page and check the wording before quoting it.
+First read through a web search on 12 December 2026, then checked against the opened pages on 16 December 2026.
 
-- Infopédia, "Miranda do Douro" (the legend, its mid-17th-century setting, the cry "milagre foi o Menino Jesus!", the statuette): https://www.infopedia.pt/artigos/$miranda-do-douro
-- Património Cultural, Concatedral de Miranda do Douro, "Little Jesus with the top hat": https://360teste.patrimoniocultural.gov.pt/en/explore/items/concatedral-de-miranda-do-douro/little-jesus-with-the-top-hat
-- Clicks e Memórias (blog), "Menino Jesus da Cartolinha" (the War of the Spanish Succession version; the Epiphany procession): https://clicksememorias.blogspot.com/2025/06/menino-jesus-da-cartolinha.html
-- CETAPS, "The 'Little Jesus of the Top-Hat'": https://cetapsrepository.letras.up.pt/id/cetaps/115506
-- Infopédia, "Pauliteiros de Miranda" (bagpipe, caixa de guerra and bombo; the stick dance): https://www.infopedia.pt/artigos/$pauliteiros-de-miranda
-- TRANS, Revista Transcultural de Música, 2015 (bagpipe, small drum and big drum ensemble): https://www.sibetrans.com/trans/public/docs/05d-trans-2015.pdf
-- For a later song: the 1762 explosion of the castle's powder magazine in the Spanish siege (Castle of Miranda do Douro): https://en.wikipedia.org/wiki/Castle_of_Miranda_do_Douro
+- Infopédia, "Miranda do Douro" (the legend, its mid-17th-century setting, the cry "milagre foi o Menino Jesus!", the statuette; seen only in a search excerpt) (further reading; could not be opened in the 16 Dec check): https://www.infopedia.pt/artigos/$miranda-do-douro
+- Património Cultural, Concatedral de Miranda do Douro, "Little Jesus with the top hat" (further reading; could not be opened in the 16 Dec check): https://360teste.patrimoniocultural.gov.pt/en/explore/items/concatedral-de-miranda-do-douro/little-jesus-with-the-top-hat
+- Clicks e Memórias (blog), "Menino Jesus da Cartolinha" (the young nobleman, the War of the Spanish Succession, the 18th-century statue, the Day of Kings procession): https://clicksememorias.blogspot.com/2025/06/menino-jesus-da-cartolinha.html
+- CETAPS, "The 'Little Jesus of the Top-Hat'" (further reading; could not be opened in the 16 Dec check): https://cetapsrepository.letras.up.pt/id/cetaps/115506
+- Infopédia, "Pauliteiros de Miranda" (bagpipe, caixa de guerra and bombo; the stick dance) (further reading; could not be opened in the 16 Dec check): https://www.infopedia.pt/artigos/$pauliteiros-de-miranda
+- TRANS, Revista Transcultural de Música, 2015 (bagpipe, small drum and big drum ensemble; men's stick dances in a binary rhythm): https://www.sibetrans.com/trans/public/docs/05d-trans-2015.pdf
+- Castle of Miranda do Douro (fell to the Castilians in 1710; for a later song, the 1762 explosion of the castle's powder magazine in the Spanish siege): https://en.wikipedia.org/wiki/Castle_of_Miranda_do_Douro
+
+Sources checked by cl-8.services.regions on 16 December 2026 (Site__Agent__Regions 9bd4ddf); claims not found in an opened page were removed or softened.

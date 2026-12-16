@@ -9,11 +9,11 @@ Portugal by region, song 3 (episode 14 of "Fresh From the Blocks"). Made on 12 D
 
 ## The story
 
-More than two thousand years ago a Roman army, led by the general Decimus Junius Brutus, reached the river Lima. The soldiers would not cross. They believed it was the Lethe, the river of forgetfulness of the underworld: whoever crossed it would forget home, family and even their own name.
+More than two thousand years ago a Roman army, led by the general Decimus Junius Brutus, reached the river Lima. The soldiers would not cross. They believed it was the Lethe, the river of forgetfulness of the underworld: whoever crossed it would lose their memory.
 
-So the general crossed alone. From the far bank he called the soldiers, one by one, by their names. Hearing their names, they knew the river had taken nothing from him, and they crossed.
+So the general crossed first. From the far bank he called the soldiers, one by one, by their names. Hearing their names, they knew the river had taken nothing from him, and they crossed.
 
-Sources give the year as about 138 BC (others 136 or 135 BC), so the song says only "more than two thousand years ago". Today, by the bridge in Ponte de Lima, a statue of the general on horseback stands on one bank and statues of his soldiers on the other.
+Sources give the year as about 138 BC (others 136 or 135 BC), so the song says only "more than two thousand years ago". Today, by the bridge in Ponte de Lima, a statue of the general, unveiled in 2009, recalls the crossing.
 
 ## The music, and why
 
@@ -31,6 +31,8 @@ The Minho is the country of the concertina, the cavaquinho and the viola bragues
 | Ainda hoje em Ponte de Lima, / Junto à ponte a olhar, / O general numa margem, / Os soldados na outra a esperar. | Still today in Ponte de Lima, / looking out by the bridge, / the general on one bank, / the soldiers on the other, waiting. |
 | **Final:** Ó rio Lima! | **End:** O river Lima! |
 
+Lyric note: "Passou sozinho o general" (the general crossed alone) is the song's telling: the sources say he crossed first, not that he crossed alone. Forgetting home and name is the song's way of saying the river took memory, which is what the sources say. The last verse, with the general on one bank and the soldiers waiting on the other, rests on the statue of the general alone: statues of the soldiers could not be confirmed on any page opened in the check.
+
 ## How it was made
 
 - **Suno style prompt:** `traditional folk music of the Minho, north Portugal: diatonic concertina leads the intro, answers every sung line and plays the dance break, cavaquinho strumming, viola braguesa, ferrinhos triangle and bombo bass drum, lively vira dance, strong clear female folk singer in European Portuguese, a village group sings the refrain, live acoustic village festival by a river, ends on a concertina tag`
@@ -43,12 +45,15 @@ The Minho is the country of the concertina, the cavaquinho and the viola bragues
 
 ## Sources
 
-Read through a web search on 12 December 2026; the publishing agent should open each page and check the wording before quoting it. The sources are mostly tourism and local pages: the story is a legend, told as one.
+First read through a web search on 12 December 2026, then checked against the opened pages on 16 December 2026. The sources are mostly tourism and local pages: the story is a legend, told as one.
 
 - Lethe (the 138 BC episode with Decimus Junius Brutus): https://en.wikipedia.org/wiki/Lethe
 - Paço de Lanheses, "The Lethes and the River Passage": https://pacodelanheses.com/the-history/the-legends/the-lethes-and-the-river-passage
 - Xataka, on the Romans' fear of a river that stole memory: https://www.xataka.com.br/diversos/os-romanos-conquistaram-mundo-na-galicia-encontraram-seu-maior-medo-um-rio-que-lhes-roubava-a-memoria
 - Lima River: https://en.wikipedia.org/wiki/Lima_river
+- Clube Travel, the statue of Decius Brutus in Ponte de Lima (unveiled in 2009): https://www.clubetravel.com.br/statue_of_decius_brutus_ponte_de_lima_viana_do_castelo_10775_en.html
 - Município de Vila Verde, "Danças e cantares" (the Minho ensemble: concertinas, viola braguesa, ferrinhos, cavaquinhos, bombo): https://www.cm-vilaverde.pt/visitar/cultura/patrimonio-imaterial/dancas-e-cantares/?lang=en
-- Smithsonian Folkways, "Portugal: Festas in Minho": https://folkways.si.edu/portugal-festas-in-minho/world/music/album/smithsonian
+- Smithsonian Folkways, "Portugal: Festas in Minho" (further reading; could not be opened in the 16 Dec check): https://folkways.si.edu/portugal-festas-in-minho/world/music/album/smithsonian
 - UTAD thesis on the Encontros de Concertinas e Cantares ao Desafio at the Feiras Novas of Ponte de Lima: https://repositorio.utad.pt/bitstream/10348/2130/1/MsC_jcnserapicos.pdf
+
+Sources checked by cl-8.services.regions on 16 December 2026 (Site__Agent__Regions 9bd4ddf); claims not found in an opened page were removed or softened.

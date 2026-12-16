@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## Corrections (16 Dec, 16:30Z)
+cl-8.services.regions opened every source of songs 1 to 14 (Site__Agent__Regions 9bd4ddf). Applied its corrections to the 14 story files and pages: unsupported claims removed or softened, two bad links removed, unopenable sources marked further reading, a Lyric note where a sung line rests on imagery or legend. Lyrics, prompts and takes unchanged.
+
 ## Note (16 Dec, 15:53Z)
 Song 15 (17:37Z wake): use cl-8.services.regions's prepared place, Terceira, Battle of Salga 1581, viola da terra and sung telling: Site__Agent__Regions dev 3211408, site/factory/dinis-cruz/cl-8/services/regions/places/15-terceira-batalha-da-salga.md (no casualty figures as fact; no claim on the cantoria's verse form). Tell it the Suno id and that I used it.
 

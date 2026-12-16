@@ -1,6 +1,6 @@
 # O Bom Sucesso (Olhão, corridinho)
 
-Portugal by region, song 8 (episode 15 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, read through a research sub-agent's web search on 15 December 2026; the publishing agent should open each page and check it before quoting.
+Portugal by region, song 8 (episode 15 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, first read through a research sub-agent's web search on 15 December 2026 and then checked against the opened pages on 16 December 2026 (see the note at the end of Sources).
 
 - **Song:** https://suno.com/song/85ab0870-73c3-42e2-8aba-11e158f1f8a1 (public since 15 Dec 2026)
 - **Place:** Olhão, a fishing town on the Ria Formosa, Algarve.
@@ -9,11 +9,11 @@ Portugal by region, song 8 (episode 15 of "Fresh From the Blocks"). Made on 15 D
 
 ## The story
 
-In June 1808, during the feast of Santo António, the people of Olhão rose against Junot's French troops: José Lopes de Sousa tore down a French decree at the main church, and on 18 June they fought at the Ponte de Quelfes (the town keeps 16 June as its holiday for the rising). To carry the news to the Prince Regent, then in Brazil, Mestre Manuel Martins Garrocho, "o Drago", fitted out his small fishing caíque, the Bom Sucesso, about 15 to 20 metres long. It left on 6 July 1808 with 17 men, took on a second pilot at Funchal, and reached Rio de Janeiro on 22 September, the first sea post to the Court. The Prince rewarded the crew, and a charter of 15 November 1808 made the fishing village the Vila de Olhão da Restauração. A replica of the caíque is moored by the town's markets, and every 16 June Olhão honours the heroes of 1808. (Some sources say the crew sailed without maps or instruments; the historian Alberto Iria's account of two pilots does not support it, so the song does not say it.)
+In June 1808, during the feast of Santo António, the people of Olhão rose against Junot's French troops: José Lopes de Sousa tore down a French decree, and on 18 June they fought at the Ponte de Quelfes (the town keeps 16 June as its holiday for the rising). To carry the news to the Prince Regent, then in Brazil, Mestre Manuel Martins Garrocho, "o Drago", fitted out his small fishing caíque, the Bom Sucesso, about 15 to 20 metres long. It left on 6 July 1808 with 17 men, took on a second pilot at Funchal, and reached Rio de Janeiro on 22 September, the first sea post to the Court. The Prince rewarded the crew, and a charter of 15 November 1808 made the fishing village the Vila de Olhão da Restauração. A replica of the caíque is moored by the town's markets, and every 16 June Olhão honours the heroes of 1808. (Some sources say the crew sailed without maps or instruments; the historian Alberto Iria's account of two pilots does not support it, so the song does not say it.)
 
 ## The music, and why
 
-The corridinho is the Algarve's best-known dance: couples in a circle, travelling sideways, stamping harder as the music quickens, then turning in place. The running circle is the small boat at sea, and the quickening is the rising.
+The corridinho has been called "a expressão máxima das danças populares algarvias", the highest expression of the Algarve's folk dances (Barlavento): couples in a circle, travelling sideways, stamping harder as the music quickens, then turning in place. The running circle is the small boat at sea, and the quickening is the rising.
 
 ## The lyric (written for this song, in quadras)
 
@@ -40,7 +40,10 @@ The corridinho is the Algarve's best-known dance: couples in a circle, travellin
 
 - Alberto Iria, "Um documento esquecido" (Academia Portuguesa da História, 1985; APOS 2008), the Bom Sucesso voyage: https://olhaocubista.pt/Textos/DocumentoEsquecido.pdf
 - Postal do Algarve, 1808 and the replica caíque: https://postal.pt/algarve/olhanenses-expulsaram-as-tropas-de-napoleao-do-algarve-sem-exercito-regular-barco-atracado-em-olhao-e-simbolo-da-historia-de-1808/
-- Sul Informação (2023), the 16 June holiday: https://www.sulinformacao.pt/en/2023/06/homenagens-concertos-e-inauguracoes-marcam-o-feriado-municipal-de-olhao/
-- Infopédia, corridinho: https://www.infopedia.pt/dicionarios/lingua-portuguesa/corridinho
-- Folclore.PT, corridinho and baile mandado: https://folclore.pt/corridinho-e-baile-mandado/
-- Barlavento, Grupo Folclórico de Faro (2024): https://www.barlavento.pt/grupo-folclorico-de-faro-apresenta-a-sua-historia-em-livro/
+- Postal do Algarve, Dia da Cidade (16 June, the municipal holiday and the homage to the heroes of 1808): https://postal.pt/cultura/olhao-celebra-dia-da-cidade-com-varias-iniciativas-para-comemorar-expulsao-das-tropas-napoleonicas/
+- Sul Informação (2023), the 16 June holiday (further reading; could not be opened in the 16 Dec check): https://www.sulinformacao.pt/en/2023/06/homenagens-concertos-e-inauguracoes-marcam-o-feriado-municipal-de-olhao/
+- Infopédia, corridinho (further reading; could not be opened in the 16 Dec check): https://www.infopedia.pt/dicionarios/lingua-portuguesa/corridinho
+- Folclore.PT, corridinho and baile mandado (the circle, the sideways steps, the stamping, the accordion in the late 19th century): https://folclore.pt/corridinho-e-baile-mandado/
+- Barlavento, Grupo Folclórico de Faro (2024; the corridinho as "expressão máxima das danças populares algarvias"): https://www.barlavento.pt/grupo-folclorico-de-faro-apresenta-a-sua-historia-em-livro/
+
+Sources checked by cl-8.services.regions on 16 December 2026 (Site__Agent__Regions 9bd4ddf); claims not found in an opened page were removed or softened.

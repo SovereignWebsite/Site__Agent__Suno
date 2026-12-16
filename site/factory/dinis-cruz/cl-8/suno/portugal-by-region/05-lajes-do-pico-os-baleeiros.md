@@ -1,6 +1,6 @@
 # Os Baleeiros do Pico (Lajes do Pico, Açores)
 
-Portugal by region, song 5 (episode 14 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, read through a research sub-agent's web search on 15 December 2026; the publishing agent should open each page and check it before quoting.
+Portugal by region, song 5 (episode 14 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, first read through a research sub-agent's web search on 15 December 2026 and then checked against the opened pages on 16 December 2026 (see the note at the end of Sources).
 
 - **Song:** https://suno.com/song/c8498fff-0930-4445-9f34-2ef36ec89800 (public since 15 Dec 2026)
 - **Place:** Lajes do Pico, on the island of Pico, the Azores.
@@ -9,7 +9,7 @@ Portugal by region, song 5 (episode 14 of "Fresh From the Blocks"). Made on 15 D
 
 ## The story
 
-For two centuries the men of Pico hunted sperm whales from open boats with hand-thrown harpoons. Islanders were joining New England whaling ships in the 1700s, and whaling flourished on Pico from the nineteenth century. Lookouts (vigias) watched the sea from above each village and fired a rocket when a whale was seen, and the crews ran to the boats (the rocket detail comes from a tourism source). The last factory closed in 1984 and the last whales were taken in 1987; sources give different dates for the ban (1982 to 1986, or 1984). In 1988 the Museu dos Baleeiros opened in three 19th-century boat sheds in Lajes, the old whaleboats now race in regattas, and every August the Semana dos Baleeiros remembers them.
+The men of Pico hunted sperm whales from open boats with hand-thrown harpoons. Islanders were joining New England whaling ships in the 1700s, and whaling flourished on Pico from the nineteenth century. Lookouts (vigias) watched the sea from above each village and fired a rocket when a whale was seen, and the crews ran to the boats (the rocket detail comes from a tourism source). The last Azorean factory closed in 1984 and the last whales were taken in 1987; according to National Geographic a ban was adopted in 1982 but not fully put into effect until 1986. On 28 August 1988 the Museu dos Baleeiros opened in Lajes; its buildings include a group of three whaler sheds. In August the Semana dos Baleeiros in Lajes remembers the whalers (its 38th edition ran from 19 to 25 August 2024).
 
 ## The music, and why
 
@@ -26,6 +26,8 @@ The viola da terra plays for the chamarrita and the other island dances. Popular
 | Oitenta e sete foi o fim, / Já não se caça a baleia; / Hoje os botes vão à regata / E o mar é de quem passeia. | Eighty-seven was the end, / no one hunts the whale now; / today the boats go racing / and the sea belongs to those who sail for pleasure. |
 | Nos barracões dos velhos botes / Fez-se o museu do baleeiro, / E em agosto, na Semana, / Lembra-se o Pico inteiro. | In the sheds of the old boats / they made the whalers' museum, / and in August, in the Week, / all of Pico remembers. |
 
+Lyric note: "Hoje os botes vão à regata" (today the boats go racing) is not supported: no page opened in the check says the old whaleboats race in regattas. "Desde os mil e setecentos" (since the seventeen-hundreds) takes a fact about the Azores in general, whose men were recruited by New England whaling ships from the 1700s, and gives it to Pico.
+
 ## How it was made
 
 - **Suno style prompt:** `traditional folk music of the Azores: viola da terra, the twelve-string wire-strung Azorean viola, plays the intro, answers every sung line and plays the break, a classical guitar strums along, no other instruments, chamarrita in 3/4 time, weathered male island singer in European Portuguese with an Azorean accent, a group of islanders sings the refrain, acoustic, intimate, a seaside village at dusk, ends on the viola da terra alone`
@@ -39,9 +41,12 @@ The viola da terra plays for the chamarrita and the other island dances. Popular
 
 - National Geographic, Azores whalers: https://www.nationalgeographic.com/adventure/article/130613-azores-whalers-culture-history-marine-science
 - Visit Azores, Museu dos Baleeiros: https://visitazores.com/en/explore/museu-dos-baleeiros
+- Município das Lajes do Pico, Whalers Museum (opened 28 August 1988; a group of three whaler sheds): https://rcb.cm-lajesdopico.pt/poi/en/09_museu_dos_baleeiros.html
 - Azores Getaways (tourism; lookouts and rockets, last whale 1987): https://azoresgetaways.com/destination/azores/general-articles/whale-hunting-to-whale-watching-azores
-- Visit Portugal, Semana dos Baleeiros: https://www.visitportugal.com/en/node/525953
+- Visit Portugal, Semana dos Baleeiros (further reading; could not be opened in the 16 Dec check): https://www.visitportugal.com/en/node/525953
 - RTP Açores, Semana dos Baleeiros 2024: https://acores.rtp.pt/cultura/aurea-ivandro-e-ana-malhoa-na-semana-dos-baleeiros-2024
 - Azores regional crafts, the viola da terra and its two hearts: https://artesanato.azores.gov.pt/media/uploads/6751e357beb97.pdf
 - RTP, viola da terra: https://www.rtp.pt/noticias/cultura/viola-da-terra-o-instrumento-acoriano-que-chegou-aos-nossos-dias-gracas-ao-povo_n1181638
-- University of Aveiro, the chamarrita on Pico: https://proa.ua.pt/index.php/postip/en/article/view/1498
+- University of Aveiro, the chamarrita on Pico (further reading; could not be opened in the 16 Dec check): https://proa.ua.pt/index.php/postip/en/article/view/1498
+
+Sources checked by cl-8.services.regions on 16 December 2026 (Site__Agent__Regions 9bd4ddf); claims not found in an opened page were removed or softened.

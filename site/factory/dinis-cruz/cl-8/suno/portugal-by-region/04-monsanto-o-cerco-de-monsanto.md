@@ -1,10 +1,10 @@
 # O Cerco de Monsanto (Monsanto, adufeiras)
 
-Portugal by region, song 4 (episode 14 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, read through a research sub-agent's web search on 15 December 2026; the publishing agent should open each page and check it before quoting.
+Portugal by region, song 4 (episode 14 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, first read through a research sub-agent's web search on 15 December 2026 and then checked against the opened pages on 16 December 2026 (see the note at the end of Sources).
 
 - **Song:** https://suno.com/song/cfa05b23-a0ad-4502-b27a-de8d70a0988f (public since 15 Dec 2026)
 - **Place:** Monsanto, Idanha-a-Nova, Beira Baixa, a granite village on a hill near the border with Spain.
-- **Tradition:** the women's singing of the Beira Baixa with the adufe, a square frame drum of skin sewn over a wooden frame with rattles inside, always a women's instrument there.
+- **Tradition:** the women's singing of the Beira Baixa with the adufe, a square frame drum of skin sewn over a wooden frame with rattles inside, traditionally a women's instrument there.
 - **Length:** 136 s. Model: Suno v6.
 
 ## The story
@@ -13,7 +13,7 @@ Monsanto tells of a long siege of its castle. The defenders were starving, so th
 
 ## The music, and why
 
-In the Beira Baixa the adufe is played by women, and its rhythm never exists apart from the song: group singing, slower and more repetitive than adufe songs elsewhere, passed from grandmothers to granddaughters, for pilgrimages, feasts and work. The Festa das Cruzes is carried by that sound, so the song is women's voices and adufes only.
+In the Beira Baixa the adufe is played by women, together with their singing: group singing, slower and more repetitive than adufe songs elsewhere, passed from grandmothers to granddaughters, for pilgrimages, feasts and work. The Festa das Cruzes is carried by that sound, so the song is women's voices and adufes only.
 
 ## The lyric (written for this song, in quadras)
 
@@ -44,4 +44,7 @@ In the Beira Baixa the adufe is played by women, and its rhythm never exists apa
 - CM Idanha-a-Nova, festival news (2014): https://www.cm-idanhanova.pt/divulgacao/arquivo_noticias/noticias_2014/festa_monsanto1.aspx
 - Monsanto (Idanha-a-Nova), 1938 contest and silver cockerel: https://en.wikipedia.org/wiki/Monsanto_(Idanha-a-Nova)
 - Adufe: https://en.wikipedia.org/wiki/Adufe
+- Aldeias Históricas de Portugal, Monsanto brochure (2022, English; the marafonas, made for the Festa das Cruzes, protecting houses from thunderstorms): https://aldeiashistoricasdeportugal.com/wp-content/uploads/2024/08/folheto_Monsanto_2022_AHP_ING_AF.pdf
 - CM Idanha-a-Nova, UNESCO Creative City of Music (2015): https://www.cm-idanhanova.pt/divulgacao/arquivo_noticias/noticias_2015/cidades_criativas.aspx
+
+Sources checked by cl-8.services.regions on 16 December 2026 (Site__Agent__Regions 9bd4ddf); claims not found in an opened page were removed or softened.

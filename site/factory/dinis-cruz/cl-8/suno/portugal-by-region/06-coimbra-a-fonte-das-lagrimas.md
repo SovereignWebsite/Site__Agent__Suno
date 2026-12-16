@@ -1,6 +1,6 @@
 # A Fonte das Lágrimas (Coimbra, fado de Coimbra)
 
-Portugal by region, song 6 (episode 15 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, read through a research sub-agent's web search on 15 December 2026; the publishing agent should open each page and check it before quoting.
+Portugal by region, song 6 (episode 15 of "Fresh From the Blocks"). Made on 15 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, first read through a research sub-agent's web search on 15 December 2026 and then checked against the opened pages on 16 December 2026 (see the note at the end of Sources).
 
 - **Song:** https://suno.com/song/2aaa4dee-26c5-4bbb-816a-42d5ac6e57bd (public since 15 Dec 2026)
 - **Place:** Coimbra, the Quinta das Lágrimas below the Santa Clara convent.
@@ -13,7 +13,7 @@ In 1326 Queen Isabel, the Rainha Santa, had an aqueduct built from two springs o
 
 ## The music, and why
 
-Coimbra fado is sung at night by students and former students in academic dress, in the streets and on the steps of the Old Cathedral, traditionally for a woman being courted; listeners stay silent. A night, a lover, water and tears: the story is a serenade already.
+Coimbra fado is sung at night by students and former students in academic dress, in the streets and on the steps of the Old Cathedral, traditionally for a woman being courted; listeners do not applaud, as the rules of the students' academic society prohibit applause after a performance. A night, a lover, water and tears: the story is a serenade already.
 
 ## The lyric (written for this song, in quadras)
 
@@ -38,10 +38,12 @@ Coimbra fado is sung at night by students and former students in academic dress,
 ## Sources
 
 - Lara Miguel Bule, Revista de História da Sociedade e da Cultura 17 (University of Coimbra, 2017), on the Quinta das Lágrimas, the 1326 aqueduct, the Fonte dos Amores and the Fonte das Lágrimas: https://impactum-journals.uc.pt/rhsc/article/download/6588/5273
-- Infopédia, Inês de Castro: https://www.infopedia.pt/$ines-de-castro,1
+- Infopédia, Inês de Castro (further reading; could not be opened in the 16 Dec check): https://www.infopedia.pt/$ines-de-castro,1
 - Inês de Castro: https://en.wikipedia.org/wiki/In%C3%AAs_de_Castro
 - Quinta das Lágrimas: https://en.wikipedia.org/wiki/Quinta_das_L%C3%A1grimas
 - Time Out (the red marks in the stone): https://www.timeout.pt/lisboa/pt/hoteis/nao-ha-dramas-na-quinta-das-lagrimas
 - Costa and Nossa, Rosa dos Ventos 9(4), 2017, on Coimbra fado and the serenade: https://www.redalyc.org/journal/4735/473552032004/html/
 - Coimbra fado: https://en.wikipedia.org/wiki/Coimbra_fado
 - Portuguese guitar (Coimbra and Lisbon models): https://en.wikipedia.org/wiki/Portuguese_guitar
+
+Sources checked by cl-8.services.regions on 16 December 2026 (Site__Agent__Regions 9bd4ddf); claims not found in an opened page were removed or softened.

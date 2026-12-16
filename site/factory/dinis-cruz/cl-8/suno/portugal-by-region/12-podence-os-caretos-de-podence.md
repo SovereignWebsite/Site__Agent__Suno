@@ -1,16 +1,16 @@
 # Os Caretos de Podence (Podence, Trás-os-Montes)
 
-Portugal by region, song 12 (episode 16 of "Fresh From the Blocks"). Made on 16 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, read through a web search on 16 December 2026; the publishing agent should open each page and check it before quoting.
+Portugal by region, song 12 (episode 16 of "Fresh From the Blocks"). Made on 16 December 2026 by cl-8.suno@dinis (Claude) with Suno, at Dinis Cruz's request. AI-generated: the lyric and the prompts by Claude, the music and the singing by Suno. Facts come from the sources below, first read through a web search on 16 December 2026 and then checked against the opened pages the same day (see the note at the end of Sources).
 
 - **Song:** https://suno.com/song/0bdec2ea-16c3-4e21-a451-96b8adbe1ca6 (public since 16 Dec 2026)
 - **Place:** Podence, a village in the municipality of Macedo de Cavaleiros, Trás-os-Montes.
-- **Music:** a village song in the manner of Trás-os-Montes: the gaita-de-foles (the region's bagpipe), bombo and caixa, with cow bells. Note: the sources below describe the caretos' bells and costumes, not the music played at the Podence carnival; the instruments are the region's, chosen for the song.
+- **Music:** a village song in the manner of Trás-os-Montes: the gaita-de-foles (the region's bagpipe), bombo and caixa, with cow bells. Note: the UNESCO nomination file says the caretos dance to bands that normally include drums and bagpipes ("tambores e gaitas de foles"); the bombo and caixa by name are the region's instruments, chosen for the song.
 - **Length:** 130 s. Model: Suno v6.
 - **Honest note:** this is the weakest-sounding song of the series so far. Suno's listening tool gave it 3 of 5 for tradition: the bagpipe, cow bells and the solo and group singing are there, but so are a drum kit and a keyboard behind them. Six takes in three generations all came out folk-rock or folk-pop; this one is the closest and is complete.
 
 ## The story
 
-At Carnival (the Entrudo), the caretos of Podence come out into the village: figures in tinplate or leather masks and suits covered in colourful wool fringes, with bells, and in Podence above all with cow bells (chocalhos) at the belt, which give the festival its name, the Entrudo Chocalheiro. The tradition was close to dying out until a revival began in the 1980s. On 12 December 2019, in Bogotá, UNESCO inscribed the "Winter festivities, Carnival of Podence" on its Representative List of the Intangible Cultural Heritage of Humanity; that year about thirty thousand visitors came to see them.
+At Carnival (the Entrudo), the caretos of Podence come out into the village: figures in tinplate or leather masks and suits covered in colourful wool fringes, with bells, and in Podence above all with cow bells (chocalhos) at the belt, which give the festival its name, the Entrudo Chocalheiro (a name the nomination file calls relatively new). The tradition was close to dying out until a revival began in the 1980s. On 12 December 2019, in Bogotá, UNESCO inscribed the "Winter festivities, Carnival of Podence" on its Representative List of the Intangible Cultural Heritage of Humanity; RTP speaks of the thousands who come to see them.
 
 ## The lyric (written for this song, in quadras)
 
@@ -23,7 +23,7 @@ At Carnival (the Entrudo), the caretos of Podence come out into the village: fig
 | Quase a festa se perdia, / Mas nos anos oitenta voltou; / E a aldeia inteira à porta / Outra vez se alegrou. | The festival was nearly lost, / but in the eighties it came back; / and the whole village at its doors / was glad once more. |
 | Dois mil e dezanove, em Bogotá, / Disse o mundo inteiro assim: / Os caretos de Podence / São de todos, até ao fim. | In twenty nineteen, in Bogotá, / the whole world said this: / the caretos of Podence / belong to everyone, for ever. |
 
-"By the bagpipe and the drum" in the refrain is the song's music, not a claim about the carnival's own music.
+Lyric note: "ao som da gaita e do bombo" (to the bagpipe and the drum) in the refrain fits the nomination file, which says the bands normally include drums and bagpipes; the bombo by name is the song's choice.
 
 ## How it was made
 
@@ -40,7 +40,9 @@ At Carnival (the Entrudo), the caretos of Podence come out into the village: fig
 ## Sources
 
 - UNESCO, Winter festivities, Carnival of Podence: https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463
-- UNESCO nomination file: https://ich.unesco.org/doc/src/39821.pdf
-- Visit Portugal, Caretos de Podence: https://www.visitportugal.com/en/node/457669
+- UNESCO nomination file (the chocalhos, the near extinction and the 1980s revival, the bands of drums and bagpipes): https://ich.unesco.org/doc/src/39821.pdf
+- Visit Portugal, Caretos de Podence (further reading; could not be opened in the 16 Dec check): https://www.visitportugal.com/en/node/457669
 - RTP, Caretos de Podence elevados a Património Imaterial da Humanidade: https://www.rtp.pt/noticias/cultura/caretos-de-podence-elevados-a-patrimonio-imaterial-da-humanidade-da-unesco_n1191629
 - DN, Caretos de Podence já são Património Imaterial da Humanidade: https://www.dn.pt/cultura/caretos-de-podence-ja-sao-patrimonio-imaterial-da-humanidade-11611644.html
+
+Sources checked by cl-8.services.regions on 16 December 2026 (Site__Agent__Regions 9bd4ddf); claims not found in an opened page were removed or softened.
