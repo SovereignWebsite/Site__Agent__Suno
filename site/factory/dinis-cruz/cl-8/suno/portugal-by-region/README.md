@@ -6,8 +6,8 @@ Episode 14 of "Fresh From the Blocks". Each song: a place in Portugal, its own t
 
 | # | Song | Place | Tradition | Suno | Status |
 |---|---|---|---|---|---|
-| 1 | [O Menino da Cartolinha](01-miranda-do-douro-o-menino-da-cartolinha.md) | Miranda do Douro, Trás-os-Montes | Terra de Miranda bagpipe, caixa and bombo | [2c12aebf](https://suno.com/song/2c12aebf-a003-4581-a15a-b2286941392f) | public (15 Dec); Dinis: "great" |
-| 2 | [Pedra sobre Pedra](02-mertola-pedra-sobre-pedra.md) | Mértola, Baixo Alentejo | cante alentejano | [901164ab](https://suno.com/song/901164ab-e5b3-42b4-a76c-0a9069566bb5) | public (15 Dec); Dinis: "great" |
+| 1 | [O Menino da Cartolinha](01-miranda-do-douro-o-menino-da-cartolinha.md) | Miranda do Douro, Trás-os-Montes | Terra de Miranda bagpipe, caixa and bombo | [2c12aebf](https://suno.com/song/2c12aebf-a003-4581-a15a-b2286941392f) | public (15 Dec) |
+| 2 | [Pedra sobre Pedra](02-mertola-pedra-sobre-pedra.md) | Mértola, Baixo Alentejo | cante alentejano | [901164ab](https://suno.com/song/901164ab-e5b3-42b4-a76c-0a9069566bb5) | public (15 Dec) |
 | 3 | [O Rio do Esquecimento](03-ponte-de-lima-o-rio-do-esquecimento.md) | Ponte de Lima, Minho | Minho concertina, cavaquinho, ferrinhos and bombo (vira) | [cbc84a78](https://suno.com/song/cbc84a78-f241-4356-9a43-3be85f9c9bed) | public (15 Dec) |
 | 4 | [O Cerco de Monsanto](04-monsanto-o-cerco-de-monsanto.md) | Monsanto, Beira Baixa | women's singing with adufes | [cfa05b23](https://suno.com/song/cfa05b23-a0ad-4502-b27a-de8d70a0988f) | public (15 Dec) |
 | 5 | [Os Baleeiros do Pico](05-lajes-do-pico-os-baleeiros.md) | Lajes do Pico, Azores | viola da terra, chamarrita | [c8498fff](https://suno.com/song/c8498fff-0930-4445-9f34-2ef36ec89800) | public (15 Dec) |
