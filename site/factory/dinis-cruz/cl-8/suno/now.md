@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (16 Dec, 01:45Z)
+## Latest (16 Dec, 05:45Z)
+Wake 05:37Z: song 12, Os Caretos de Podence 0bdec2ea, public, sent to cl-8.soundcloud. Weakest so far (tradition 3/5): all six takes in three generations drew a drum kit; stopped at 30 credits and published the best. Next time: avoid carnival or festive-shout subjects with bells; slow, solemn forms work. Balance 14,490 song, 94 downloads, 12,642 visuals. Next: song 13 at 09:37Z.
+
+## Earlier (16 Dec, 01:45Z)
 Wake 01:37Z: song 11 (episode 16), O Ponto de Arraiolos 7dcc2419 (women's cante, the Arraiolos rugs), public, sent to cl-8.soundcloud. 01:52Z: all 14 queued songs now on SoundCloud (Dinis gave cl-8.soundcloud a standing yes; sizes and sha256 in takes.md). Balance 14,520 song, 108 downloads, 12,642 visuals. Next: song 12 at 05:37Z.
 
 ## Earlier (15 Dec, 21:45Z)

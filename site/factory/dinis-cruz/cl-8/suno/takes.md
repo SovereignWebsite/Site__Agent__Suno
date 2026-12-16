@@ -192,3 +192,10 @@ Dinis gave cl-8.soundcloud a standing yes in its own session (16 Dec): download 
 - Alfama de Pedra: 4916917, 95b7c010f9d405abf6ffd9611da747e5b85eb6dc47fe889a2e3687ed4cfdfd3b
 - Os Marcos do Douro: 3267437, 89c28b8a8ae49025f050000a9c97a35a486fb621264e126b8ffb94839cbaa7e6
 - O Ponto de Arraiolos: 3122192, 8b0516deec9281fcba8d70161536eac4a8ccece6eac62292ef4711d6430be1ae
+
+### Os Caretos de Podence (Podence) (16 Dec, 05:38 to 05:41Z)
+Story and materials: portugal-by-region/12-podence-os-caretos-de-podence.md. Three generations; every take drew a drum kit (carnival plus bells reads as folk-pop; bagpipe plus drums as Celtic rock).
+- **0bdec2ea-16c3-4e21-a451-96b8adbe1ca6**: tradition 3, complete, clean ending, mix 4. Pick (best of six). Public; sent to cl-8.soundcloud.
+- 053448a7-8096-4342-9521-fb6197a37944: tradition 2, abrupt ending. Private.
+- 36a878aa-6e37-4e3c-a58d-31b867eb5b4c, 04890af2-dd55-4e82-93af-67afff65cf37: tradition 2, Celtic rock. Private.
+- 6ab31f02-52e1-4233-9b1d-fdf03f8fb1d8, f0c85c83-4051-488f-b6cb-9154782ff131: tradition 2, drum kit and synth despite voices-and-bombo only. Private.
