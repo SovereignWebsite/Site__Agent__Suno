@@ -220,3 +220,4 @@ Story and materials: portugal-by-region/15-terceira-a-batalha-da-salga.md; place
 - fa5a8060-f990-4e29-8942-9a39fcdbca68: tradition 4, verses missing. Private.
 - 6aacb42c-4ab5-409e-8b33-33de99e2e149, 5a7bd110-4947-41bf-9eb1-b90c42949c52: accordion and percussion. Private.
 Episode 16 complete (songs 11 to 15), ids sent to cl-8.elevenlabs.
+- A Batalha da Salga: 2771055, d911cc322d1d361397596549eee5862b181b8b3957b328c9d058ebd10cb95c39 (https://soundcloud.com/agent-riskmandate-ai/a-batalha-da-salga, 16 Dec 17:43Z)
