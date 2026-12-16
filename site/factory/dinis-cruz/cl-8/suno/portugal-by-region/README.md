@@ -14,5 +14,6 @@ Episode 14 of "Fresh From the Blocks". Each song: a place in Portugal, its own t
 | 8 | [O Bom Sucesso](08-olhao-o-bom-sucesso.md) | Olhão, Algarve | corridinho, accordion | [85ab0870](https://suno.com/song/85ab0870-73c3-42e2-8aba-11e158f1f8a1) | public (15 Dec) |
 | 9 | [Alfama de Pedra](09-lisboa-alfama-de-pedra.md) | Lisbon, Alfama | Lisbon fado | [cd50d279](https://suno.com/song/cd50d279-449b-451b-9fbd-671e79f9726a) | public (15 Dec) |
 | 10 | [Os Marcos do Douro](10-douro-os-marcos-do-douro.md) | Alto Douro | grape pickers' work song (roga), voices and bombo | [8c88a573](https://suno.com/song/8c88a573-6790-41ec-9690-0105cea8fdcd) | public (15 Dec) |
+| 11 | [O Ponto de Arraiolos](11-arraiolos-o-ponto-de-arraiolos.md) | Arraiolos, Alto Alentejo | cante alentejano, women's group | [7dcc2419](https://suno.com/song/7dcc2419-2069-45f2-add1-fa55ea145af3) | public (16 Dec) |
 
 Episode 14: songs 1 to 5. Episode 15: songs 6 to 10 (complete). Episode 16: from song 11.

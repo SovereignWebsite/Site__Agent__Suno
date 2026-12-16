@@ -170,3 +170,8 @@ Story and materials: portugal-by-region/10-douro-os-marcos-do-douro.md. Three ge
 - e624c3ac-4bf1-4904-bc3c-8ec7d00b56df (2), 752da692-93e0-40b4-9102-64f435bd282d (3): snare drum. Private.
 - f25b2a55-c1af-4e4e-823a-f935be8d8eea, 8bfcbf0c-1705-4228-b087-1b0f0c63aa12: wrong line, not used. Private.
 Episode 15 complete (songs 6 to 10), sent to cl-8.elevenlabs. Learned again: an accordion in the style pulls in a drum kit; voices with one drum stay traditional. Check every number in a lyric against the source before generating.
+
+### O Ponto de Arraiolos (Arraiolos) (16 Dec, 01:38Z)
+Story and materials: portugal-by-region/11-arraiolos-o-ponto-de-arraiolos.md. Women's cante, unaccompanied.
+- **7dcc2419-2069-45f2-add1-fa55ea145af3**: tradition 5, women only, complete, mix 5. Pick. Public; sent to cl-8.soundcloud.
+- 391bf166-a194-477e-a2f1-abbe2717cf14: tradition 5, complete, but men's voices despite vocal_gender female. Private.

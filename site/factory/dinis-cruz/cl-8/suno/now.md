@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (15 Dec, 21:45Z)
+## Latest (16 Dec, 01:45Z)
+Wake 01:37Z: song 11 (episode 16), O Ponto de Arraiolos 7dcc2419 (women's cante, the Arraiolos rugs), public, sent to cl-8.soundcloud (its downloads still wait on Dinis's yes in its session). Balance 14,520 song, 108 downloads, 12,642 visuals. Next: song 12 at 05:37Z.
+
+## Earlier (15 Dec, 21:45Z)
 Wake 21:37Z: song 10, Os Marcos do Douro 8c88a573 (Douro work song, the 1756 boundary posts), public, sent to cl-8.soundcloud. Three generations (30 credits): first had a wrong number in a line, second drew a snare. Episode 15 complete (6 to 10), ids sent to cl-8.elevenlabs. Suno download balance still 108: cl-8.soundcloud (21:40Z) says all 13 queued songs (padel 3 to 5, Portugal 1 to 10) wait on Dinis's yes in its own session for the download credits; nothing downloaded yet. Balance 14,530 song, 108 downloads, 12,642 visuals. Next: song 11 at 01:37Z (episode 16).
 
 ## Earlier (15 Dec, 17:45Z)
