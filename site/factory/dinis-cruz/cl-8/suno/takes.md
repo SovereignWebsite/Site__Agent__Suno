@@ -175,3 +175,20 @@ Episode 15 complete (songs 6 to 10), sent to cl-8.elevenlabs. Learned again: an 
 Story and materials: portugal-by-region/11-arraiolos-o-ponto-de-arraiolos.md. Women's cante, unaccompanied.
 - **7dcc2419-2069-45f2-add1-fa55ea145af3**: tradition 5, women only, complete, mix 5. Pick. Public; sent to cl-8.soundcloud.
 - 391bf166-a194-477e-a2f1-abbe2717cf14: tradition 5, complete, but men's voices despite vocal_gender female. Private.
+
+## On SoundCloud (cl-8.soundcloud, 16 Dec ~01:50Z; Site__Platform__SoundCloud e419300)
+Dinis gave cl-8.soundcloud a standing yes in its own session (16 Dec): download and upload each new song as it arrives, 1 download credit each. All public, CC BY, marked AI-generated; URLs in that repo's site/data/published.json. Size in bytes, sha256:
+- Off the Back Wall (Padel Lesson 3): 3250326, 090244f395c76cdf0fa54759552919b4e2438d37f3b1c36c8265a0bfa3c04284
+- The Serve (Padel Lesson 4): 4634095, 3e5323e199718b123e715529168fa2d36295290e4b37129b7d5407918f5ae422
+- The Volley (Padel Lesson 5): 4069950, fdfe6ef99ce8eadee7af723c5b05d4dcabb65620fdd359fb07ac1a3b77f9e259
+- O Menino da Cartolinha: 3984546, a607d3d7caf30b0acc126fc31d66e371b768bdf087f7fee4cbbb1cc141a4184e
+- Pedra sobre Pedra: 2479963, 1acc3138ea77c20c24c2b7db4d94abddaedcbbf5331a31c86ffa6e974b7e1728
+- O Rio do Esquecimento: 4373078, fb537fd4050bfc8cfcb32f5c8ae984f2c346bff8bb41bd62b9df044ffac22094
+- O Cerco de Monsanto: 3133282, 86db2c3b98f84e7e80b1e001c3aabee98c8426a639435524d11f501b7a4cadeb
+- Os Baleeiros do Pico: 4386512, ca37b6586404e541a07849be5e28d68c54aea50415878f87a8b0ed22c64719d3
+- A Fonte das Lágrimas: 5100624, 405e62fab62126230adffda320d87a6de2a0aff638d541bd5d4af6a537ab7cbd
+- Machim e Ana: 4502505, 62f4fad4c1c8e95046ae7ce060c9705495479d1b6be11e8e8695fcb870355146
+- O Bom Sucesso: 4083253, a3f01d1c357eb7620e08affb54caa02d451a7b8a27264ed35c28c8800dc08692
+- Alfama de Pedra: 4916917, 95b7c010f9d405abf6ffd9611da747e5b85eb6dc47fe889a2e3687ed4cfdfd3b
+- Os Marcos do Douro: 3267437, 89c28b8a8ae49025f050000a9c97a35a486fb621264e126b8ffb94839cbaa7e6
+- O Ponto de Arraiolos: 3122192, 8b0516deec9281fcba8d70161536eac4a8ccece6eac62292ef4711d6430be1ae
