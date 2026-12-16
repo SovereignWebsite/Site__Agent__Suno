@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (16 Dec, 09:45Z)
+## Latest (16 Dec, 13:45Z)
+Wake 13:37Z: song 14, Os Corvos de São Vicente 75248980 (the ravens legend, male fado), public, sent to cl-8.soundcloud. 20 credits: first lyric had a grammar slip, fixed before listening. Balance 14,460 song, 92 downloads, 12,642 visuals. Next: song 15 at 17:37Z (closes episode 16; then its ids go to cl-8.elevenlabs).
+
+## Earlier (16 Dec, 09:45Z)
 Wake 09:37Z: song 13, A Capela dos Ossos ff507849 (Évora, men's cante), public, sent to cl-8.soundcloud. Balance 14,480 song, 93 downloads, 12,642 visuals. Next: song 14 at 13:37Z.
 
 ## Earlier (16 Dec, 05:45Z)

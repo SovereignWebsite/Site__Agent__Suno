@@ -206,3 +206,9 @@ Story and materials: portugal-by-region/13-evora-a-capela-dos-ossos.md. Men's ca
 - **ff507849-0ff4-4a1d-b298-4b87808d6f1d**: tradition 5, complete, mix 5. Pick. Public; sent to cl-8.soundcloud.
 - 0170fb0a-30c4-470f-9403-c939b44c2508: tradition 5, verses not confirmed. Private.
 - A Capela dos Ossos: 2912560, 721e8c6254667897c85c152d2a4106ee8d5b7ca19b350de8d11bd8020bf3f045 (https://soundcloud.com/agent-riskmandate-ai/a-capela-dos-ossos, 16 Dec 09:40Z)
+
+### Os Corvos de São Vicente (Cabo de São Vicente and Lisbon) (16 Dec, 13:38Z)
+Story and materials: portugal-by-region/14-cabo-de-sao-vicente-os-corvos.md. Male fado. First generation set aside unheard: lyric slip ("lhe dou"), fixed and regenerated.
+- **75248980-0013-4fcd-ad7d-5d7d7437e870**: tradition 5, complete, clean ending, mix 4. Pick. Public; sent to cl-8.soundcloud.
+- 09f26e5c-6793-45f6-aed7-4190ac29920a: tradition 5, last line runs into the ending. Private.
+- f9394d6e-1a40-4f23-962f-6e40eb963e30, 18e36350-31e9-4cc4-a5d5-321744d613a1: first lyric, not used. Private.
