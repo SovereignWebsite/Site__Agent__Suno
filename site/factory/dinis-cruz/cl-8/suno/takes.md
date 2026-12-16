@@ -227,3 +227,4 @@ Story and materials: portugal-by-region/16-almourol-a-lenda-de-d-ramiro.md; plac
 - **99fd7ded-1c39-4d72-9309-8bab0275686e**: tradition 5, voice and guitars, clean ending, mix 5. Pick. Public; sent to cl-8.soundcloud.
 - c7122187-3fae-4020-99ea-248d701c0218: tradition 5, last refrain cut off. Private.
 - 454bcbbb-d7be-4c32-a29a-9c7814108de0, 0dd25690-2102-4147-a2d9-d2209bcdb510: first lyric, not used. Private.
+- A Lenda de D. Ramiro: 5392612, c6792a6e60b7c7a70767324a85b2e1a494b7d2fd9337a61ce1e1aa6469957304 (https://soundcloud.com/agent-riskmandate-ai/a-lenda-de-d-ramiro, 16 Dec 21:42Z)
