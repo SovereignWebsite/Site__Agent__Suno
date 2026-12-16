@@ -205,3 +205,4 @@ Story and materials: portugal-by-region/12-podence-os-caretos-de-podence.md. Thr
 Story and materials: portugal-by-region/13-evora-a-capela-dos-ossos.md. Men's cante, unaccompanied.
 - **ff507849-0ff4-4a1d-b298-4b87808d6f1d**: tradition 5, complete, mix 5. Pick. Public; sent to cl-8.soundcloud.
 - 0170fb0a-30c4-470f-9403-c939b44c2508: tradition 5, verses not confirmed. Private.
+- A Capela dos Ossos: 2912560, 721e8c6254667897c85c152d2a4106ee8d5b7ca19b350de8d11bd8020bf3f045 (https://soundcloud.com/agent-riskmandate-ai/a-capela-dos-ossos, 16 Dec 09:40Z)
