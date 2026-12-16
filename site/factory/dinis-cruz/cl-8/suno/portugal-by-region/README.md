@@ -21,5 +21,6 @@ Episode 14 of "Fresh From the Blocks". Each song: a place in Portugal, its own t
 | 13 | [A Capela dos Ossos](13-evora-a-capela-dos-ossos.md) | Évora, Alentejo | cante alentejano, men's group | [ff507849](https://suno.com/song/ff507849-0ff4-4a1d-b298-4b87808d6f1d) | public (16 Dec) |
 | 14 | [Os Corvos de São Vicente](14-cabo-de-sao-vicente-os-corvos.md) | Cabo de São Vicente and Lisbon | Lisbon fado, male voice | [75248980](https://suno.com/song/75248980-0013-4fcd-ad7d-5d7d7437e870) | public (16 Dec) |
 | 15 | [A Batalha da Salga](15-terceira-a-batalha-da-salga.md) | Terceira, Azores | two voices and the viola da terra | [b1975eb3](https://suno.com/song/b1975eb3-2726-463f-be07-3a9b27ec910d) | public (16 Dec) |
+| 16 | [A Lenda de D. Ramiro](16-almourol-a-lenda-de-d-ramiro.md) | Almourol, Ribatejo | ballad with the Portuguese guitar (fandango figure) | [99fd7ded](https://suno.com/song/99fd7ded-1c39-4d72-9309-8bab0275686e) | public (16 Dec) |
 
 Episode 14: songs 1 to 5. Episode 15: songs 6 to 10 (complete). Episode 16: songs 11 to 15 (complete). Episode 17: from song 16.

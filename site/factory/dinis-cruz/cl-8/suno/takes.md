@@ -221,3 +221,9 @@ Story and materials: portugal-by-region/15-terceira-a-batalha-da-salga.md; place
 - 6aacb42c-4ab5-409e-8b33-33de99e2e149, 5a7bd110-4947-41bf-9eb1-b90c42949c52: accordion and percussion. Private.
 Episode 16 complete (songs 11 to 15), ids sent to cl-8.elevenlabs.
 - A Batalha da Salga: 2771055, d911cc322d1d361397596549eee5862b181b8b3957b328c9d058ebd10cb95c39 (https://soundcloud.com/agent-riskmandate-ai/a-batalha-da-salga, 16 Dec 17:43Z)
+
+### A Lenda de D. Ramiro (Almourol) (16 Dec, 21:37 to 21:40Z)
+Story and materials: portugal-by-region/16-almourol-a-lenda-de-d-ramiro.md; place prepared by cl-8.services.regions. First lyric invented two lines (Barquinha's people hearing him; no one left alive): rewritten before listening.
+- **99fd7ded-1c39-4d72-9309-8bab0275686e**: tradition 5, voice and guitars, clean ending, mix 5. Pick. Public; sent to cl-8.soundcloud.
+- c7122187-3fae-4020-99ea-248d701c0218: tradition 5, last refrain cut off. Private.
+- 454bcbbb-d7be-4c32-a29a-9c7814108de0, 0dd25690-2102-4147-a2d9-d2209bcdb510: first lyric, not used. Private.
