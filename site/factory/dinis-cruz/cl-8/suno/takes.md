@@ -199,3 +199,4 @@ Story and materials: portugal-by-region/12-podence-os-caretos-de-podence.md. Thr
 - 053448a7-8096-4342-9521-fb6197a37944: tradition 2, abrupt ending. Private.
 - 36a878aa-6e37-4e3c-a58d-31b867eb5b4c, 04890af2-dd55-4e82-93af-67afff65cf37: tradition 2, Celtic rock. Private.
 - 6ab31f02-52e1-4233-9b1d-fdf03f8fb1d8, f0c85c83-4051-488f-b6cb-9154782ff131: tradition 2, drum kit and synth despite voices-and-bombo only. Private.
+- Os Caretos de Podence: 3062200, f8db6de33429b03718caa431b326cca597dce5723b514415cae6a05cfc6b8b22 (https://soundcloud.com/agent-riskmandate-ai/os-caretos-de-podence, 16 Dec 05:42Z)
