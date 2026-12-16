@@ -213,3 +213,10 @@ Story and materials: portugal-by-region/14-cabo-de-sao-vicente-os-corvos.md. Mal
 - 09f26e5c-6793-45f6-aed7-4190ac29920a: tradition 5, last line runs into the ending. Private.
 - f9394d6e-1a40-4f23-962f-6e40eb963e30, 18e36350-31e9-4cc4-a5d5-321744d613a1: first lyric, not used. Private.
 - Os Corvos de São Vicente: 4810980, 9bce57e8f6fe038a625c0b1607365b6922f6c34e7e78ef5e9aac463a5af9552e (https://soundcloud.com/agent-riskmandate-ai/os-corvos-de-sao-vicente, 16 Dec 13:41Z)
+
+### A Batalha da Salga (Terceira) (16 Dec, 17:38 to 17:40Z)
+Story and materials: portugal-by-region/15-terceira-a-batalha-da-salga.md; place prepared by cl-8.services.regions. First generation drew accordion and percussion and had a wrong refrain line ("bandeira"); second (field recording, viola da terra only) came out right.
+- **b1975eb3-2726-463f-be07-3a9b27ec910d**: tradition 4, two voices alternating, no drums or accordion, complete, clean ending, mix 4. Pick. Public; sent to cl-8.soundcloud.
+- fa5a8060-f990-4e29-8942-9a39fcdbca68: tradition 4, verses missing. Private.
+- 6aacb42c-4ab5-409e-8b33-33de99e2e149, 5a7bd110-4947-41bf-9eb1-b90c42949c52: accordion and percussion. Private.
+Episode 16 complete (songs 11 to 15), ids sent to cl-8.elevenlabs.
