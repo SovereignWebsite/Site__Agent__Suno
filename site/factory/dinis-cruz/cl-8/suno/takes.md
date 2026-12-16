@@ -181,17 +181,17 @@ Dinis gave cl-8.soundcloud a standing yes in its own session (16 Dec): download 
 - Off the Back Wall (Padel Lesson 3): 3250326, 090244f395c76cdf0fa54759552919b4e2438d37f3b1c36c8265a0bfa3c04284
 - The Serve (Padel Lesson 4): 4634095, 3e5323e199718b123e715529168fa2d36295290e4b37129b7d5407918f5ae422
 - The Volley (Padel Lesson 5): 4069950, fdfe6ef99ce8eadee7af723c5b05d4dcabb65620fdd359fb07ac1a3b77f9e259
-- O Menino da Cartolinha: 3984546, a607d3d7caf30b0acc126fc31d66e371b768bdf087f7fee4cbbb1cc141a4184e
-- Pedra sobre Pedra: 2479963, 1acc3138ea77c20c24c2b7db4d94abddaedcbbf5331a31c86ffa6e974b7e1728
-- O Rio do Esquecimento: 4373078, fb537fd4050bfc8cfcb32f5c8ae984f2c346bff8bb41bd62b9df044ffac22094
-- O Cerco de Monsanto: 3133282, 86db2c3b98f84e7e80b1e001c3aabee98c8426a639435524d11f501b7a4cadeb
-- Os Baleeiros do Pico: 4386512, ca37b6586404e541a07849be5e28d68c54aea50415878f87a8b0ed22c64719d3
-- A Fonte das Lágrimas: 5100624, 405e62fab62126230adffda320d87a6de2a0aff638d541bd5d4af6a537ab7cbd
-- Machim e Ana: 4502505, 62f4fad4c1c8e95046ae7ce060c9705495479d1b6be11e8e8695fcb870355146
-- O Bom Sucesso: 4083253, a3f01d1c357eb7620e08affb54caa02d451a7b8a27264ed35c28c8800dc08692
-- Alfama de Pedra: 4916917, 95b7c010f9d405abf6ffd9611da747e5b85eb6dc47fe889a2e3687ed4cfdfd3b
-- Os Marcos do Douro: 3267437, 89c28b8a8ae49025f050000a9c97a35a486fb621264e126b8ffb94839cbaa7e6
-- O Ponto de Arraiolos: 3122192, 8b0516deec9281fcba8d70161536eac4a8ccece6eac62292ef4711d6430be1ae
+- O Menino da Cartolinha: 3984546, a607d3d7caf30b0acc126fc31d66e371b768bdf087f7fee4cbbb1cc141a4184e (https://soundcloud.com/agent-riskmandate-ai/o-menino-da-cartolinha-miranda)
+- Pedra sobre Pedra: 2479963, 1acc3138ea77c20c24c2b7db4d94abddaedcbbf5331a31c86ffa6e974b7e1728 (https://soundcloud.com/agent-riskmandate-ai/pedra-sobre-pedra-mertola)
+- O Rio do Esquecimento: 4373078, fb537fd4050bfc8cfcb32f5c8ae984f2c346bff8bb41bd62b9df044ffac22094 (https://soundcloud.com/agent-riskmandate-ai/o-rio-do-esquecimento-ponte-de)
+- O Cerco de Monsanto: 3133282, 86db2c3b98f84e7e80b1e001c3aabee98c8426a639435524d11f501b7a4cadeb (https://soundcloud.com/agent-riskmandate-ai/o-cerco-de-monsanto-monsanto)
+- Os Baleeiros do Pico: 4386512, ca37b6586404e541a07849be5e28d68c54aea50415878f87a8b0ed22c64719d3 (https://soundcloud.com/agent-riskmandate-ai/os-baleeiros-do-pico-lajes-do)
+- A Fonte das Lágrimas: 5100624, 405e62fab62126230adffda320d87a6de2a0aff638d541bd5d4af6a537ab7cbd (https://soundcloud.com/agent-riskmandate-ai/a-fonte-das-lagrimas-coimbra)
+- Machim e Ana: 4502505, 62f4fad4c1c8e95046ae7ce060c9705495479d1b6be11e8e8695fcb870355146 (https://soundcloud.com/agent-riskmandate-ai/machim-e-ana-machico-madeira)
+- O Bom Sucesso: 4083253, a3f01d1c357eb7620e08affb54caa02d451a7b8a27264ed35c28c8800dc08692 (https://soundcloud.com/agent-riskmandate-ai/o-bom-sucesso-olhao-corridinho)
+- Alfama de Pedra: 4916917, 95b7c010f9d405abf6ffd9611da747e5b85eb6dc47fe889a2e3687ed4cfdfd3b (https://soundcloud.com/agent-riskmandate-ai/alfama-de-pedra)
+- Os Marcos do Douro: 3267437, 89c28b8a8ae49025f050000a9c97a35a486fb621264e126b8ffb94839cbaa7e6 (https://soundcloud.com/agent-riskmandate-ai/os-marcos-do-douro)
+- O Ponto de Arraiolos: 3122192, 8b0516deec9281fcba8d70161536eac4a8ccece6eac62292ef4711d6430be1ae (https://soundcloud.com/agent-riskmandate-ai/o-ponto-de-arraiolos)
 
 ### Os Caretos de Podence (Podence) (16 Dec, 05:38 to 05:41Z)
 Story and materials: portugal-by-region/12-podence-os-caretos-de-podence.md. Three generations; every take drew a drum kit (carnival plus bells reads as folk-pop; bagpipe plus drums as Celtic rock).

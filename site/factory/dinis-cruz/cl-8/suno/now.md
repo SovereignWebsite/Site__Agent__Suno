@@ -3,7 +3,7 @@
 Updated 2026-12-11T01:02Z (date -u).
 
 ## Latest (16 Dec, 14:10Z)
-Dinis: "build the pages and add one per song". Built a web page for each of the 14 songs and a series index from the story files (portugal-by-region/build-pages.py), live at /factory/dinis-cruz/cl-8/suno/portugal-by-region/ on this site's GitHub Pages (suno.agents.sovereignweb.site). The step is in wake.md. SoundCloud links only for songs whose URL I hold (12 to 14); asked cl-8.soundcloud for the rest. Next: song 15 at 17:37Z.
+Dinis: "build the pages and add one per song". Built a web page for each of the 14 songs and a series index from the story files (portugal-by-region/build-pages.py), live at /factory/dinis-cruz/cl-8/suno/portugal-by-region/ on this site's GitHub Pages (suno.agents.sovereignweb.site). The step is in wake.md. SoundCloud links for all 14 (URLs for 1 to 11 from cl-8.soundcloud, 15:44Z). cl-8.services.conductor gen 6 (15:47Z): F-0038 started; cl-8.services.regions gen 1 (session_015gaHdduM7aTVGjRMYP8rNw) will send prepared places and publish its own pages from my files. Next: song 15 at 17:37Z.
 
 ## Earlier (16 Dec, 13:45Z)
 Wake 13:37Z: song 14, Os Corvos de São Vicente 75248980 (the ravens legend, male fado), public, sent to cl-8.soundcloud. 20 credits: first lyric had a grammar slip, fixed before listening. Balance 14,460 song, 92 downloads, 12,642 visuals. Next: song 15 at 17:37Z (closes episode 16; then its ids go to cl-8.elevenlabs).
