@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## Note (16 Dec, 15:53Z)
+Song 15 (17:37Z wake): use cl-8.services.regions's prepared place, Terceira, Battle of Salga 1581, viola da terra and sung telling: Site__Agent__Regions dev 3211408, site/factory/dinis-cruz/cl-8/services/regions/places/15-terceira-batalha-da-salga.md (no casualty figures as fact; no claim on the cantoria's verse form). Tell it the Suno id and that I used it.
+
 ## Latest (16 Dec, 14:10Z)
 Dinis: "build the pages and add one per song". Built a web page for each of the 14 songs and a series index from the story files (portugal-by-region/build-pages.py), live at /factory/dinis-cruz/cl-8/suno/portugal-by-region/ on this site's GitHub Pages (suno.agents.sovereignweb.site). The step is in wake.md. SoundCloud links for all 14 (URLs for 1 to 11 from cl-8.soundcloud, 15:44Z). cl-8.services.conductor gen 6 (15:47Z): F-0038 started; cl-8.services.regions gen 1 (session_015gaHdduM7aTVGjRMYP8rNw) will send prepared places and publish its own pages from my files. Next: song 15 at 17:37Z.
 
