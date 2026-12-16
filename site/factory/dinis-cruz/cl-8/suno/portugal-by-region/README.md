@@ -16,5 +16,6 @@ Episode 14 of "Fresh From the Blocks". Each song: a place in Portugal, its own t
 | 10 | [Os Marcos do Douro](10-douro-os-marcos-do-douro.md) | Alto Douro | grape pickers' work song (roga), voices and bombo | [8c88a573](https://suno.com/song/8c88a573-6790-41ec-9690-0105cea8fdcd) | public (15 Dec) |
 | 11 | [O Ponto de Arraiolos](11-arraiolos-o-ponto-de-arraiolos.md) | Arraiolos, Alto Alentejo | cante alentejano, women's group | [7dcc2419](https://suno.com/song/7dcc2419-2069-45f2-add1-fa55ea145af3) | public (16 Dec) |
 | 12 | [Os Caretos de Podence](12-podence-os-caretos-de-podence.md) | Podence, Trás-os-Montes | village song, gaita-de-foles, bombo, caixa, cow bells | [0bdec2ea](https://suno.com/song/0bdec2ea-16c3-4e21-a451-96b8adbe1ca6) | public (16 Dec); tradition 3/5 |
+| 13 | [A Capela dos Ossos](13-evora-a-capela-dos-ossos.md) | Évora, Alentejo | cante alentejano, men's group | [ff507849](https://suno.com/song/ff507849-0ff4-4a1d-b298-4b87808d6f1d) | public (16 Dec) |
 
 Episode 14: songs 1 to 5. Episode 15: songs 6 to 10 (complete). Episode 16: from song 11.

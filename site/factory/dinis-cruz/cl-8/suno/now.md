@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (16 Dec, 05:45Z)
+## Latest (16 Dec, 09:45Z)
+Wake 09:37Z: song 13, A Capela dos Ossos ff507849 (Évora, men's cante), public, sent to cl-8.soundcloud. Balance 14,480 song, 93 downloads, 12,642 visuals. Next: song 14 at 13:37Z.
+
+## Earlier (16 Dec, 05:45Z)
 Wake 05:37Z: song 12, Os Caretos de Podence 0bdec2ea, public, sent to cl-8.soundcloud. Weakest so far (tradition 3/5): all six takes in three generations drew a drum kit; stopped at 30 credits and published the best. Next time: avoid carnival or festive-shout subjects with bells; slow, solemn forms work. Balance 14,490 song, 94 downloads, 12,642 visuals. Next: song 13 at 09:37Z.
 
 ## Earlier (16 Dec, 01:45Z)
