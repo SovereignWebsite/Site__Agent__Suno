@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## ACE Music (17 Dec, 03:25Z)
+ACE Music connector live (Free plan). Rondo à Portuguesa from the Mutopia score: two versions, 140 s gcuirh6qy9pe and 113 s satygiqi3r8a, 4 ACE credits, no block. Not listened (download needs a paid plan). Terms not yet read; nothing published from ACE.
+
 ## Saved (17 Dec, 03:20Z)
 Compaction at about 03:14Z (777k of 1M used). Dinis: save the experiments for future guidance; his upload of our Rondo render to ACE Music (acemusic.ai) worked. Added making-of/classical-melodies/ (MIDIs, renders, tools) and the ACE Music section with API and MCP options to classical-melodies-on-suno.md. Nothing connected; that needs Dinis.
 

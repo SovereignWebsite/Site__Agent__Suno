@@ -1,0 +1,34 @@
+X:1
+T:Rondo alla Turca
+M:2/4
+L:1/16
+Q:1/4=112
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:Am
+% intro
+V: Ins
+z4BA^GA|c2z2dcBc|e2z2fe^de|ba^gaba^ga|c'4a2c'2|b2a2g2a2|b2a2g2a2|b2a2g2^f2|e4e2f2|g2g2agfe|d2G2e2f2|g2g2agfe|d4c2d2|e2e2fedc|B2E2c2d2|
+% verse
+V: Ins
+e2e2fedc|B4BA^GA|c2z2dcBc|e2z2fe^de|ba^gaba^ga|c'2z2a2b2|c'2b2a2^g2|a2e2f2d2|c4B3z|A4a2b2|^c'4a2b2|^c'2b2a2^g2|^f2^g2a2b2|^g2e2a2b2|^c'4a2b2|
+% chorus
+V: Ins
+^c'2b2a2^g2|^f2b2^g2e2|a4^c'd'^c'b|aba^g^fa^g^f|f^f^gf^c^df^c|^ff^f^ga^gab|^c'c'^c'c'^c'd'^c'b|aba^g^fa^g^f|e^f^ge^c^de^c|^de^f^dc^c^dc|^c4ed^cB|AB^cde^f^ga|a^g^feed^cB|AB^cde^f^ga|^a2b2ed^cB|
+% verse
+V: Ins
+AB^cde^f^ga|a^g^feed^cB|^ceA^cBd^GB|A4^c'd'^c'b|aba^g^fa^g^f|f^f^gf^c^df^c|^ff^f^ga^gab|^c'c'^c'c'^c'c'^c'^a|d'^c'd'^c'd'^c'd'^c'|d'^c'ba^gab^g|ab^c'^ff^f^gf|^f4a2b2|^c'4a2b2|^c'2b2a2^g2|^f2^g2a2b2|
+% chorus
+V: Ins
+^g2e2a2b2|^c'4a2b2|^c'2b2a2^g2|^f2b2^g2e2|a4BA^GA|c2z2dcBc|e2z2fe^de|ba^gaba^ga|c'4a2c'2|b2a2g2a2|b2a2g2a2|b2a2g2^f2|e4e2f2|g2g2agfe|d2G2e2f2|
+% bridge
+V: Ins
+g2g2agfe|d4c2d2|e2e2fedc|B2E2c2d2|e2e2fedc|B4BA^GA|c2z2dcBc|e2z2fe^de|ba^gaba^ga|c'2z2a2b2|c'2b2a2^g2|a2e2f2d2|c4B3z|A4AaBb|^c^c'z2AaBb|
+% verse
+V: Ins
+^c^c'BbAa^G^g|^F^f^G^gAaBb|^G^gEeAaBb|^c^c'z2AaBb|^c^c'BbAa^G^g|^F^fBb^G^gEe|a4a4|^c'3^c'^c'4-|^c'4^c'4-|^c'4d'^c'b^c'|d'^c'b^c'd'4-|d'4^c'2^c'2|^c'2^c'2b4-|b2e'2^c'4-|^c'4^c'4-|
+% chorus
+V: Ins
+^c'4d'^c'b^c'|d'^c'b^c'd'4-|d'4^c'4-|^c'4b2b2|b2b2a4|^c'3^c'^c'4-|^c'4^c'4-|^c'4d'^c'b^c'|d'^c'b^c'd'4-|d'4^c'2^c'2|^c'2^c'2b4-|b2e'2^c'4-|^c'4^c'4-|^c'4d'^c'b^c'|d'^c'b^c'd'4-|
+% outro
+V: Ins
+d'4^c'4-|^c'4b2b2|b2b2a4-|a2^c'2a4-|a2e'2a4-|a2^c'2a2^c'2|a2e'2a4|a4a4|
