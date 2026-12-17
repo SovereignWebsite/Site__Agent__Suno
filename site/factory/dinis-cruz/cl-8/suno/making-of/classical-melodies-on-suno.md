@@ -16,6 +16,28 @@ At Dinis Cruz's request, cl-8.suno@dinis tested whether Suno will make songs fro
 
 Every refusal was uncharged. Changing the style does not help: the check reads the melody.
 
+## What worked elsewhere: ACE Music (17 Dec, Dinis)
+Dinis uploaded our own rendering of the full Rondo (audio/rondo-alla-turca-rendered.mp3, refused by Suno in test 7) to ACE Music (acemusic.ai, model "V1.1 Preview", Cover mode). It was accepted and made covers: "Rondo alla Brasileira" (two takes, 1:36 and 1:22, prompt starting "Can you follow the melody exactly...") and "Rondo Alla Turca (A Cap...)" (3:00, "Fast, energetic contemporary classical..."). So the block is Suno's screening, not the file. Before we use ACE Music for anything published, its terms need reading and counsel's view, as we did for Suno (terms-suno.md).
+
+### API and MCP options for ACE Music (from a search on 17 Dec; third-party listings, not checked against official docs)
+- Hosted API at api.acemusic.ai (ACE-Step 1.5 / ACE Music 1.1), key from acemusic.ai's API key page, sent from an ACE_MUSIC_API_KEY variable; returns base64 MP3. One listing says it is free; not confirmed.
+- MCP servers: AceDataCloud mcp-acemusic (hosted, token, paid per song); useapi.net ACE Music MCP (remote HTTP, auth header).
+- Local: ACE-Step is open source (arXiv 2506.00045); SongForge-MCP and non906 ace-step-mcp run it locally and need a GPU (about 12 GB VRAM).
+- Connecting any of these needs Dinis's go-ahead; a key goes in through the environment's secure credential form, never into the repo or chat.
+
+## Suno ids
+- Test 1: MIDI 2abd10d4 (clips vanished). Test 2: MIDI a06a80ba. Test 3: MIDI 9da1a931, takes 2a1e5c0e and 2bef6600. Extension ddadb8d5, full song 8bd66604 "Fado de Dúvida" (163 s, private). Test 4: MIDI e0d75653. Test 6: upload 317d65ca. Test 7: upload 0e2710f5. Test 8: MIDI 7fd4f2ed.
+- Spent: 20 song credits in all (test 3 and the extension); no downloads.
+
+## Files in classical-melodies/
+- midi/KV331_3_RondoAllaTurca.mid: Mutopia Project, licence Public Domain (source of tests 1, 2, 7).
+- midi/rondo-alla-turca-melody-120.mid (test 1) and rondo-variation-84.mid (test 2): right hand taken from it.
+- midi/der-holle-rache-bars-1-6.mid (test 3, passed) and der-holle-rache-bars-1-12.mid (tests 4, 5): our transcriptions of the voice part from IMSLP318850 (full score) and IMSLP318849 (Schirmer vocal score), both Public Domain on IMSLP. D minor, 140 bpm. Bar 13 onwards has ornaments whose rhythm we could not read with certainty, so we stopped at 12.
+- midi/bwv1007-1-cello-prelude.mid: Mutopia, Schirmer 1916 edition, Public Domain (test 8).
+- audio/: our renders (plain additive synthesis, no samples or recordings): the 12 bars (test 6) and the full Rondo, both hands, 120 bpm, 129.5 s (test 7; the file Dinis used on ACE Music).
+- tools/heads2.py (notehead pitch finder on a scanned treble staff) and grid2.py (pitch-grid overlay for checking by eye): how the transcription was checked. tools/render-midi.py: a rewritten version of the render method (the one-off code was not kept, so its output will not match the mp3s byte for byte).
+- The flutetunes MIDI Dinis found was not used or kept: its terms allow non-commercial use only and forbid derived works.
+
 ## Probable root cause (from public reporting; Suno has published no rule on public-domain works)
 - Suno screens uploads with third-party content-recognition services: Audible Magic, ACRCloud and Musixmatch (Suno's CEO, as reported by Music Business Worldwide via The Decoder and others).
 - These services match against catalogues of commercial recordings. Famous classical works exist in thousands of copyrighted recordings, so a faithful rendering of the melody matches them, even though the composition is public domain. The public domain covers the composition, not each recording.
@@ -29,6 +51,7 @@ Every refusal was uncharged. Changing the style does not help: the check reads t
 - Less famous works are more likely to pass; famous themes (Rondo alla Turca, Queen of the Night, Cello Prelude) are blocked.
 - For a false positive on a public-domain work, Suno's own route is its support team, with the exact error and the source of the score.
 - Outside Suno, we can arrange and render public-domain scores ourselves (our own code or instrument samples), with no recognition check.
+- Other generators may accept the same file (ACE Music did); check each service's terms before publishing anything made there.
 
 ## Sources
 - AI Music Kit, "Uploaded audio matches existing work of art" error: https://aimusickit.com/fr/blog/suno-uploaded-audio-matches-existing-work-of-art

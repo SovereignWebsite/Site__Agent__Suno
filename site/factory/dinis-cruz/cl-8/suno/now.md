@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## Saved (17 Dec, 03:20Z)
+Compaction at about 03:14Z (777k of 1M used). Dinis: save the experiments for future guidance; his upload of our Rondo render to ACE Music (acemusic.ai) worked. Added making-of/classical-melodies/ (MIDIs, renders, tools) and the ACE Music section with API and MCP options to classical-melodies-on-suno.md. Nothing connected; that needs Dinis.
+
 ## Bach test (17 Dec, 02:54Z)
 Rondo upload refused (test 7). Bach Cello Suite No. 1 Prelude from Mutopia (public domain) as MIDI: refused by the score check, uncharged. Famous classical melodies are blocked by score and by audio upload; only short fragments (6 bars of No. 14) passed.
 
