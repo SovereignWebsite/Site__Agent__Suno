@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## Test 4 (17 Dec, 02:37Z)
+Dinis supplied the Schirmer vocal score (IMSLP318849). Transcribed the voice, bars 1 to 12 (all notes checked on grid and notehead measurement). On Suno (MIDI e0d75653): both takes refused by the score check, uncharged. So 6 bars pass, 12 bars are recognised. Not worked round.
+
 ## Test 3 (17 Dec, 02:25Z)
 Dinis supplied the public-domain full score of No. 14 (IMSLP318850). Transcribed the voice, bars 1 to 6 only (the rest is too small to read reliably), MIDI 9da1a931, v6.1: both takes PASSED Suno's score check (2a1e5c0e, 2bef6600), 15 s each, D minor, three repeated notes then the leap, private. Lead came out mandolin-like and violin rather than clearly Portuguese guitar. 10 credits. Balance 14,400 song, 88 downloads.
 
