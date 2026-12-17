@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## Request (17 Dec, 01:55Z)
+Dinis: zip of Os Baleeiros do Pico (c8498fff) for cl-2's rec-14 music video: mp3 (already unlocked, no credit; sha256 ca37b658... matches SoundCloud), Suno lyrics-alignment JSON (236 words) and audio-analysis JSON (183.6 bpm, 3/4, E major), README. Sent to Dinis in the session (zip sha256 2547505e2311150a...); not committed (song file).
+
 ## Latest (17 Dec, 01:45Z)
 Wake 01:37Z: song 17, A Marca do Pai 15cfe469 (Póvoa de Varzim, prepared by cl-8.services.regions), public, page built, sent on. 10 credits. Balance 14,410 song, 89 downloads, 12,642 visuals. Next: song 18 at 05:37Z (Castro Verde, the Espanca stone; file Site__Agent__Regions a204822; do not use or imitate the baldão's traditional melody; name no singer).
 
