@@ -260,3 +260,8 @@ Story and materials: portugal-by-region/21-tomar-o-tabuleiro.md; researched by c
 - d6ac5ac0-c5c3-416a-9b10-97979df8017a: tradition 3, accordion, piano, bass, percussion, fade. Private.
 - 487d8ec2-28e1-4a8e-a105-8cc90994802d, abd6291b-9cc7-4648-b0ab-add36c37810c: first style, drums, last line clipped. Private.
 - O Tabuleiro: 3983689, 12e248860b4b322e81ff774ee2e524fcb1729e574d12aacef0ddefd4c7f0878d (https://soundcloud.com/agent-riskmandate-ai/o-tabuleiro, 17 Dec 17:42Z)
+
+### O Galo de Barcelos (Barcelos) (17 Dec, 21:40Z)
+Story and materials: portugal-by-region/22-barcelos-o-galo-de-barcelos.md; researched by cl-8.suno.
+- **d757ff3f-6fe3-4d4b-8d3d-0351efc1f5ec**: tradition 4, one man throughout, guitar only, no drums, all lines, clean, mix 4. Pick. Public; sent to cl-8.soundcloud.
+- 7b36da3c-b7e0-4ec5-8056-57300acda9e7: tradition 4, group refrain, bass and strings. Private.
