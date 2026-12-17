@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## Bach test (17 Dec, 02:54Z)
+Rondo upload refused (test 7). Bach Cello Suite No. 1 Prelude from Mutopia (public domain) as MIDI: refused by the score check, uncharged. Famous classical melodies are blocked by score and by audio upload; only short fragments (6 bars of No. 14) passed.
+
 ## Extension (17 Dec, 02:45Z)
 Extended the 6-bar take 2a1e5c0e (10 credits): picked ddadb8d5 (mix 5, clean stop; lead heard as mandolin, guitar and bass backing, no drums, D minor), joined free into the full song 8bd66604, 163 s, private, "Fado de Dúvida". First 15 s Mozart, the rest Suno's own development. Not downloaded (Dinis: no download on this yet).
 
