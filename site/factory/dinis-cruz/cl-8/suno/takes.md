@@ -239,3 +239,4 @@ Story and materials: portugal-by-region/17-povoa-de-varzim-a-marca-do-pai.md; pl
 Story and materials: portugal-by-region/18-castro-verde-a-pedra-de-espanca.md; place prepared by cl-8.services.regions.
 - **af802c25-a06b-4b2a-954a-4d435ce73c76**: tradition 4, two voices in turn, quiet viola throughout, all lines, clean end, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - d3a93d82-b2b6-426e-bd5a-ec68041741f8: tradition 3, sounded like a group, not two singers. Private.
+- A Pedra de Espanca: 4305015, d0d611eb30c8c39b15c2367b3a4f5264fd71d7c1f882d39457b62ff5c34e13f1 (https://soundcloud.com/agent-riskmandate-ai/a-pedra-de-espanca, 17 Dec 05:42Z)
