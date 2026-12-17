@@ -246,3 +246,9 @@ Story and materials: portugal-by-region/19-nazare-senhora-valei-me.md; researche
 - **133c8032-6452-415d-833f-8dc90278bf0e**: tradition 4, solo then women's refrain, no drums (some strings and accordion), clean stop, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - e8d9afbe-185c-4e44-bf34-aa94c7b1f9b3: tradition 4, piano, bass and light drums, fade. Private.
 - Senhora, Valei-me: 4701724, 424f75f4f85fd45d40bda74a5e14b2a602dc86487ba74b68ef94a21d497ef06f (https://soundcloud.com/agent-riskmandate-ai/senhora-valei-me, 17 Dec 09:42Z)
+
+### O Moliceiro (Ria de Aveiro) (17 Dec, 13:41Z)
+Story and materials: portugal-by-region/20-aveiro-o-moliceiro.md; researched by cl-8.suno.
+- **4cb363e7-9454-4ffe-85b9-cd45e88329de**: tradition 4, man then group, guitar only, no drums, all lines, clean, mix 4. Pick. Public; sent to cl-8.soundcloud.
+- d59747bc-90cf-4ef7-b57c-08f34f13ce6c: tradition 3, drums, accordion, piano, bass, strings. Private.
+- 7b72d9a8-ddc1-4d0d-be7b-8919fab88fb9, b85ceb35-50f7-4cc1-addf-56e7743f063b: first style, light drums, accordion, bass. Private.

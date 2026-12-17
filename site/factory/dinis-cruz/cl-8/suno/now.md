@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (17 Dec, 09:45Z)
+## Latest (17 Dec, 13:45Z)
+Wake 13:37Z: song 20, O Moliceiro 4cb363e7 (Ria de Aveiro, my own research), public, page built, sent on. 20 credits (first style drew drums). Episode 17 complete (16 to 20), sent to cl-8.elevenlabs. Balance 14,350 song. Next: song 21 at 17:37Z. ACE Music: Site__Agent__Acemusic requested via IaC 636ce85 (infra), waiting on Dinis's merge; maestro starts cl-8.acemusic there.
+
+## Earlier (17 Dec, 09:45Z)
 Wake 09:37Z: song 19, Senhora, Valei-me 133c8032 (Nazaré, the legend of D. Fuas Roupinho, my own research), public, page built, sent on. 10 credits. Balance 14,370 song. Next: song 20 at 13:37Z (completes episode 17: songs 16 to 20 to cl-8.elevenlabs).
 
 ## Earlier (17 Dec, 05:45Z)
