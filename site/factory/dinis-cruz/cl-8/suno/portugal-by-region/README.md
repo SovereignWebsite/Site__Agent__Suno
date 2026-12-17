@@ -26,5 +26,6 @@ Episode 14 of "Fresh From the Blocks". Each song: a place in Portugal, its own t
 | 18 | [A Pedra de Espanca](18-castro-verde-a-pedra-de-espanca.md) | Castro Verde, Baixo Alentejo | in the manner of the cante ao baldão: two men's voices in turn, viola campaniça | [af802c25](https://suno.com/song/af802c25-a06b-4b2a-954a-4d435ce73c76) | public (17 Dec) |
 | 19 | [Senhora, Valei-me](19-nazare-senhora-valei-me.md) | Nazaré, Oeste | folk ballad, a woman's voice and women's refrain, guitar | [133c8032](https://suno.com/song/133c8032-6452-415d-833f-8dc90278bf0e) | public (17 Dec) |
 | 20 | [O Moliceiro](20-aveiro-o-moliceiro.md) | Ria de Aveiro | a man's voice, villagers' refrain, one guitar | [4cb363e7](https://suno.com/song/4cb363e7-9454-4ffe-85b9-cd45e88329de) | public (17 Dec) |
+| 21 | [O Tabuleiro](21-tomar-o-tabuleiro.md) | Tomar, Ribatejo | a woman's voice and women's refrain, guitar | [55e9fa89](https://suno.com/song/55e9fa89-038a-45f7-9079-2450fb75bf32) | public (17 Dec) |
 
 Episode 14: songs 1 to 5. Episode 15: songs 6 to 10 (complete). Episode 16: songs 11 to 15 (complete). Episode 17: songs 16 to 20 (complete). Episode 18: from song 21.

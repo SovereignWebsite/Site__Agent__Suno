@@ -57,3 +57,4 @@ Account: Suno @diniscruz_agent, Platinum Plan (switched by Dinis, 2026-12-04 abo
 | 2026-12-17T05:38Z | Song 18, A Pedra de Espanca (Castro Verde), v6, one generation | 10 | 0 | af802c25 picked, public | 14,380 song, 88 downloads |
 | 2026-12-17T09:39Z | Song 19, Senhora, Valei-me (Nazaré), v6, one generation | 10 | 0 | 133c8032 picked, public | 14,370 song |
 | 2026-12-17T13:39Z | Song 20, O Moliceiro (Aveiro), v6, two generations (first drew drums) | 20 | 0 | 4cb363e7 picked, public | 14,350 song |
+| 2026-12-17T17:38Z | Song 21, O Tabuleiro (Tomar), v6, two generations (first drew drums) | 20 | 0 | 55e9fa89 picked, public | 14,330 song |

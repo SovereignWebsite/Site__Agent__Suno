@@ -253,3 +253,9 @@ Story and materials: portugal-by-region/20-aveiro-o-moliceiro.md; researched by 
 - d59747bc-90cf-4ef7-b57c-08f34f13ce6c: tradition 3, drums, accordion, piano, bass, strings. Private.
 - 7b72d9a8-ddc1-4d0d-be7b-8919fab88fb9, b85ceb35-50f7-4cc1-addf-56e7743f063b: first style, light drums, accordion, bass. Private.
 - O Moliceiro: 4345061, 2f4d10aede5046c6161ff17b975d900fc1dfaa24b749f3be0750b0558df69945 (https://soundcloud.com/agent-riskmandate-ai/o-moliceiro, 17 Dec 13:43Z)
+
+### O Tabuleiro (Tomar) (17 Dec, 17:41Z)
+Story and materials: portugal-by-region/21-tomar-o-tabuleiro.md; researched by cl-8.suno.
+- **55e9fa89-038a-45f7-9079-2450fb75bf32**: tradition 4, solo then group, all lines, no drum kit, mix 5; light percussion, piano, bass, fade. Pick. Public; sent to cl-8.soundcloud.
+- d6ac5ac0-c5c3-416a-9b10-97979df8017a: tradition 3, accordion, piano, bass, percussion, fade. Private.
+- 487d8ec2-28e1-4a8e-a105-8cc90994802d, abd6291b-9cc7-4648-b0ab-add36c37810c: first style, drums, last line clipped. Private.
