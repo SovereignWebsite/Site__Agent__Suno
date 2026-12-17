@@ -54,3 +54,4 @@ Account: Suno @diniscruz_agent, Platinum Plan (switched by Dinis, 2026-12-04 abo
 | 2026-12-17T02:52Z | Test 8 at Dinis's word: Bach Cello Suite No. 1 Prelude, Mutopia public-domain score (Schirmer 1916, typeset by Andreas Scherer), MIDI unchanged (7fd4f2ed), Portuguese guitar over bossa nova, v6.1 | 0 | 0 | e855f44f, 944df013: "the song did not pass the copyright check on its MIDI score" (uncharged) | Stopped |
 | 2026-12-17 03:22Z | ACE Music (not Suno) | Rondo à Portuguesa, 2 versions (Dinis) | 4 ACE credits | Suno balance unchanged |
 | 2026-12-17 03:40Z | ACE Music (not Suno) | A Vingança da Rainha, full No. 14, 2 versions (Dinis) | 4 ACE credits | Suno balance unchanged |
+| 2026-12-17T05:38Z | Song 18, A Pedra de Espanca (Castro Verde), v6, one generation | 10 | 0 | af802c25 picked, public | 14,380 song, 88 downloads |

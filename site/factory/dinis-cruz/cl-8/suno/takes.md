@@ -234,3 +234,8 @@ Story and materials: portugal-by-region/17-povoa-de-varzim-a-marca-do-pai.md; pl
 - **15cfe469-518a-443b-ae33-7b0fcdbdea20**: tradition 4, no drums or accordion, all verses, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - afb60478-ab66-4842-b299-9d706e7226fb: tradition 4, verse count off, faded end. Private.
 - A Marca do Pai: 4579432, c8fdb12666bdd6f811777fa3b0f13663156f121371cb510919b364a91903c416 (https://soundcloud.com/agent-riskmandate-ai/a-marca-do-pai, 17 Dec 01:41Z)
+
+### A Pedra de Espanca (Castro Verde) (17 Dec, 05:40Z)
+Story and materials: portugal-by-region/18-castro-verde-a-pedra-de-espanca.md; place prepared by cl-8.services.regions.
+- **af802c25-a06b-4b2a-954a-4d435ce73c76**: tradition 4, two voices in turn, quiet viola throughout, all lines, clean end, mix 4. Pick. Public; sent to cl-8.soundcloud.
+- d3a93d82-b2b6-426e-bd5a-ec68041741f8: tradition 3, sounded like a group, not two singers. Private.
