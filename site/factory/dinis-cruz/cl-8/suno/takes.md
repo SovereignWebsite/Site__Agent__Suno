@@ -233,3 +233,4 @@ Story and materials: portugal-by-region/16-almourol-a-lenda-de-d-ramiro.md; plac
 Story and materials: portugal-by-region/17-povoa-de-varzim-a-marca-do-pai.md; place prepared by cl-8.services.regions.
 - **15cfe469-518a-443b-ae33-7b0fcdbdea20**: tradition 4, no drums or accordion, all verses, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - afb60478-ab66-4842-b299-9d706e7226fb: tradition 4, verse count off, faded end. Private.
+- A Marca do Pai: 4579432, c8fdb12666bdd6f811777fa3b0f13663156f121371cb510919b364a91903c416 (https://soundcloud.com/agent-riskmandate-ai/a-marca-do-pai, 17 Dec 01:41Z)
