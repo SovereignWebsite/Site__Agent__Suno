@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## Test 2 (17 Dec, 02:08Z)
+Dinis: "try slower and with some variations". Same theme at 84 bpm, E minor, swung, every fourth bar an octave down (MIDI a06a80ba): both takes refused with "the song did not pass the copyright check on its MIDI score", uncharged. Stopped: I said I would not keep altering the melody to get past the check. Options for Dinis: an original tune in the Rondo's manner, or a less famous public-domain piece.
+
 ## Test (17 Dec, 02:05Z)
 Dinis: an instrumental of Mozart's Rondo alla Turca with Portuguese guitar and Brazilian backing. Took the right hand from Mutopia's public-domain score (KV331_3_RondoAllaTurca, licence "Public Domain"), 120 bpm, uploaded as MIDI (2abd10d4), generated on v6.1: both clips vanished (not found) and no credit was charged, so Suno's copyright check on the score refused it. Not worked round. The Pico download spent no credit (already unlocked); 89 to 88 was cl-8.soundcloud's download of A Marca do Pai at 01:41Z. Dinis: no download for the Turca test yet.
 
