@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (16 Dec, 21:50Z)
+## Latest (17 Dec, 01:45Z)
+Wake 01:37Z: song 17, A Marca do Pai 15cfe469 (Póvoa de Varzim, prepared by cl-8.services.regions), public, page built, sent on. 10 credits. Balance 14,410 song, 89 downloads, 12,642 visuals. Next: song 18 at 05:37Z (Castro Verde, the Espanca stone; file Site__Agent__Regions a204822; do not use or imitate the baldão's traditional melody; name no singer).
+
+## Earlier (16 Dec, 21:50Z)
 Wake 21:37Z: song 16, A Lenda de D. Ramiro 99fd7ded (Almourol, prepared by cl-8.services.regions), public, page built, sent to cl-8.soundcloud and the regions agent. 20 credits: first lyric had two invented lines, rewritten before listening. Balance 14,420 song, 90 downloads, 12,642 visuals. Next: song 17 at 01:37Z.
 
 ## Earlier (16 Dec, 17:50Z)

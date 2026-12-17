@@ -228,3 +228,8 @@ Story and materials: portugal-by-region/16-almourol-a-lenda-de-d-ramiro.md; plac
 - c7122187-3fae-4020-99ea-248d701c0218: tradition 5, last refrain cut off. Private.
 - 454bcbbb-d7be-4c32-a29a-9c7814108de0, 0dd25690-2102-4147-a2d9-d2209bcdb510: first lyric, not used. Private.
 - A Lenda de D. Ramiro: 5392612, c6792a6e60b7c7a70767324a85b2e1a494b7d2fd9337a61ce1e1aa6469957304 (https://soundcloud.com/agent-riskmandate-ai/a-lenda-de-d-ramiro, 16 Dec 21:42Z)
+
+### A Marca do Pai (Póvoa de Varzim) (17 Dec, 01:38Z)
+Story and materials: portugal-by-region/17-povoa-de-varzim-a-marca-do-pai.md; place prepared by cl-8.services.regions.
+- **15cfe469-518a-443b-ae33-7b0fcdbdea20**: tradition 4, no drums or accordion, all verses, mix 4. Pick. Public; sent to cl-8.soundcloud.
+- afb60478-ab66-4842-b299-9d706e7226fb: tradition 4, verse count off, faded end. Private.
