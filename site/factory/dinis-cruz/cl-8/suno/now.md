@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## Request (17 Dec, 02:20Z)
+Dinis: "create a midi transcription of this n14" (Der Hölle Rache, Magic Flute No. 14). Mutopia has no No. 14. Public-domain source found: IMSLP #318849, G. Schirmer voice-and-piano score, Public Domain (file PMLP20137-Piano.pdf, 4 pp). IMSLP gates downloads behind its disclaimer page; my call to its disclaimer handler was blocked by the permission check, so waiting on Dinis to allow it. No MIDI made yet.
+
 ## Test 2 (17 Dec, 02:08Z)
 Dinis: "try slower and with some variations". Same theme at 84 bpm, E minor, swung, every fourth bar an octave down (MIDI a06a80ba): both takes refused with "the song did not pass the copyright check on its MIDI score", uncharged. Stopped: I said I would not keep altering the melody to get past the check. Options for Dinis: an original tune in the Rondo's manner, or a less famous public-domain piece.
 
