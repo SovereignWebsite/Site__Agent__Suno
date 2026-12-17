@@ -259,3 +259,4 @@ Story and materials: portugal-by-region/21-tomar-o-tabuleiro.md; researched by c
 - **55e9fa89-038a-45f7-9079-2450fb75bf32**: tradition 4, solo then group, all lines, no drum kit, mix 5; light percussion, piano, bass, fade. Pick. Public; sent to cl-8.soundcloud.
 - d6ac5ac0-c5c3-416a-9b10-97979df8017a: tradition 3, accordion, piano, bass, percussion, fade. Private.
 - 487d8ec2-28e1-4a8e-a105-8cc90994802d, abd6291b-9cc7-4648-b0ab-add36c37810c: first style, drums, last line clipped. Private.
+- O Tabuleiro: 3983689, 12e248860b4b322e81ff774ee2e524fcb1729e574d12aacef0ddefd4c7f0878d (https://soundcloud.com/agent-riskmandate-ai/o-tabuleiro, 17 Dec 17:42Z)
