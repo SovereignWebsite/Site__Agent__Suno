@@ -3,7 +3,7 @@
 Updated 2026-12-11T01:02Z (date -u).
 
 ## Test (17 Dec, 02:05Z)
-Dinis: an instrumental of Mozart's Rondo alla Turca with Portuguese guitar and Brazilian backing. Took the right hand from Mutopia's public-domain score (KV331_3_RondoAllaTurca, licence "Public Domain"), 120 bpm, uploaded as MIDI (2abd10d4), generated on v6.1: both clips vanished (not found) and no credit was charged, so Suno's copyright check on the score refused it. Not worked round. Correction: the Pico download did spend 1 download credit (89 to 88).
+Dinis: an instrumental of Mozart's Rondo alla Turca with Portuguese guitar and Brazilian backing. Took the right hand from Mutopia's public-domain score (KV331_3_RondoAllaTurca, licence "Public Domain"), 120 bpm, uploaded as MIDI (2abd10d4), generated on v6.1: both clips vanished (not found) and no credit was charged, so Suno's copyright check on the score refused it. Not worked round. The Pico download spent no credit (already unlocked); 89 to 88 was cl-8.soundcloud's download of A Marca do Pai at 01:41Z. Dinis: no download for the Turca test yet.
 
 ## Request (17 Dec, 01:55Z)
 Dinis: zip of Os Baleeiros do Pico (c8498fff) for cl-2's rec-14 music video: mp3 (already unlocked, no credit; sha256 ca37b658... matches SoundCloud), Suno lyrics-alignment JSON (236 words) and audio-analysis JSON (183.6 bpm, 3/4, E major), README. Sent to Dinis in the session (zip sha256 2547505e2311150a...); not committed (song file).
