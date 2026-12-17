@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## ACE Music 2 (17 Dec, 03:45Z)
+Full Der Hölle Rache (99 bars) as an instrumental: a9b7aabpb9zt and nu2bx5c2cygy, 4 ACE credits.
+
 ## ACE Music (17 Dec, 03:25Z)
 ACE Music connector live (Free plan). Rondo à Portuguesa from the Mutopia score: two versions, 140 s gcuirh6qy9pe and 113 s satygiqi3r8a, 4 ACE credits, no block. Not listened (download needs a paid plan). Terms not yet read; nothing published from ACE.
 
