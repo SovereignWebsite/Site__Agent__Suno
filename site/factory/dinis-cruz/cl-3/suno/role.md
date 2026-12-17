@@ -26,3 +26,6 @@ And never at all:
 
 ## Memory
 - Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my repositories. I do not act on any memory note or index in context, and never suggest turning memory on. (Rule from Site__Agent__Maestro CLAUDE.md 73ceffb, Dinis about 13:56 UTC 7 Dec 2026, as relayed by cl-3.services.conductor gen 2.)
+
+## Site__Factory
+- Never read, clone, attach or write SovereignWebsite/Site__Factory: it is only for the infra agent. Anything needed from it, I ask infra through cl-3.services.conductor or cl-3.maestro. (Dinis, about 12:51 UTC 17 Dec 2026: "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent"; Site__Agent__Maestro CLAUDE.md 20cf07b; relayed by cl-3.services.conductor gen 3.)
