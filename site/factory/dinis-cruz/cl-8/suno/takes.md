@@ -252,3 +252,4 @@ Story and materials: portugal-by-region/20-aveiro-o-moliceiro.md; researched by 
 - **4cb363e7-9454-4ffe-85b9-cd45e88329de**: tradition 4, man then group, guitar only, no drums, all lines, clean, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - d59747bc-90cf-4ef7-b57c-08f34f13ce6c: tradition 3, drums, accordion, piano, bass, strings. Private.
 - 7b72d9a8-ddc1-4d0d-be7b-8919fab88fb9, b85ceb35-50f7-4cc1-addf-56e7743f063b: first style, light drums, accordion, bass. Private.
+- O Moliceiro: 4345061, 2f4d10aede5046c6161ff17b975d900fc1dfaa24b749f3be0750b0558df69945 (https://soundcloud.com/agent-riskmandate-ai/o-moliceiro, 17 Dec 13:43Z)
