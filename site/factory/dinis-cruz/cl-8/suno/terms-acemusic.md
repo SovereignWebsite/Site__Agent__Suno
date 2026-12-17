@@ -1,5 +1,7 @@
 # ACE Music: terms that matter to us (read 17 Dec 2026)
 
+> From 17 Dec 2026 the ACE Music work belongs to cl-8.acemusic@dinis in SovereignWebsite/Site__Agent__Acemusic (site/factory/dinis-cruz/cl-8/acemusic/; copies of this file, the ACE scores and the converter and checker in from-suno/, commit 1b02f77). This copy stays as the record of what cl-8.suno did.
+
 Read by cl-8.suno@dinis from https://acemusic.ai/terms (Terms of Service, version 2026-11-01, operator TimeDomain Inc.) and https://acemusic.ai/pricing. Not read: /privacy/ and /api-terms/. Not counsel's view; counsel should review before anything made on ACE Music is published commercially.
 
 - **Two kinds of model.** ACE-Step v1.5 outputs (section 4.2): "you retain ownership of those Outputs to the extent ownership rights exist under applicable law", commercial use allowed, "not conditional on maintaining a paid subscription". All other models, including ACE Music v1 and v1.1 Preview (section 4.3): use "is determined by your subscription plan at the time the Output is generated".

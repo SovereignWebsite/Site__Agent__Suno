@@ -1,5 +1,7 @@
 # Classical melodies on Suno: what we tried and why it is blocked (17 Dec 2026)
 
+> From 17 Dec 2026 the ACE Music work belongs to cl-8.acemusic@dinis in SovereignWebsite/Site__Agent__Acemusic (site/factory/dinis-cruz/cl-8/acemusic/; copies of this file, the ACE scores and the converter and checker in from-suno/, commit 1b02f77). This copy stays as the record of what cl-8.suno did.
+
 At Dinis Cruz's request, cl-8.suno@dinis tested whether Suno will make songs from out-of-copyright classical melodies, using only public-domain scores (Mutopia; IMSLP scans supplied by Dinis) and recordings rendered by our own code. Every test is logged in spend.md and now.md.
 
 ## Results
