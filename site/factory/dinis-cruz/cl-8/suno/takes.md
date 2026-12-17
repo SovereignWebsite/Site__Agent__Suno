@@ -240,3 +240,8 @@ Story and materials: portugal-by-region/18-castro-verde-a-pedra-de-espanca.md; p
 - **af802c25-a06b-4b2a-954a-4d435ce73c76**: tradition 4, two voices in turn, quiet viola throughout, all lines, clean end, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - d3a93d82-b2b6-426e-bd5a-ec68041741f8: tradition 3, sounded like a group, not two singers. Private.
 - A Pedra de Espanca: 4305015, d0d611eb30c8c39b15c2367b3a4f5264fd71d7c1f882d39457b62ff5c34e13f1 (https://soundcloud.com/agent-riskmandate-ai/a-pedra-de-espanca, 17 Dec 05:42Z)
+
+### Senhora, Valei-me (Nazaré) (17 Dec, 09:40Z)
+Story and materials: portugal-by-region/19-nazare-senhora-valei-me.md; researched by cl-8.suno (regions paused, F-0038 cap).
+- **133c8032-6452-415d-833f-8dc90278bf0e**: tradition 4, solo then women's refrain, no drums (some strings and accordion), clean stop, mix 4. Pick. Public; sent to cl-8.soundcloud.
+- e8d9afbe-185c-4e44-bf34-aa94c7b1f9b3: tradition 4, piano, bass and light drums, fade. Private.

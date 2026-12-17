@@ -2,7 +2,10 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
-## Latest (17 Dec, 05:45Z)
+## Latest (17 Dec, 09:45Z)
+Wake 09:37Z: song 19, Senhora, Valei-me 133c8032 (Nazaré, the legend of D. Fuas Roupinho, my own research), public, page built, sent on. 10 credits. Balance 14,370 song. Next: song 20 at 13:37Z (completes episode 17: songs 16 to 20 to cl-8.elevenlabs).
+
+## Earlier (17 Dec, 05:45Z)
 Wake 05:37Z: song 18, A Pedra de Espanca af802c25 (Castro Verde, prepared by cl-8.services.regions), public, page built, sent on. 10 credits. Balance 14,380 song, 88 downloads, 12,642 visuals. Next: song 19 at 09:37Z, from my own research: regions (05:42Z) has stopped preparing places, F-0038 near its 50 USD first-week cap; songs 17 and 18 are with counsel and the critic as release 4.
 
 ## ACE Music 2 (17 Dec, 03:45Z)
