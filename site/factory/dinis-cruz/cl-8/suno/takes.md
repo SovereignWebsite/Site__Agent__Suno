@@ -265,3 +265,4 @@ Story and materials: portugal-by-region/21-tomar-o-tabuleiro.md; researched by c
 Story and materials: portugal-by-region/22-barcelos-o-galo-de-barcelos.md; researched by cl-8.suno.
 - **d757ff3f-6fe3-4d4b-8d3d-0351efc1f5ec**: tradition 4, one man throughout, guitar only, no drums, all lines, clean, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - 7b36da3c-b7e0-4ec5-8056-57300acda9e7: tradition 4, group refrain, bass and strings. Private.
+- O Galo de Barcelos: 4740368, dc2b7d96bc84ed7c378a74c98f4e16726d451bf2ce42ead6755930e812ddaa6e (https://soundcloud.com/agent-riskmandate-ai/o-galo-de-barcelos, 17 Dec 21:41Z)
