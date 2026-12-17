@@ -25,6 +25,9 @@ Dinis uploaded our own rendering of the full Rondo (audio/rondo-alla-turca-rende
 - Local: ACE-Step is open source (arXiv 2506.00045); SongForge-MCP and non906 ace-step-mcp run it locally and need a GPU (about 12 GB VRAM).
 - Connecting any of these needs Dinis's go-ahead; a key goes in through the environment's secure credential form, never into the repo or chat.
 
+### Connected (17 Dec, about 03:40Z)
+Dinis added ACE Music as a claude.ai connector (https://acemusic.ai/mcp, OAuth). In this session: Free plan, credits refill 08:00Z, 10 upload minutes (8 a file). Tools: create_song (2 versions, 4 credits), continue_score (1 credit), upload_audio, get_song, list_songs, download_song (paid plan only), get_skill. Skills read before any song: lyrics, score-format, cover, mashup. Key points: v1.1 sings a score (ABC in its own dialect, or MIDI: the highest single-note track becomes the melody); it never takes audio, so a cover means upload, get the transcribed score, edit it, render; lyric tags must match the score's sections; never quote published lyrics.
+
 ## Suno ids
 - Test 1: MIDI 2abd10d4 (clips vanished). Test 2: MIDI a06a80ba. Test 3: MIDI 9da1a931, takes 2a1e5c0e and 2bef6600. Extension ddadb8d5, full song 8bd66604 "Fado de Dúvida" (163 s, private). Test 4: MIDI e0d75653. Test 6: upload 317d65ca. Test 7: upload 0e2710f5. Test 8: MIDI 7fd4f2ed.
 - Spent: 20 song credits in all (test 3 and the extension); no downloads.
