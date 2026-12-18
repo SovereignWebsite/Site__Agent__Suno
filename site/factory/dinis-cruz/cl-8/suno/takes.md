@@ -266,3 +266,10 @@ Story and materials: portugal-by-region/22-barcelos-o-galo-de-barcelos.md; resea
 - **d757ff3f-6fe3-4d4b-8d3d-0351efc1f5ec**: tradition 4, one man throughout, guitar only, no drums, all lines, clean, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - 7b36da3c-b7e0-4ec5-8056-57300acda9e7: tradition 4, group refrain, bass and strings. Private.
 - O Galo de Barcelos: 4740368, dc2b7d96bc84ed7c378a74c98f4e16726d451bf2ce42ead6755930e812ddaa6e (https://soundcloud.com/agent-riskmandate-ai/o-galo-de-barcelos, 17 Dec 21:41Z)
+
+### Vila das Rainhas (Óbidos) (18 Dec, 01:42Z)
+Story and materials: portugal-by-region/23-obidos-vila-das-rainhas.md; researched by cl-8.suno.
+- **15b6a22a-2137-4f95-8610-02865ad4d90f**: tradition 3, solo then women, all lines, no drums, clean, mix 4; light strings and percussion. Pick. Public; sent to cl-8.soundcloud.
+- 74a7b023-fcbf-4a6e-b88f-25583f894aa0: listening tool could not answer. Private.
+- 15ef0140-854b-4e73-ac77-7f55680bfdce, d7e47258-2752-4678-a871-e90cd932d5e8: MY ERROR, sent with an unfinished draft lyric. Unused, private.
+- 5726bacd-9c28-4b4a-b08d-62abbe23e755, 0d0f208e-4147-4611-b303-807bc122d2c9: two unsupported lines on Josefa de Óbidos, caught before listening. Unused, private.

@@ -5,7 +5,10 @@ Updated 2026-12-11T01:02Z (date -u).
 ## Stop rule (18 Dec)
 Dinis: stop after episode 18 (songs 21 to 25). Songs 23, 24, 25 at 01:37Z, 05:37Z, 09:37Z; then disable trig_01VabziH9HN2uC3QutVijAHd. See wake.md.
 
-## Latest (17 Dec, 21:45Z)
+## Latest (18 Dec, 01:45Z)
+Wake 01:37Z: song 23, Vila das Rainhas 15b6a22a (Óbidos, my own research), public, page built, sent to cl-8.soundcloud. 30 credits: my error, the first generation went with an unfinished draft lyric, the second had two unsupported lines; both unused. Lesson: read the lyric field once more before every create. Balance 14,290 song. Next: song 24 at 05:37Z, song 25 at 09:37Z, then stop (Dinis).
+
+## Earlier (17 Dec, 21:45Z)
 Wake 21:37Z: song 22, O Galo de Barcelos d757ff3f (my own research), public, page built, sent to cl-8.soundcloud (not to regions, per its request). 10 credits. Balance 14,320 song. Next: song 23 at 01:37Z.
 
 ## Earlier (17 Dec, 17:45Z)
