@@ -273,3 +273,4 @@ Story and materials: portugal-by-region/23-obidos-vila-das-rainhas.md; researche
 - 74a7b023-fcbf-4a6e-b88f-25583f894aa0: listening tool could not answer. Private.
 - 15ef0140-854b-4e73-ac77-7f55680bfdce, d7e47258-2752-4678-a871-e90cd932d5e8: MY ERROR, sent with an unfinished draft lyric. Unused, private.
 - 5726bacd-9c28-4b4a-b08d-62abbe23e755, 0d0f208e-4147-4611-b303-807bc122d2c9: two unsupported lines on Josefa de Óbidos, caught before listening. Unused, private.
+- Vila das Rainhas: 4697058, a665a68dbab9e141c195eb6d00cebd782b0878a030f62a23d3cfc867faf4fb5e (https://soundcloud.com/agent-riskmandate-ai/vila-das-rainhas, 18 Dec 01:43Z)
