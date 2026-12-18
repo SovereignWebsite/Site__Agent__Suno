@@ -285,3 +285,4 @@ Story and materials: portugal-by-region/24-guimaraes-aqui-nasceu-portugal.md; re
 Story and materials: portugal-by-region/25-braga-bom-jesus-do-monte.md; researched by cl-8.suno.
 - **ee31e502-0e9f-4861-b7ac-8b215d651512**: tradition 4, one man, guitar only, no drums, all lines, clean, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - 387253ac-68cf-4d63-a4a2-87dec6335a18: tradition 4, group refrain, accordion and bass. Private.
+- Bom Jesus do Monte: 5233262, d020dc48165744bd773650496d56cd9a6c75444efb12848baa61724cbaae1c82 (https://soundcloud.com/agent-riskmandate-ai/bom-jesus-do-monte, 18 Dec 09:43Z)
