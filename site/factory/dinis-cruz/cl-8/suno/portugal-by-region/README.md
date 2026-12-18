@@ -29,5 +29,6 @@ Episode 14 of "Fresh From the Blocks". Each song: a place in Portugal, its own t
 | 21 | [O Tabuleiro](21-tomar-o-tabuleiro.md) | Tomar, Ribatejo | a woman's voice and women's refrain, guitar | [55e9fa89](https://suno.com/song/55e9fa89-038a-45f7-9079-2450fb75bf32) | public (17 Dec) |
 | 22 | [O Galo de Barcelos](22-barcelos-o-galo-de-barcelos.md) | Barcelos, Minho | a man telling the legend over one guitar | [d757ff3f](https://suno.com/song/d757ff3f-6fe3-4d4b-8d3d-0351efc1f5ec) | public (17 Dec) |
 | 23 | [Vila das Rainhas](23-obidos-vila-das-rainhas.md) | Óbidos, Oeste | a woman's voice and women's refrain, guitar | [15b6a22a](https://suno.com/song/15b6a22a-2137-4f95-8610-02865ad4d90f) | public (18 Dec) |
+| 24 | [Aqui Nasceu Portugal](24-guimaraes-aqui-nasceu-portugal.md) | Guimarães, Minho | a man's voice over a guitar | [180479df](https://suno.com/song/180479df-9644-4133-ab15-faf233618f81) | public (18 Dec) |
 
 Episode 14: songs 1 to 5. Episode 15: songs 6 to 10 (complete). Episode 16: songs 11 to 15 (complete). Episode 17: songs 16 to 20 (complete). Episode 18: from song 21.

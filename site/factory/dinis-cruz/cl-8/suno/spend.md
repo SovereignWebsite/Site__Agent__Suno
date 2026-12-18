@@ -60,3 +60,4 @@ Account: Suno @diniscruz_agent, Platinum Plan (switched by Dinis, 2026-12-04 abo
 | 2026-12-17T17:38Z | Song 21, O Tabuleiro (Tomar), v6, two generations (first drew drums) | 20 | 0 | 55e9fa89 picked, public | 14,330 song |
 | 2026-12-17T21:38Z | Song 22, O Galo de Barcelos (Barcelos), v6, one generation | 10 | 0 | d757ff3f picked, public | 14,320 song |
 | 2026-12-18T01:39Z | Song 23, Vila das Rainhas (Óbidos), v6, three generations (draft lyric sent by mistake; unsupported lines) | 30 | 0 | 15b6a22a picked, public | 14,290 song |
+| 2026-12-18T05:39Z | Song 24, Aqui Nasceu Portugal (Guimarães), v6, one generation | 10 | 0 | 180479df picked, public | 14,280 song |

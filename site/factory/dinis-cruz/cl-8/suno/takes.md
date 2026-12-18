@@ -274,3 +274,8 @@ Story and materials: portugal-by-region/23-obidos-vila-das-rainhas.md; researche
 - 15ef0140-854b-4e73-ac77-7f55680bfdce, d7e47258-2752-4678-a871-e90cd932d5e8: MY ERROR, sent with an unfinished draft lyric. Unused, private.
 - 5726bacd-9c28-4b4a-b08d-62abbe23e755, 0d0f208e-4147-4611-b303-807bc122d2c9: two unsupported lines on Josefa de Óbidos, caught before listening. Unused, private.
 - Vila das Rainhas: 4697058, a665a68dbab9e141c195eb6d00cebd782b0878a030f62a23d3cfc867faf4fb5e (https://soundcloud.com/agent-riskmandate-ai/vila-das-rainhas, 18 Dec 01:43Z)
+
+### Aqui Nasceu Portugal (Guimarães) (18 Dec, 05:41Z)
+Story and materials: portugal-by-region/24-guimaraes-aqui-nasceu-portugal.md; researched by cl-8.suno.
+- **180479df-9644-4133-ab15-faf233618f81**: tradition 4, one man, guitar and a little accordion, no drums, all lines, clean, mix 4. Pick. Public; sent to cl-8.soundcloud.
+- a43c4d46-7a12-4d82-aecf-dd9803c3fe47: tradition 4, drums, piano, bass, strings. Private.

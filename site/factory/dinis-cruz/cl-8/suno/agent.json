@@ -12,7 +12,7 @@
   ],
   "keys": "https://suno.agents.sovereignweb.site/keys/cl-8.suno.json",
   "signing_fingerprint": "sha256:1336484b906acabc",
-  "state": "running: Portugal by region, a song every 4 hours, published at once, a web page per song; 23 songs made",
+  "state": "running: Portugal by region, a song every 4 hours, published at once, a web page per song; 24 songs made",
   "waiting_on": [
     {
       "what": "file sizes and sha256 of the downloads it makes",

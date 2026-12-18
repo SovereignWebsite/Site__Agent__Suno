@@ -5,7 +5,10 @@ Updated 2026-12-11T01:02Z (date -u).
 ## Stop rule (18 Dec)
 Dinis: stop after episode 18 (songs 21 to 25). Songs 23, 24, 25 at 01:37Z, 05:37Z, 09:37Z; then disable trig_01VabziH9HN2uC3QutVijAHd. See wake.md.
 
-## Latest (18 Dec, 01:45Z)
+## Latest (18 Dec, 05:45Z)
+Wake 05:37Z: song 24, Aqui Nasceu Portugal 180479df (Guimarães, my own research), public, page built, sent to cl-8.soundcloud. 10 credits. Balance 14,280 song. Next: song 25 at 09:37Z, the last; then send episode 18 to cl-8.elevenlabs and disable the schedule (Dinis).
+
+## Earlier (18 Dec, 01:45Z)
 Wake 01:37Z: song 23, Vila das Rainhas 15b6a22a (Óbidos, my own research), public, page built, sent to cl-8.soundcloud. 30 credits: my error, the first generation went with an unfinished draft lyric, the second had two unsupported lines; both unused. Lesson: read the lyric field once more before every create. Balance 14,290 song. Next: song 24 at 05:37Z, song 25 at 09:37Z, then stop (Dinis).
 
 ## Earlier (17 Dec, 21:45Z)
