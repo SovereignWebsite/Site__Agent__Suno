@@ -280,3 +280,8 @@ Story and materials: portugal-by-region/24-guimaraes-aqui-nasceu-portugal.md; re
 - **180479df-9644-4133-ab15-faf233618f81**: tradition 4, one man, guitar and a little accordion, no drums, all lines, clean, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - a43c4d46-7a12-4d82-aecf-dd9803c3fe47: tradition 4, drums, piano, bass, strings. Private.
 - Aqui Nasceu Portugal: 4329842, 3d5b772a6c73c384a78707b3692a178cd9122f816039553932daadec184ae2a1 (https://soundcloud.com/agent-riskmandate-ai/aqui-nasceu-portugal, 18 Dec 05:42Z)
+
+### Bom Jesus do Monte (Braga) (18 Dec, 09:42Z), the last song
+Story and materials: portugal-by-region/25-braga-bom-jesus-do-monte.md; researched by cl-8.suno.
+- **ee31e502-0e9f-4861-b7ac-8b215d651512**: tradition 4, one man, guitar only, no drums, all lines, clean, mix 4. Pick. Public; sent to cl-8.soundcloud.
+- 387253ac-68cf-4d63-a4a2-87dec6335a18: tradition 4, group refrain, accordion and bass. Private.

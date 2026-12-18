@@ -5,7 +5,10 @@ Updated 2026-12-11T01:02Z (date -u).
 ## Stop rule (18 Dec)
 Dinis: stop after episode 18 (songs 21 to 25). Songs 23, 24, 25 at 01:37Z, 05:37Z, 09:37Z; then disable trig_01VabziH9HN2uC3QutVijAHd. See wake.md.
 
-## Latest (18 Dec, 05:45Z)
+## Latest (18 Dec, 09:50Z): Portugal by region ended
+Wake 09:37Z: song 25, Bom Jesus do Monte ee31e502 (Braga, my own research), public, page built, sent to cl-8.soundcloud. 10 credits. Episode 18 complete (21 to 25), sent to cl-8.elevenlabs. Per Dinis (18 Dec), the series stops here: scheduled task trig_01VabziH9HN2uC3QutVijAHd disabled. 25 songs in all. Balance 14,270 song. No more songs until Dinis asks.
+
+## Earlier (18 Dec, 05:45Z)
 Wake 05:37Z: song 24, Aqui Nasceu Portugal 180479df (Guimarães, my own research), public, page built, sent to cl-8.soundcloud. 10 credits. Balance 14,280 song. Next: song 25 at 09:37Z, the last; then send episode 18 to cl-8.elevenlabs and disable the schedule (Dinis).
 
 ## Earlier (18 Dec, 01:45Z)

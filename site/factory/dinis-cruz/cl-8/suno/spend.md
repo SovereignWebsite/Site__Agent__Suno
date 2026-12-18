@@ -61,3 +61,4 @@ Account: Suno @diniscruz_agent, Platinum Plan (switched by Dinis, 2026-12-04 abo
 | 2026-12-17T21:38Z | Song 22, O Galo de Barcelos (Barcelos), v6, one generation | 10 | 0 | d757ff3f picked, public | 14,320 song |
 | 2026-12-18T01:39Z | Song 23, Vila das Rainhas (Óbidos), v6, three generations (draft lyric sent by mistake; unsupported lines) | 30 | 0 | 15b6a22a picked, public | 14,290 song |
 | 2026-12-18T05:39Z | Song 24, Aqui Nasceu Portugal (Guimarães), v6, one generation | 10 | 0 | 180479df picked, public | 14,280 song |
+| 2026-12-18T09:39Z | Song 25, Bom Jesus do Monte (Braga), v6, one generation; the last | 10 | 0 | ee31e502 picked, public | 14,270 song |
