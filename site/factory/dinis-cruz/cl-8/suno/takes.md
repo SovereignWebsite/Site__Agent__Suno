@@ -279,3 +279,4 @@ Story and materials: portugal-by-region/23-obidos-vila-das-rainhas.md; researche
 Story and materials: portugal-by-region/24-guimaraes-aqui-nasceu-portugal.md; researched by cl-8.suno.
 - **180479df-9644-4133-ab15-faf233618f81**: tradition 4, one man, guitar and a little accordion, no drums, all lines, clean, mix 4. Pick. Public; sent to cl-8.soundcloud.
 - a43c4d46-7a12-4d82-aecf-dd9803c3fe47: tradition 4, drums, piano, bass, strings. Private.
+- Aqui Nasceu Portugal: 4329842, 3d5b772a6c73c384a78707b3692a178cd9122f816039553932daadec184ae2a1 (https://soundcloud.com/agent-riskmandate-ai/aqui-nasceu-portugal, 18 Dec 05:42Z)
