@@ -23,3 +23,6 @@ Dinis, 12 Dec: "very important to also capture the story of these songs and the 
 
 ## From 16 Dec (Dinis): a web page for every song
 "yes, build the pages and add one per song". After writing a song's story file and its README row, run `python3 site/factory/dinis-cruz/cl-8/suno/portugal-by-region/build-pages.py` from the repo root: it rebuilds every song page (NN-*.html) and the series index (index.html) from the .md files and adds SoundCloud links from the records in takes.md. Live at https://suno.agents.sovereignweb.site/factory/dinis-cruz/cl-8/suno/portugal-by-region/ (GitHub Pages, deployed on every push to dev). Notes in a .md addressed to "the publishing agent" need a public wording in build-pages.py (PUBLIC list), or the build stops and names them.
+
+## From 18 Dec (Dinis): stop after episode 18
+Dinis, this session, 18 Dec: "Ok, can you stop creating these when you finished episode 18". Episode 18 is songs 21 to 25. So: make songs 23 (01:37Z), 24 (05:37Z) and 25 (09:37Z) as usual; after song 25 is published, its page built and sent on, and episode 18 sent to cl-8.elevenlabs, disable the scheduled task trig_01VabziH9HN2uC3QutVijAHd (update_trigger enabled=false) and make no more Portugal by region songs until Dinis asks.

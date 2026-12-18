@@ -2,6 +2,9 @@
 
 Updated 2026-12-11T01:02Z (date -u).
 
+## Stop rule (18 Dec)
+Dinis: stop after episode 18 (songs 21 to 25). Songs 23, 24, 25 at 01:37Z, 05:37Z, 09:37Z; then disable trig_01VabziH9HN2uC3QutVijAHd. See wake.md.
+
 ## Latest (17 Dec, 21:45Z)
 Wake 21:37Z: song 22, O Galo de Barcelos d757ff3f (my own research), public, page built, sent to cl-8.soundcloud (not to regions, per its request). 10 credits. Balance 14,320 song. Next: song 23 at 01:37Z.
 
