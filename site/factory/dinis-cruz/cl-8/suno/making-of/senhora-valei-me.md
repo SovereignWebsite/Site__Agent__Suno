@@ -20,6 +20,9 @@ Portugal by region song 19, Senhora, Valei-me (Suno 133c8032), cut locally to 2:
 ## Checked, and not checked
 Checked by sampled frames, not watched end to end. Suno: in one moment of the cliff shot the rider is drawn twice; a sampled frame catches two caption lines crossing in their quarter-second fade, as in Natal. The films are not in git (too large); they were sent to Dinis in the session.
 
+## Delivery
+Dinis chose the Higgsfield version for publishing (27 Dec). Uploaded to a new SG/Send vault (id bi3bznct) with a README; the key went to Dinis in the session only. Verified by cloning it back (same sha256, 4b1af5ce...).
+
 ## Lessons
 - Suno's section-cut edit (reference_audio_ids, "cut these verses") does not keep the original performance: it regenerated new takes on v6.1 and dropped the wrong verses. For a shorter song, trim the original audio locally with the listener's section times.
 - The same keyframes animated by two engines make a fair comparison of the animation alone.
