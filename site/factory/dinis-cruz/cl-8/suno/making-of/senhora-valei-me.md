@@ -26,3 +26,7 @@ Dinis chose the Higgsfield version for publishing (27 Dec). Uploaded to a new SG
 ## Lessons
 - Suno's section-cut edit (reference_audio_ids, "cut these verses") does not keep the original performance: it regenerated new takes on v6.1 and dropped the wrong verses. For a shorter song, trim the original audio locally with the listener's section times.
 - The same keyframes animated by two engines make a fair comparison of the animation alone.
+
+## The second film: O Galo de Barcelos (27 Dec)
+Same method, Higgsfield animation only (Dinis chose it). Audio: song 22 cut to 2:28, fading after the second refrain (the roast rooster has just stood up). Sequence cmp_01a2b8f6-e2d3-7dba-80d6-94b6ac9bf813 for the keyframes (takes in `senhora-valei-me/galo-keyframe-takes.txt`; picks 1-1, 2-1, 3-1, 4-1, 5-1, 6-1, 7-1, 8-1, 9 redone (the first two takes looked like a live hen, not a roast), 10-1, 11-1, 12-1, 13-1, 14-1, 15-1, 16-2). 16 Seedance 2.6 clips, start and end frames, the last one 6 s for a 5.5 s shot. Captions `senhora-valei-me/captions_galo.py`. 153.5 s. Cost: 17 Suno visuals credits, 1,089 Higgsfield credits.
+Checked by sampled frames: in the banquet shot (about 1:10) Seedance briefly paints a live golden hen on the table beside the roast while moving in on the platter, a small spoiler of the twist. Sent to Dinis in the session; not yet on SG/Send.

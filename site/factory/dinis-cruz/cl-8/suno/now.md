@@ -4,7 +4,7 @@ Updated 2026-12-11T01:02Z (date -u).
 
 
 ## Video (27 Dec, 10:35Z)
-Senhora, Valei-me music video made twice from one storyboard (Suno 2,386 visuals; Higgsfield 1,106 credits); Dinis chose the Higgsfield version for publishing: uploaded to a new SG/Send vault (bi3bznct; key given to Dinis in session only, never in git), verified by a fresh clone (sha256 4b1af5ce...). Method: making-of/senhora-valei-me.md. Next if asked: O Galo de Barcelos the same way.
+Senhora, Valei-me music video made twice from one storyboard (Suno 2,386 visuals; Higgsfield 1,106 credits); Dinis chose the Higgsfield version for publishing: uploaded to a new SG/Send vault (bi3bznct; key given to Dinis in session only, never in git), verified by a fresh clone (sha256 4b1af5ce...). Method: making-of/senhora-valei-me.md. O Galo de Barcelos made the same way (Higgsfield, 1,089 credits; 17 Suno visuals), sent to Dinis 27 Dec ~19:50Z; SG/Send upload when he says.
 ## Stop rule (18 Dec)
 Dinis: stop after episode 18 (songs 21 to 25). Songs 23, 24, 25 at 01:37Z, 05:37Z, 09:37Z; then disable trig_01VabziH9HN2uC3QutVijAHd. See wake.md.
 
