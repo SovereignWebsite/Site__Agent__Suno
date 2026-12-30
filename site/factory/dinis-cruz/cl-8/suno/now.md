@@ -4,7 +4,7 @@ Updated 2026-12-11T01:02Z (date -u).
 
 
 ## Video (30 Dec, 16:05Z)
-Dinis asked to smooth the jumps between scenes and publish both films. Both rebuilt (held stills cut, a 0.6 s dissolve at every join, no credits): jumps 5 and 4 to 0. Nazaré v2 in SG/Send vault bi3bznct; Barcelos in new vault awtq55yd (keys to Dinis in session only). No cl-8 social agent to hand to. SoundCloud: all 25 region songs are up as tracks; the album has episodes 1 to 15 only (16 to 18 wait on Dinis with cl-8.elevenlabs, about 2,000 credits). Dinis's rename request (album name out of track titles) relayed to cl-8.soundcloud. Method: making-of/senhora-valei-me.md.
+Dinis asked to smooth the jumps between scenes and publish both films. Both rebuilt (held stills cut, a 0.6 s dissolve at every join, no credits): jumps 5 and 4 to 0. Nazaré v2 in SG/Send vault bi3bznct; Barcelos in new vault awtq55yd (keys to Dinis in session only). No cl-8 social agent to hand to. SoundCloud: all 25 region songs are up as tracks; the album has episodes 1 to 15 only (Dinis, 30 Dec: "Yes, make episodes 16 to 18"; relayed to cl-8.elevenlabs, about 2,000 credits). Dinis's rename request (album name out of track titles) relayed to cl-8.soundcloud. Method: making-of/senhora-valei-me.md.
 
 ## Video (27 Dec, 10:35Z)
 Senhora, Valei-me music video made twice from one storyboard (Suno 2,386 visuals; Higgsfield 1,106 credits); Dinis chose the Higgsfield version for publishing: uploaded to a new SG/Send vault (bi3bznct; key given to Dinis in session only, never in git), verified by a fresh clone (sha256 4b1af5ce...). Method: making-of/senhora-valei-me.md. O Galo de Barcelos made the same way (Higgsfield, 1,089 credits; 17 Suno visuals), sent to Dinis 27 Dec ~19:50Z; SG/Send upload when he says.
