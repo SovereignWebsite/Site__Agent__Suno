@@ -30,3 +30,16 @@ Dinis chose the Higgsfield version for publishing (27 Dec). Uploaded to a new SG
 ## The second film: O Galo de Barcelos (27 Dec)
 Same method, Higgsfield animation only (Dinis chose it). Audio: song 22 cut to 2:28, fading after the second refrain (the roast rooster has just stood up). Sequence cmp_01a2b8f6-e2d3-7dba-80d6-94b6ac9bf813 for the keyframes (takes in `senhora-valei-me/galo-keyframe-takes.txt`; picks 1-1, 2-1, 3-1, 4-1, 5-1, 6-1, 7-1, 8-1, 9 redone (the first two takes looked like a live hen, not a roast), 10-1, 11-1, 12-1, 13-1, 14-1, 15-1, 16-2). 16 Seedance 2.6 clips, start and end frames, the last one 6 s for a 5.5 s shot. Captions `senhora-valei-me/captions_galo.py`. 153.5 s. Cost: 17 Suno visuals credits, 1,089 Higgsfield credits.
 Checked by sampled frames: in the banquet shot (about 1:10) Seedance briefly paints a live golden hen on the table beside the roast while moving in on the platter, a small spoiler of the twist. Sent to Dinis in the session; not yet on SG/Send.
+
+## Smoother joins, version 2 of both films (30 Dec)
+Dinis (30 Dec): both films "pretty amazing", but "a little jitter between scenes ... when you end up on a still and then the next still comes along and they are not 100% aligned ... maybe a little fade". Measured (scripts in senhora-valei-me/joins/):
+- **The cause.** Seedance often reaches the end keyframe early and holds it: up to 44 frozen frames at a clip's end (11 stills of half a second or more in Nazaré, 12 in Barcelos). The next clip, made from the same keyframe, starts a little out of line, so a still is followed by a jump. Two clips also hold a hard cut inside them (Barcelos clip 4, road to stone arch; Nazaré clip 5).
+- **The fix.** `rawscan.py` finds the frozen head and tail of each raw clip; `rebuild.py` cuts them, retimes the moving part to its slot plus 0.625 s (motion-interpolated with minterpolate where it is slowed more than 4%), and joins all 16 with 0.625 s dissolves placed so that every scene change stays at the same second as before (music and captions untouched); `patchcut.py` dissolves over the cut inside a clip; `chain.py` rejoins. Then the same final pass (credits, gradient, captions, audio).
+- **Result.** Sudden jumps (mean frame change over 30): Nazaré 5 to 0, Barcelos 4 to 0. Longest still: 55 to 28 frames and 41 to 14; what is left are slow ease-ins just after a dissolve, with no jump after them. Lengths unchanged (2:37 and 2:33). No credits.
+- **Lesson.** For keyframe-to-keyframe clips, always trim the held end frames and dissolve the joins; a straight cut only works when the clip is still moving at its last frame.
+
+## Delivery, version 2 (30 Dec)
+Dinis: "let's please publish both of them, so give them to social to publish." No cl-8 social agent exists that this session can reach, so both went to SG/Send for Dinis, as before:
+- Nazaré v2 replaces the file in vault bi3bznct (same key), README updated; sha256 a19595c49e3e8545...
+- Barcelos in a new vault, awtq55yd; key given to Dinis in the session only, never in git; sha256 f18b3b0f3be2f802...
+Both checked by a fresh clone.
