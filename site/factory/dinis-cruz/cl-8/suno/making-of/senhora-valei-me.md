@@ -43,3 +43,6 @@ Dinis: "let's please publish both of them, so give them to social to publish." N
 - Nazaré v2 replaces the file in vault bi3bznct (same key), README updated; sha256 a19595c49e3e8545...
 - Barcelos in a new vault, awtq55yd; key given to Dinis in the session only, never in git; sha256 f18b3b0f3be2f802...
 Both checked by a fresh clone.
+
+## One vault for all (30 Dec)
+Dinis: "can you put all the videos for you to publish on the vault bi3bznct". Vault bi3bznct now holds the three music videos for publishing: Senhora, Valei-me v2 (a19595c4...), O Galo de Barcelos v2 (f18b3b0f...) and Natal de Elvas portrait (409f6482...), with one README. Checked by a fresh clone. Vault awtq55yd keeps its copy of Barcelos.
