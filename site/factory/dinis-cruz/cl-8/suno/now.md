@@ -3,6 +3,9 @@
 Updated 2026-12-11T01:02Z (date -u).
 
 
+## Latest (1 Jan 2027, 01:20Z): public-domain melodies pilot
+Dinis: "Yes please create them". Five songs on three melodies (Pachelbel, Mozart K. 525, Grieg Op. 46/4), all public on Suno; seven more famous themes were refused by Suno's MIDI check (uncharged, not retried). 95 credits, balance 14,175. Record: pd-melodies/README.md. Hand-offs to cl-8.soundcloud (new album) and cl-8.elevenlabs (episode as a track on it).
+
 ## Waiting (31 Dec, 13:55Z)
 cl-8.soundcloud relays Dinis (its session, 31 Dec): a new series of songs on out-of-copyright popular classical melodies with our own Portuguese lyrics and traditions, a five-song pilot first; counsel asked in parallel. Counsel cleared it with eight conditions (Site__Agent__Counsel opinions/2026-12-31__pd-melodies-series.json: composer's own score only, text prompts and our own notation only, an evidence line per song, title "X (on a melody by ...; public-domain melody)", pilot of five read by counsel before widening). Not started: needs Dinis's word in this session.
 
