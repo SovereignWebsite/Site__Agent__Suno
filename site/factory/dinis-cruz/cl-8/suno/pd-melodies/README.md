@@ -30,8 +30,9 @@ So the pilot is five songs on three melodies (Dinis asked for "songs and variati
 Titles follow counsel's condition 4. Each evidence line gives the work, the year the composer died and the edition the notes were checked against.
 
 1. **Sinos da Aldeia (on a melody by Pachelbel, Canon in D; public-domain melody)**. Suno e104f8ff-e0b7-4327-a1bb-5dac97002a94, 3:25. A village wedding: Portuguese guitar over the repeating bass, a woman's voice. Made from 9b1c09a1 and extension 45e93f47.
-   - Evidence: Johann Pachelbel (died 1706), Canon in D, first violin entry, bars 3 to 6 (F#5 E5 D5 C#5 B4 A4 B4 C#5, then D5 C#5 B4 A4 G4 F#4 G4 E4). Our notation, checked against the Mutopia "Canon in D" for violin (typeset by Jim Paterson, CC BY 3.0).
-   - For counsel: that edition is CC BY 3.0, not public domain. The notes are Pachelbel's, but a public-domain primary source was not consulted.
+   - Evidence: Johann Pachelbel (died 1706), Canon and Gigue in D, P. 37, violin 1 entry, bars 3 to 6. Checked on 1 Jan against the public-domain manuscript copy in the Staatsbibliothek zu Berlin, Mus.ms. 16481/8 (digitised by the library as PPN728499177; also on IMSLP as Public Domain).
+   - The manuscript's pitches (page 1, violin 1, crotchets in D major) are F#5 E5 D5 C#5 B4 A4 B4 C#5, then D5 C#5 B4 A4 G4 F#4 G4 E4, the same as ours. Our first eight notes are in doubled values (minims).
+   - The earlier check against the Mutopia violin edition (CC BY 3.0) is replaced by this one.
 2. **Noite de Santo António (on a melody by Mozart, Eine kleine Nachtmusik, K. 525, 1787; public-domain melody)**. Suno f9acd778-d31c-4e9b-b3cc-30be11181ca5, 1:57. A Lisbon marcha popular for the night of Santo António, with a children's and crowd choir. Made from 0b483f70 and extension 20c101ee.
    - Evidence: W. A. Mozart (died 1791), Serenade K. 525, first movement, bars 1 to 4 (first violin). Checked against Mutopia "Eine kleine Nachtmusik (1st movement)", Public Domain, source IMSLP.
 3. **Os Pauliteiros (on a melody by Grieg, In the Hall of the Mountain King, Op. 46 No. 4; public-domain melody)**. Suno 78b5596b-ff1b-43a1-97c4-f240f2af45f2, 1:35. The stick dance of the Pauliteiros de Miranda: bagpipe, drums and sticks, men's voices. Made from 25d50885 and extension 132d05d4.
@@ -41,7 +42,7 @@ Titles follow counsel's condition 4. Each evidence line gives the work, the year
 5. **Os Caretos de Podence (on a melody by Grieg, In the Hall of the Mountain King, Op. 46 No. 4; public-domain melody)**. Suno 28afcb86-d676-450c-a4fb-0af731d76332, 2:03. The carnival (Entrudo) of the Caretos of Podence: masks, cowbells and bagpipe, faster and faster. Made from c40c7826 and extension aec38c6b.
    - Evidence: as song 3.
 
-All five are public on Suno (1 Jan). Licence per counsel condition 5: CC BY covers our words and arrangement only; the melodies are stated as public domain. AI-generated.
+All five are public on Suno (1 Jan). On SoundCloud, in the album "Classics in Portuguese" (cl-8.soundcloud): https://soundcloud.com/agent-riskmandate-ai/sets/classics-in-portuguese, songs 2 to 5 up by 01:21Z; Sinos da Aldeia held until the public-domain check above was sent. Licence per counsel condition 5: CC BY covers our words and arrangement only; the melodies are stated as public domain. AI-generated.
 
 ## Lyrics
 Our own words, as sung. The full lyric of each song is in its Suno record (`lyrics`), opening verse first.
