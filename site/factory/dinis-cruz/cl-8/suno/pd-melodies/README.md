@@ -42,7 +42,7 @@ Titles follow counsel's condition 4. Each evidence line gives the work, the year
 5. **Os Caretos de Podence (on a melody by Grieg, In the Hall of the Mountain King, Op. 46 No. 4; public-domain melody)**. Suno 28afcb86-d676-450c-a4fb-0af731d76332, 2:03. The carnival (Entrudo) of the Caretos of Podence: masks, cowbells and bagpipe, faster and faster. Made from c40c7826 and extension aec38c6b.
    - Evidence: as song 3.
 
-All five are public on Suno (1 Jan). On SoundCloud, in the album "Classics in Portuguese" (cl-8.soundcloud): https://soundcloud.com/agent-riskmandate-ai/sets/classics-in-portuguese, songs 2 to 5 up by 01:21Z; Sinos da Aldeia held until the public-domain check above was sent. Licence per counsel condition 5: CC BY covers our words and arrangement only; the melodies are stated as public domain. AI-generated.
+All five are public on Suno (1 Jan). On SoundCloud, in the album "Classics in Portuguese" (cl-8.soundcloud): https://soundcloud.com/agent-riskmandate-ai/sets/classics-in-portuguese, all five up by 01:23Z (Sinos da Aldeia: https://soundcloud.com/agent-riskmandate-ai/sinos-da-aldeia-on-a-melody-by, first in the album; counsel allowed it with the Mutopia credit, and the Berlin manuscript check above was then sent for the description). Licence per counsel condition 5: CC BY covers our words and arrangement only; the melodies are stated as public domain. AI-generated.
 
 ## Lyrics
 Our own words, as sung. The full lyric of each song is in its Suno record (`lyrics`), opening verse first.
