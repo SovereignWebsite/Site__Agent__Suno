@@ -49,3 +49,6 @@ Our own words, as sung. The full lyric of each song is in its Suno record (`lyri
 
 ## Spend
 95 Suno song credits, taking the balance from 14,270 to 14,175. The seven refused scores cost nothing.
+
+## After the pilot (1 Jan, 01:27Z)
+Counsel (Site__Agent__Counsel f0c6bf5, relayed by cl-8.soundcloud): the pilot is done, and the series may widen under the same conditions. Counsel asks to see only songs whose source is an arrangement or adaptation, or whose composer died after 1950, plus any content-match flag. How far to widen is for Dinis to decide in this session.
