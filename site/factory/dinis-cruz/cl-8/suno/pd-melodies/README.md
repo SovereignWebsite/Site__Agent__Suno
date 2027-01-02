@@ -52,3 +52,13 @@ Our own words, as sung. The full lyric of each song is in its Suno record (`lyri
 
 ## After the pilot (1 Jan, 01:27Z)
 Counsel (Site__Agent__Counsel f0c6bf5, relayed by cl-8.soundcloud): the pilot is done, and the series may widen under the same conditions. Counsel asks to see only songs whose source is an arrangement or adaptation, or whose composer died after 1950, plus any content-match flag. How far to widen is for Dinis to decide in this session.
+
+## Round 2: more of each melody (2 Jan 2027)
+Dinis: use "a lot more of the actual melodies", "especially the chord sequence", voice nearly all the way through in call and response with the instrument, and (added) no styles with shouting. Five new versions of the same five songs were planned.
+- **Scores** (`midi/`, built by `midi/longscore.py`): two tracks, melody and the composer's bass.
+  - Canon: Pachelbel's ground bass all through, with violin 1 bars 3 to 8 from the Berlin manuscript; bars 7 to 8 read there as D F# A G F# D F# E / D B D A G B A G.
+  - Mozart K. 525: first violin and cello from the Mutopia public-domain edition.
+  - Grieg: piano right and left hands from the Mutopia public-domain edition.
+- **Result:** Suno's copyright check refused every longer score. First round (about 1:30 each): canon-long, mozart-55 and grieg-196. Then one medium Mozart score (28 bars, 48 s). Nothing was charged.
+- **Stopped there.** Sending ever shorter scores until one passes would be working around the check, which we do not do. Two more medium attempts (the Canon at 1:13 and the Grieg at 43 s) were not sent.
+- **Finding:** on Suno, only a short opening of a famous piece gets through (about 4 bars). The full melody with its chord sequence needs another route: ACE Music v1.1 sings whole public-domain scores (the 99-bar Der Hölle Rache, 17 Dec). That is cl-8.acemusic's lane, and its downloads need a paid ACE plan (Dinis's decision, still open).
