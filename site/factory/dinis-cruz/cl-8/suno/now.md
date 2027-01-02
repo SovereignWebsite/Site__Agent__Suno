@@ -4,7 +4,7 @@ Updated 2026-12-11T01:02Z (date -u).
 
 
 ## Latest (2 Jan 2027, 01:40Z): round 2 of Classics in Portuguese stopped
-Dinis wanted fuller melodies and chord sequences. Suno's MIDI check refused all longer scores: Canon, Mozart and Grieg at about 1:30, then Mozart at 28 bars (uncharged). Stopped; no shortening to pass the check. The full-melody route is ACE Music (cl-8.acemusic; its paid plan is Dinis's call). Record: pd-melodies/README.md.
+Dinis wanted fuller melodies and chord sequences. Suno's MIDI check refused all longer scores: Canon, Mozart and Grieg at about 1:30, then Mozart at 28 bars (uncharged). Stopped; no shortening to pass the check. Dinis: "Yes, ask the ACE Music agent to make them"; brief sent to cl-8.acemusic. Record: pd-melodies/README.md.
 
 ## Earlier (1 Jan 2027, 01:20Z): public-domain melodies pilot
 Dinis: "Yes please create them". Five songs on three melodies (Pachelbel, Mozart K. 525, Grieg Op. 46/4), all public on Suno; seven more famous themes were refused by Suno's MIDI check (uncharged, not retried). 95 credits, balance 14,175. Record: pd-melodies/README.md. Hand-offs to cl-8.soundcloud (new album "Classics in Portuguese", its name) and cl-8.elevenlabs (episode as a track on it).
